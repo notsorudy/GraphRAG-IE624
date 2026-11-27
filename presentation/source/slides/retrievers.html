@@ -1,0 +1,14 @@
+<section id="retrievers" class="alt">
+<div class="head">
+<p class="eyebrow">Retrieval</p>
+<h2>Four retrievers, scored against gold paragraphs</h2>
+</div>
+<div class="cards">
+<div class="card cool"><p class="tag blue">Baseline</p><h3>Vector</h3><p class="txt">Embed the question, return the most similar paragraphs.</p></div>
+<div class="card hot"><p class="tag">GraphRAG</p><h3>2-hop expansion</h3><p class="txt">Link question entities to nodes, walk two hops, rank the paragraphs those entities came from.</p></div>
+<div class="card"><p class="tag grey">GraphRAG</p><h3>Personalized PageRank</h3><p class="txt">Random walk from the question entities (the HippoRAG method).</p></div>
+<div class="card"><p class="tag grey">Mixed</p><h3>Hybrid</h3><p class="txt">Rank fusion of vector and PageRank results.</p></div>
+</div>
+<p><b>Metric: all gold paragraphs in the top k.</b> A multi-hop question is only answerable if every needed paragraph is retrieved. It costs no LLM calls, so every retriever could be compared.</p>
+<aside>Retrieval can be scored for free because each benchmark question lists its gold paragraphs. We report the share of questions whose gold paragraphs are all in the top k, which is what multi-hop answering needs.</aside>
+</section>

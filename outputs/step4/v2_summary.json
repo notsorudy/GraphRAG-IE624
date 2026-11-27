@@ -1,0 +1,36 @@
+{
+ "batch4": {
+  "chunks_per_call": 4,
+  "glean": false,
+  "triple_recall": 0.94,
+  "entity_recall": 0.892,
+  "found": "47/50",
+  "calls": 14,
+  "calls_per_chunk": 0.26,
+  "tokens_per_chunk": 1496,
+  "entities_per_chunk": 8.9,
+  "relations_per_chunk": 7.8,
+  "dangling": 3,
+  "bad_json": 0,
+  "missing_chunks": 0,
+  "cached_calls": 14,
+  "seconds": 1,
+  "missed": [
+   [
+    "Viktor Abakumov",
+    "place of death",
+    "Leningrad"
+   ],
+   [
+    "Abner Benaim",
+    "place of birth",
+    "Panamá"
+   ],
+   [
+    "Minnie Riperton",
+    "place of birth",
+    "Chicago"
+   ]
+  ]
+ }
+}

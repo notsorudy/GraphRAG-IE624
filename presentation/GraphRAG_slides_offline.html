@@ -1,0 +1,427 @@
+<!doctype html><html><head><meta charset='utf-8'><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"><style>* { margin: 0 }
+body { font: 32px/1.2 sans-serif; background:#777; }
+body > section { width: 1920px !important; height: 1080px !important; overflow: hidden !important; box-sizing: border-box !important; position: relative; isolation: isolate; margin-bottom: 40px !important; }
+section[hidden], aside, noscript { display: none !important }
+h1 { font-size: 96px; font-weight: 600 }
+h2 { font-size: 64px; font-weight: 600 }
+h3 { font-size: 44px; font-weight: 600 }
+p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty }
+table { width: 100%; border-collapse: separate; border-spacing: 0; border: solid #0003; border-width: 2px 0 0 2px }
+th, td { padding: .35em .6em; text-align: left; border: solid #0003; border-width: 0 2px 2px 0 }
+x-shape, x-icon, x-embed { display: block }
+</style><style>body { font-family: 'Inter', Arial, sans-serif; color: #14213D; }
+
+section { padding: 128px; background: #F7F6F2; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box; }
+section.alt { background: #ECE8DF; }
+section.dark { background: #14213D; }
+section.accent { background: #B04812; }
+
+h1, h2, h3 { font-family: 'Space Grotesk', Arial, sans-serif; color: #14213D; }
+h1 { font-size: 112px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 64px; font-weight: 700; line-height: 1.1; }
+h3 { font-size: 40px; font-weight: 600; line-height: 1.2; }
+p { font-size: 32px; line-height: 1.4; color: #4A5568; }
+b { font-weight: 600; color: #14213D; }
+
+.dark h1, .dark h2, .dark h3, .accent h1, .accent h2, .accent h3 { color: #F7F6F2; }
+.dark p { color: #C9D3E3; }
+.accent p { color: #FBEDE3; }
+.dark b, .accent b { color: #F7F6F2; }
+
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #B04812; }
+.dark .eyebrow { color: #F0A06E; }
+.accent .eyebrow { color: #FBEDE3; }
+.head { display: flex; flex-direction: column; gap: 16px; }
+.small { font-size: 24px; }
+
+/* cover */
+.cover { justify-content: center; gap: 32px; }
+.cover .sub { font-size: 64px; font-weight: 500; line-height: 1.1; color: #F7F6F2; }
+.cover .lead { font-size: 32px; color: #C9D3E3; }
+.byline { display: flex; gap: 56px; margin-top: 48px; }
+.byline .who { font-size: 28px; color: #F7F6F2; }
+
+/* cards */
+.cards { display: flex; gap: 32px; }
+.card { flex: 1; background: #FDFCF9; border: 2px solid #D8D3C8; border-radius: 16px; padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+.alt .card { background: #F7F6F2; }
+.card .txt { font-size: 28px; line-height: 1.4; color: #4A5568; }
+.card.hot { border-color: #B04812; border-width: 3px; }
+.card.cool { border-color: #2F6690; border-width: 3px; }
+.tag { font-size: 24px; font-weight: 600; color: #B04812; }
+.tag.blue { color: #2F6690; }
+.tag.grey { color: #5F5A52; }
+
+/* numbers */
+.stats { display: flex; gap: 32px; }
+.stat { flex: 1; display: flex; flex-direction: column; gap: 8px; border-top: 4px solid #14213D; padding-top: 20px; }
+.stat .num { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; font-weight: 700; line-height: 1.1; color: #14213D; }
+.stat .cap { font-size: 24px; line-height: 1.35; color: #4A5568; }
+.stat.hot { border-top-color: #B04812; }
+.stat.hot .num { color: #B04812; }
+
+/* tables */
+.tbl { width: 100%; font-size: 28px; color: #14213D; }
+.tbl tr.hl { background: #F6DCC9; }
+.tbl tr.top { background: #E3DED3; }
+.note { font-size: 24px; line-height: 1.4; color: #4A5568; }
+
+/* pipeline */
+.lane { display: flex; flex-direction: column; gap: 20px; }
+.flow { display: flex; align-items: center; gap: 16px; }
+.step { width: 275px; box-sizing: border-box; background: #FDFCF9; border: 2px solid #D8D3C8; border-radius: 14px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+.step.hot { border-color: #B04812; border-width: 3px; }
+.step .name { font-size: 28px; font-weight: 600; line-height: 1.25; color: #14213D; }
+.step .what { font-size: 24px; line-height: 1.35; color: #4A5568; }
+.arrow { width: 40px; height: 20px; background: #A8A29A; }
+
+/* bars */
+.legend { display: flex; gap: 40px; }
+.key { display: flex; align-items: center; gap: 12px; }
+.sw { width: 28px; height: 28px; border-radius: 4px; }
+.key .lab { font-size: 24px; color: #14213D; }
+.bars { display: flex; flex-direction: column; gap: 28px; }
+.brow { display: flex; align-items: center; gap: 32px; }
+.btype { width: 340px; font-size: 28px; font-weight: 600; color: #14213D; }
+.bset { display: flex; flex-direction: column; gap: 6px; }
+.bline { display: flex; align-items: center; gap: 16px; }
+.bar { height: 26px; border-radius: 4px; }
+.bval { font-size: 24px; line-height: 1; color: #14213D; }
+.c-none { background: #A8A29A; }
+.c-vec { background: #2F6690; }
+.c-graph { background: #B04812; }
+
+/* statement */
+.figrow { display: flex; align-items: flex-end; gap: 56px; }
+.fig { display: flex; flex-direction: column; gap: 8px; }
+.fig .lab { font-size: 28px; color: #FBEDE3; }
+.fig .arr { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; color: #FBEDE3; }
+.figrow .arr { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; line-height: 1; color: #FBEDE3; padding-bottom: 72px; }
+
+/* lists */
+.list { display: flex; flex-direction: column; gap: 20px; }
+.list li { font-size: 30px; line-height: 1.4; color: #4A5568; }
+.cols { display: flex; gap: 64px; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+</style></head><body><section id="cover" class="dark cover">
+<p class="eyebrow">IE-624 Generative and Agentic AI · IIT Bombay</p>
+<h1>GraphRAG</h1>
+<p class="sub">Graph-Based Retrieval-Augmented Generation</p>
+<p class="lead">Multi-hop question answering over a knowledge graph built automatically from text</p>
+<div class="byline">
+<p class="who">Akshat Sharma · 23B0311</p>
+<p class="who">Rudraksh Sharma · 23B2496</p>
+<p class="who">Guide: Prof. Manjesh Kumar</p>
+</div>
+<aside>We built a GraphRAG system end to end: an LLM turns documents into a knowledge graph, and questions are answered by walking that graph to the right paragraphs. We compare it with plain vector RAG and with the LLM alone on three multi-hop benchmarks.</aside>
+</section>
+
+<section id="problem">
+<div class="head">
+<p class="eyebrow">The problem</p>
+<h2>Why plain RAG struggles with multi-hop questions</h2>
+</div>
+<div class="cards">
+<div class="card">
+<p class="tag grey">A 2WikiMultiHopQA question</p>
+<h3>“Which film has the director born first, Muž, který stoupl v ceně or Valdez Is Coming?”</h3>
+<p class="txt">Answering needs four paragraphs: both films, then both directors, for their birth dates. The directors are never named in the question.</p>
+</div>
+<div class="card cool">
+<p class="tag blue">What vector RAG retrieves</p>
+<p class="txt"><b>Both film paragraphs</b>: they look like the question.</p>
+<p class="txt"><b>Neither director’s paragraph</b>: nothing in them resembles the question’s wording.</p>
+<p class="txt">2 of the 4 needed paragraphs.</p>
+</div>
+</div>
+<p><b>On 2Wiki “bridge-comparison” questions, vector RAG retrieved every needed paragraph for only 4% of questions</b> (top 5). The evidence is connected by entities, not by wording.</p>
+<aside>Plain RAG embeds the question and fetches the most similar chunks. That works when the answer sits in a paragraph that looks like the question. Multi-hop questions chain facts across paragraphs: here the film paragraphs name the directors, and only the directors’ paragraphs hold the birth dates. Similarity search never reaches them.</aside>
+</section>
+
+<section id="pipeline" class="alt">
+<div class="head">
+<p class="eyebrow">Our approach</p>
+<h2>Build a knowledge graph once, then retrieve along its connections</h2>
+</div>
+<div class="lane">
+<p class="eyebrow">Indexing · once per corpus</p>
+<div class="flow">
+<div class="step"><p class="name">Chunking</p><p class="what">1 paragraph = 1 chunk, title prepended</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">LLM extraction</p><p class="what">entities, relations, dates, aliases</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Entity resolution</p><p class="what">merge duplicate names, guarded</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Knowledge graph</p><p class="what">entity + paragraph nodes</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Embeddings</p><p class="what">BGE vectors for chunks and names</p></div>
+</div>
+</div>
+<div class="lane">
+<p class="eyebrow">Answering · per question</p>
+<div class="flow">
+<div class="step"><p class="name">Question</p><p class="what">find its named entities</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Entity linking</p><p class="what">match them to graph nodes</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step hot"><p class="name">2-hop expansion</p><p class="what">walk relations, score paragraphs</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Context</p><p class="what">10 paragraphs + graph facts</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step hot"><p class="name">LLM answer</p><p class="what">short answer + citations</p></div>
+</div>
+</div>
+<aside>Indexing runs once. Each paragraph goes to gpt-oss-120b, which returns entities and relations; duplicates are merged; the result is a graph whose nodes are entities and paragraphs. At question time we find the question’s entities, link them to graph nodes, walk two hops along relation edges and rank the paragraphs those entities came from. The LLM gets ten paragraphs plus a compact list of graph facts and returns a short answer with citations.</aside>
+</section>
+
+<section id="data">
+<div class="head">
+<p class="eyebrow">Setup</p>
+<h2>Three multi-hop benchmarks, one model</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:24%">Benchmark</th><th style="width:16%">Questions</th><th style="width:18%">Paragraphs</th><th style="width:42%">What it tests</th></tr>
+<tr><td>2WikiMultiHopQA</td><td>100</td><td>837</td><td>Entity chains and comparisons (“paternal grandfather”, “director born first”)</td></tr>
+<tr><td>MuSiQue (dev)</td><td>20</td><td>381</td><td>2–4 hop chains built to resist shortcuts</td></tr>
+<tr><td>HotpotQA (dev)</td><td>20</td><td>200</td><td>2-hop questions, often answerable by similarity alone</td></tr>
+<tr><td>arXiv (demo)</td><td>—</td><td>100</td><td>Abstracts on RAG and knowledge graphs</td></tr>
+</table>
+<div class="stats">
+<div class="stat"><p class="num">gpt-oss-120b</p><p class="cap">extraction and answers, via Groq and Cerebras free tiers (same model on both)</p></div>
+<div class="stat"><p class="num">BGE-base</p><p class="cap">local embeddings for chunks and entity names</p></div>
+<div class="stat"><p class="num">~1.2M</p><p class="cap">free tokens per day: this set the scale (2Wiki in full, dev sets elsewhere)</p></div>
+</div>
+<aside>Each benchmark question comes with its own gold paragraphs plus distractors; we pool them into one shared corpus, so the retriever has to find two to four gold paragraphs among hundreds. 2Wiki is evaluated on 100 stratified questions; MuSiQue and HotpotQA on 20-question dev sets because extraction on the free tier costs about 1.5k tokens per paragraph.</aside>
+</section>
+
+<section id="extraction" class="alt">
+<div class="head">
+<p class="eyebrow">Building the graph · extraction</p>
+<h2>Extraction tuned against 2Wiki’s gold facts</h2>
+</div>
+<div class="cols">
+<div class="col">
+<ul class="list">
+<li><b>10 fixed entity types</b> + OTHER, so the graph stays consistent</li>
+<li><b>Relations</b> = short label + one-line description</li>
+<li><b>Dates and nationality as attributes</b>, never as nodes: no “1942” hub linking strangers</li>
+<li><b>Aliases</b> per entity, e.g. Livilla = Claudia Livia Julia</li>
+</ul>
+</div>
+<div class="col">
+<table class="tbl">
+<tr><th style="width:46%">Prompt · chunks per call</th><th style="width:27%">Gold facts found</th><th style="width:27%">Tokens / chunk</th></tr>
+<tr><td>v1 · 1</td><td>86%</td><td>2,191</td></tr>
+<tr><td>v1 · 4</td><td>88%</td><td>1,455</td></tr>
+<tr><td>v1 · 4 + gleaning</td><td>94%</td><td>3,076</td></tr>
+<tr class="hl"><td>v2 · 4 (chosen)</td><td>94%</td><td>1,496</td></tr>
+<tr><td>v2 · 8</td><td>68%</td><td>1,175</td></tr>
+</table>
+<p class="note">2Wiki dev: 53 gold paragraphs, 50 gold triples. v2 asks for nationality and aliases explicitly.</p>
+</div>
+</div>
+<aside>2Wiki ships gold triples, so we could measure extraction instead of guessing. A better prompt (v2) matched the second “gleaning” pass of Microsoft GraphRAG at half the tokens, and packing eight paragraphs per call broke the output. Final choice: prompt v2, four paragraphs per call, no gleaning.</aside>
+</section>
+
+<section id="resolution">
+<div class="head">
+<p class="eyebrow">Building the graph · entity resolution</p>
+<h2>Merging duplicate names without fusing family trees</h2>
+</div>
+<div class="cards">
+<div class="card">
+<p class="tag grey">Naive embedding merging</p>
+<p class="txt">Fused the <b>1st to 11th Earls of Shaftesbury</b> into one node, the <b>de Clare sisters</b> into another, and <b>Henry II with Edward II</b>.</p>
+<p class="txt">Fatal for “paternal grandfather” questions.</p>
+</div>
+<div class="card hot">
+<p class="tag">Guarded merging (ours)</p>
+<p class="txt">Merge only same-type names with high similarity <b>and</b> identical numbers and ordinals, every word of the shorter name inside the longer, checked across whole clusters.</p>
+<p class="txt">Keeps real variants: David Armstrong-Jones = Viscount Linley.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><p class="num">3,820</p><p class="cap">entities in the 2Wiki graph</p></div>
+<div class="stat"><p class="num">3,651</p><p class="cap">relation edges</p></div>
+<div class="stat hot"><p class="num">80/100</p><p class="cap">questions whose full gold reasoning path is in the graph</p></div>
+</div>
+<aside>Family members share surnames and embed very similarly, so plain embedding similarity merged whole dynasties. A strict name guard fixed it, and unit tests lock it in. 90 percent of gold facts and 80 of 100 complete reasoning paths are present in the graph: the ceiling for graph retrieval on 2Wiki.</aside>
+</section>
+
+<section id="retrievers" class="alt">
+<div class="head">
+<p class="eyebrow">Retrieval</p>
+<h2>Four retrievers, scored against gold paragraphs</h2>
+</div>
+<div class="cards">
+<div class="card cool"><p class="tag blue">Baseline</p><h3>Vector</h3><p class="txt">Embed the question, return the most similar paragraphs.</p></div>
+<div class="card hot"><p class="tag">GraphRAG</p><h3>2-hop expansion</h3><p class="txt">Link question entities to nodes, walk two hops, rank the paragraphs those entities came from.</p></div>
+<div class="card"><p class="tag grey">GraphRAG</p><h3>Personalized PageRank</h3><p class="txt">Random walk from the question entities (the HippoRAG method).</p></div>
+<div class="card"><p class="tag grey">Mixed</p><h3>Hybrid</h3><p class="txt">Rank fusion of vector and PageRank results.</p></div>
+</div>
+<p><b>Metric: all gold paragraphs in the top k.</b> A multi-hop question is only answerable if every needed paragraph is retrieved. It costs no LLM calls, so every retriever could be compared.</p>
+<aside>Retrieval can be scored for free because each benchmark question lists its gold paragraphs. We report the share of questions whose gold paragraphs are all in the top k, which is what multi-hop answering needs.</aside>
+</section>
+
+<section id="retrieval-results">
+<div class="head">
+<p class="eyebrow">Retrieval results</p>
+<h2>Graph retrieval finds the whole evidence chain on 2Wiki</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:28%">All gold paragraphs in top 10</th><th style="width:18%">Vector</th><th style="width:18%">2-hop</th><th style="width:18%">PageRank</th><th style="width:18%">Hybrid</th></tr>
+<tr class="hl"><td>2WikiMultiHopQA</td><td>0.66</td><td><b>0.99</b></td><td>0.97</td><td>0.87</td></tr>
+<tr><td>MuSiQue (dev)</td><td>0.30</td><td>0.45</td><td>0.50</td><td><b>0.55</b></td></tr>
+<tr><td>HotpotQA (dev)</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
+</table>
+<div class="stats">
+<div class="stat"><p class="num">4% → 72%</p><p class="cap">2Wiki bridge-comparison, all gold in top 5: vector vs 2-hop (PageRank: 80%)</p></div>
+<div class="stat"><p class="num">0.30 → 0.55</p><p class="cap">MuSiQue: graph methods help, but long chains break on one missing link</p></div>
+<div class="stat"><p class="num">0.85 vs 0.55</p><p class="cap">HotpotQA top 5, vector vs 2-hop: its questions name the evidence directly</p></div>
+</div>
+<aside>On 2Wiki, two-hop expansion retrieves every gold paragraph for 99 of 100 questions in the top 10, against 66 for vector search. The biggest jump is bridge-comparison: from 4 to 72 percent in the top 5. MuSiQue improves less, and on HotpotQA vector search is already enough. Hybrid fusion was worse than the graph alone because it pulls back look-alike distractors. We picked two-hop expansion for answering: best overall and the simplest.</aside>
+</section>
+
+<section id="headline" class="accent" style="justify-content:center; gap:56px;">
+<p class="eyebrow">Headline result · 2WikiMultiHopQA · Exact Match</p>
+<div class="figrow">
+<div class="fig"><h1>0.39</h1><p class="lab">LLM alone</p></div>
+<p class="arr">→</p>
+<div class="fig"><h1>0.64</h1><p class="lab">Vector RAG</p></div>
+<p class="arr">→</p>
+<div class="fig"><h1>0.77</h1><p class="lab"><b>GraphRAG</b></p></div>
+</div>
+<p style="font-size:40px; line-height:1.3;">+13 points over vector RAG, with every gold paragraph retrieved for 99% of questions (vector RAG: 66%).</p>
+<aside>This is the main result. Same model, same ten paragraphs of context: only the retriever and the graph facts differ. GraphRAG answers 77 of 100 questions exactly, vector RAG 64 and the LLM on its own 39.</aside>
+</section>
+
+<section id="qa-results">
+<div class="head">
+<p class="eyebrow">Answer quality</p>
+<h2>Answer quality on all three benchmarks</h2>
+</div>
+<table class="tbl" style="font-size:26px;">
+<tr><th style="width:28%">Benchmark</th><th style="width:24%">System</th><th style="width:14%">EM</th><th style="width:14%">F1</th><th style="width:20%">All gold retrieved</th></tr>
+<tr><td>2Wiki (100)</td><td>LLM alone</td><td>0.39</td><td>0.49</td><td>—</td></tr>
+<tr><td></td><td>Vector RAG</td><td>0.64</td><td>0.71</td><td>0.66</td></tr>
+<tr class="hl"><td></td><td>GraphRAG</td><td>0.77</td><td>0.83</td><td>0.99</td></tr>
+<tr class="top"><td>MuSiQue dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.33</td><td>—</td></tr>
+<tr class="top"><td></td><td>Vector RAG</td><td>0.50</td><td>0.55</td><td>0.30</td></tr>
+<tr class="top"><td></td><td>GraphRAG</td><td>0.50</td><td>0.56</td><td>0.45</td></tr>
+<tr><td>HotpotQA dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.47</td><td>—</td></tr>
+<tr><td></td><td>Vector RAG</td><td>0.55</td><td>0.76</td><td>1.00</td></tr>
+<tr><td></td><td>GraphRAG</td><td>0.55</td><td>0.74</td><td>1.00</td></tr>
+</table>
+<p class="note">Same generator and 10 paragraphs of context for every system. On the 20-question dev sets one question is 5 points, so small gaps there are noise.</p>
+<aside>GraphRAG wins clearly on 2Wiki and ties on MuSiQue and HotpotQA; it never scores below vector RAG on Exact Match. Retrieval of either kind beats the LLM alone everywhere, by 20 to 38 points.</aside>
+</section>
+
+<section id="by-type" class="alt">
+<div class="head">
+<p class="eyebrow">Where the graph helps · 2Wiki accuracy by question type</p>
+<h2>Biggest gains on bridge questions</h2>
+</div>
+<div class="legend">
+<div class="key"><div class="sw c-none"></div><p class="lab">LLM alone</p></div>
+<div class="key"><div class="sw c-vec"></div><p class="lab">Vector RAG</p></div>
+<div class="key"><div class="sw c-graph"></div><p class="lab">GraphRAG</p></div>
+</div>
+<div class="bars">
+<div class="brow"><p class="btype">Bridge-comparison</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:324px"></div><p class="bval">0.36</p></div>
+<div class="bline"><div class="bar c-vec" style="width:648px"></div><p class="bval">0.72</p></div>
+<div class="bline"><div class="bar c-graph" style="width:864px"></div><p class="bval"><b>0.96</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Inference</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:324px"></div><p class="bval">0.36</p></div>
+<div class="bline"><div class="bar c-vec" style="width:576px"></div><p class="bval">0.64</p></div>
+<div class="bline"><div class="bar c-graph" style="width:720px"></div><p class="bval"><b>0.80</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Compositional</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:216px"></div><p class="bval">0.24</p></div>
+<div class="bline"><div class="bar c-vec" style="width:432px"></div><p class="bval">0.48</p></div>
+<div class="bline"><div class="bar c-graph" style="width:540px"></div><p class="bval"><b>0.60</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Comparison</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:684px"></div><p class="bval">0.76</p></div>
+<div class="bline"><div class="bar c-vec" style="width:864px"></div><p class="bval"><b>0.96</b></p></div>
+<div class="bline"><div class="bar c-graph" style="width:828px"></div><p class="bval">0.92</p></div>
+</div></div>
+</div>
+<aside>Bridge-comparison jumps from 0.72 to 0.96: the graph walks from each film to its director. Inference (“paternal grandfather”) and compositional (“birthplace of X’s father”) also gain. Plain comparison questions name both entities, so similarity search already works and vector RAG is slightly ahead. 25 questions per type.</aside>
+</section>
+
+<section id="demo">
+<div class="head">
+<p class="eyebrow">Live demo · Streamlit</p>
+<h2>One question, three systems, side by side</h2>
+</div>
+<p class="small"><b>“Which film has the director born first, Muž, který stoupl v ceně or Valdez Is Coming?”</b> Gold answer: Muž, který stoupl v ceně</p>
+<div class="cards">
+<div class="card"><p class="tag grey">LLM alone</p><h3>Valdez Is Coming</h3><p class="txt">Wrong: guesses from memory.</p></div>
+<div class="card cool"><p class="tag blue">Vector RAG</p><h3>Muž, který stoupl v ceně</h3><p class="txt">Right, but found only 2 of 4 gold paragraphs: both directors are missing.</p></div>
+<div class="card hot"><p class="tag">GraphRAG</p><h3>Muž, který stoupl v ceně</h3><p class="txt">Right, with 4 of 4 gold paragraphs. Its graph facts hold the chain:</p><p class="txt"><b>Podskalský</b>, born 1923<br><b>Sherin</b>, born 1930</p></div>
+</div>
+<aside>The demo also shows each system’s retrieved paragraphs, with gold and cited ones marked, and an interactive graph of the question’s neighbourhood. Benchmark questions replay from the cache, so it runs without any API quota. Switch to the demo here: python -m streamlit run app.py in the GraphRAG folder. Pick 2Wiki, type bridge_comparison, this question, and press Run. Show the three answers, then scroll to the graph: the red-ringed films connect to their directors, and hovering a director shows the birth date.</aside>
+</section>
+
+<section id="constraints" class="alt">
+<div class="head">
+<p class="eyebrow">Engineering</p>
+<h2>Building on free tiers</h2>
+</div>
+<div class="cards">
+<div class="card"><h3>Measured quotas</h3><p class="txt">Read real limits from API headers (Cerebras: 5 requests/min, 1M tokens/day) and sized the data to fit.</p></div>
+<div class="card"><h3>Cache and resume</h3><p class="txt">Every LLM call and embedding is cached, so a run stopped by the quota resumes next day at no cost.</p></div>
+<div class="card"><h3>Same-model fallback</h3><p class="txt">Groq ↔ Cerebras both serve gpt-oss-120b, so a fallback never changes the graph or the answers.</p></div>
+</div>
+<div class="cards">
+<div class="card"><h3>Embedding cap</h3><p class="txt">Gemini embeddings stopped at ~1,000 texts/day; switched to local BGE on CPU (3 minutes for all chunks).</p></div>
+<div class="card"><h3>Smart App Control</h3><p class="txt">Windows blocked new library builds; pinned older, widely used versions that load.</p></div>
+<div class="card"><h3>Unit tests</h3><p class="txt">Sentence splitting, triple scoring and the name guard each have unit tests.</p></div>
+</div>
+<aside>Most of the time went into making the pipeline survive free-tier limits. Caching made every stop resumable, and using the same model on two providers meant fallbacks never mixed models into the results.</aside>
+</section>
+
+<section id="limits">
+<div class="head">
+<p class="eyebrow">Honest limits</p>
+<h2>Limitations and next steps</h2>
+</div>
+<div class="cols">
+<div class="col">
+<h3>Limitations</h3>
+<ul class="list">
+<li>MuSiQue and HotpotQA ran on 20-question dev sets (free-tier quota)</li>
+<li>The model still answers “unknown” sometimes, even with the gold paragraphs in hand (2Wiki: 5 GraphRAG, 10 vector)</li>
+<li>Long chains break on one missing graph link: only 0.45 of MuSiQue questions get all gold paragraphs</li>
+<li>Global “main themes” questions (community summaries) not built</li>
+</ul>
+</div>
+<div class="col">
+<h3>Next steps</h3>
+<ul class="list">
+<li>Full-scale MuSiQue and HotpotQA runs</li>
+<li>A stricter answer prompt that never gives up when evidence is present</li>
+<li>Fuse 2-hop and PageRank: each wins on different question types</li>
+<li>Community detection and summaries on the arXiv corpus for global questions</li>
+</ul>
+</div>
+</div>
+<aside>The biggest caveat is scale on MuSiQue and HotpotQA. The clearest quick win is the answer prompt: several wrong answers were the model refusing to commit although retrieval had found every gold paragraph.</aside>
+</section>
+
+<section id="conclusion" class="dark" style="justify-content:center; gap:56px;">
+<div class="head">
+<p class="eyebrow">Conclusion</p>
+<h2>GraphRAG pays off when the reasoning runs through entities the question never names</h2>
+</div>
+<div class="stats">
+<div class="stat" style="border-top-color:#F0A06E;"><p class="num" style="color:#F0A06E;">+13 EM</p><p class="cap" style="color:#C9D3E3;">over vector RAG on 2Wiki (0.64 → 0.77)</p></div>
+<div class="stat" style="border-top-color:#C9D3E3;"><p class="num" style="color:#F7F6F2;">0.99 vs 0.66</p><p class="cap" style="color:#C9D3E3;">questions with every gold paragraph retrieved</p></div>
+<div class="stat" style="border-top-color:#C9D3E3;"><p class="num" style="color:#F7F6F2;">Never below</p><p class="cap" style="color:#C9D3E3;">vector RAG in Exact Match on all three benchmarks</p></div>
+</div>
+<p>Thank you · Questions?</p>
+<aside>Summary: an LLM-built knowledge graph turns multi-hop retrieval from guessing by similarity into following connections. It wins clearly where the bridge entity is unnamed, ties where similarity already finds the evidence, and costs one extraction pass per paragraph.</aside>
+</section>
+</body></html>

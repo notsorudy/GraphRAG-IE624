@@ -1,0 +1,24 @@
+<section id="resolution">
+<div class="head">
+<p class="eyebrow">Building the graph · entity resolution</p>
+<h2>Merging duplicate names without fusing family trees</h2>
+</div>
+<div class="cards">
+<div class="card">
+<p class="tag grey">Naive embedding merging</p>
+<p class="txt">Fused the <b>1st to 11th Earls of Shaftesbury</b> into one node, the <b>de Clare sisters</b> into another, and <b>Henry II with Edward II</b>.</p>
+<p class="txt">Fatal for “paternal grandfather” questions.</p>
+</div>
+<div class="card hot">
+<p class="tag">Guarded merging (ours)</p>
+<p class="txt">Merge only same-type names with high similarity <b>and</b> identical numbers and ordinals, every word of the shorter name inside the longer, checked across whole clusters.</p>
+<p class="txt">Keeps real variants: David Armstrong-Jones = Viscount Linley.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><p class="num">3,820</p><p class="cap">entities in the 2Wiki graph</p></div>
+<div class="stat"><p class="num">3,651</p><p class="cap">relation edges</p></div>
+<div class="stat hot"><p class="num">80/100</p><p class="cap">questions whose full gold reasoning path is in the graph</p></div>
+</div>
+<aside>Family members share surnames and embed very similarly, so plain embedding similarity merged whole dynasties. A strict name guard fixed it, and unit tests lock it in. 90 percent of gold facts and 80 of 100 complete reasoning paths are present in the graph: the ceiling for graph retrieval on 2Wiki.</aside>
+</section>

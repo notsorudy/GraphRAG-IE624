@@ -1,0 +1,36 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# local tool settings
+.claude/
+
+# caches: only the small replay cache is shipped (question entities + generated answers)
+cache/*
+!cache/replay_cache.sqlite
+
+# raw downloads (re-created by scripts/download_data.py)
+data/raw/
+
+# local backups
+outputs_backup_*/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# internal hand-off notes
+HANDOFF.md
+*.egg-info/

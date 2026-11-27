@@ -1,0 +1,13 @@
+<section id="demo">
+<div class="head">
+<p class="eyebrow">Live demo · Streamlit</p>
+<h2>One question, three systems, side by side</h2>
+</div>
+<p class="small"><b>“Which film has the director born first, Muž, který stoupl v ceně or Valdez Is Coming?”</b> Gold answer: Muž, který stoupl v ceně</p>
+<div class="cards">
+<div class="card"><p class="tag grey">LLM alone</p><h3>Valdez Is Coming</h3><p class="txt">Wrong: guesses from memory.</p></div>
+<div class="card cool"><p class="tag blue">Vector RAG</p><h3>Muž, který stoupl v ceně</h3><p class="txt">Right, but found only 2 of 4 gold paragraphs: both directors are missing.</p></div>
+<div class="card hot"><p class="tag">GraphRAG</p><h3>Muž, který stoupl v ceně</h3><p class="txt">Right, with 4 of 4 gold paragraphs. Its graph facts hold the chain:</p><p class="txt"><b>Podskalský</b>, born 1923<br><b>Sherin</b>, born 1930</p></div>
+</div>
+<aside>The demo also shows each system’s retrieved paragraphs, with gold and cited ones marked, and an interactive graph of the question’s neighbourhood. Benchmark questions replay from the cache, so it runs without any API quota. Switch to the demo here: python -m streamlit run app.py in the GraphRAG folder. Pick 2Wiki, type bridge_comparison, this question, and press Run. Show the three answers, then scroll to the graph: the red-ringed films connect to their directors, and hovering a director shows the birth date.</aside>
+</section>

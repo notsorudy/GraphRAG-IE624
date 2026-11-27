@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GraphRAG Study Guide</title>
+<style>
+:root{--ink:#14213D;--soft:#4A5568;--paper:#FBFAF7;--card:#FFFFFF;--line:#DDD7CC;--accent:#B04812;--blue:#2F6690;--green:#2E7D4F;--yellow:#FFF6DD;--orange:#FBEDE3;--bluebg:#EAF1F7;--greenbg:#EAF5EE}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ink:#E8ECF3;--soft:#B8C2D3;--paper:#12161F;--card:#1B2130;--line:#2E3648;--accent:#F0A06E;--blue:#8EB8DE;--green:#7CC79A;--yellow:#2A2618;--orange:#2D211A;--bluebg:#18222F;--greenbg:#16241C}}
+:root[data-theme="dark"]{--ink:#E8ECF3;--soft:#B8C2D3;--paper:#12161F;--card:#1B2130;--line:#2E3648;--accent:#F0A06E;--blue:#8EB8DE;--green:#7CC79A;--yellow:#2A2618;--orange:#2D211A;--bluebg:#18222F;--greenbg:#16241C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:40px;line-height:1.15;margin:0 0 8px}
+h2{font-size:28px;margin:56px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+h3{font-size:21px;margin:30px 0 8px}
+h4{font-size:17px;margin:20px 0 6px}
+p{margin:10px 0}
+a{color:var(--blue)}
+code,pre{font-family:Consolas,"Cascadia Mono",monospace;font-size:14.5px}
+code{background:var(--bluebg);padding:1px 5px;border-radius:4px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;overflow-x:auto;line-height:1.45}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--bluebg)}
+tr.hl td{background:var(--orange);font-weight:600}
+.sub{color:var(--soft);font-size:18px}
+.box{border-radius:10px;padding:14px 18px;margin:16px 0;border:1px solid var(--line);background:var(--card)}
+.box b.t{display:block;margin-bottom:4px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.simple{background:var(--greenbg);border-color:var(--green)} .simple b.t{color:var(--green)}
+.why{background:var(--orange);border-color:var(--accent)} .why b.t{color:var(--accent)}
+.ask{background:var(--bluebg);border-color:var(--blue)} .ask b.t{color:var(--blue)}
+.warn{background:var(--yellow);border-color:#C9A227} .warn b.t{color:#8A6D00}
+.toc{columns:2;column-gap:32px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 24px}
+.toc a{display:block;text-decoration:none;padding:2px 0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.flow span.s{background:var(--card);border:2px solid var(--line);border-radius:8px;padding:6px 10px;font-size:15px}
+.flow span.s.hot{border-color:var(--accent)}
+.flow span.a{color:var(--soft)}
+.qa{border-left:4px solid var(--blue);padding:4px 0 4px 14px;margin:14px 0}
+.qa .q{font-weight:700}
+.big{font-size:30px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.grid .box{margin:0}
+.footer{margin-top:60px;color:var(--soft);font-size:14px}
+@media print{body{background:#fff;color:#000;font-size:12pt}.wrap{max-width:none;padding:0}h2{page-break-before:always}h2.first{page-break-before:avoid}.box,.qa,table,pre{page-break-inside:avoid}.toc{columns:2}a{color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>GraphRAG — Complete Study Guide</h1>
+<p class="sub">Everything we built, why we built it that way, and how to answer questions about it. Written for someone new to the field, but covering every technical idea used.</p>
+<p class="sub">IE-624 Generative and Agentic AI · IIT Bombay · Akshat Sharma (23B0311), Rudraksh Sharma (23B2496) · Guide: Prof. Manjesh Kumar</p>
+
+<div class="box simple"><b class="t">How to use this guide</b>
+Read Part A (the 60-second story) first, then Part B (basic concepts) slowly. Parts C–N walk through the project step by step, each with <b>what</b>, <b>why</b>, and <b>numbers</b>. Part P is a list of likely viva questions with answers. Part Q is a one-page cheat sheet of numbers. To make a PDF: open in a browser, press <code>Ctrl + P</code>, choose “Save as PDF”.</div>
+
+<div class="toc">
+<a href="#a">A. The project in 60 seconds</a>
+<a href="#b">B. Basic concepts (LLMs, embeddings, RAG, graphs)</a>
+<a href="#c">C. The whole system on one example</a>
+<a href="#d">D. Step 1 — Environment & LLM setup</a>
+<a href="#e">E. Step 2 — Data</a>
+<a href="#f">F. Step 3 — Chunking</a>
+<a href="#g">G. Step 4 — Entity & relation extraction</a>
+<a href="#h">H. Step 5 — Entity resolution & the graph</a>
+<a href="#i">I. Step 6 — Community detection (skipped)</a>
+<a href="#j">J. Steps 7–9 — Retrieval</a>
+<a href="#k">K. Step 10 — Answer generation</a>
+<a href="#l">L. Step 11 — Evaluation & results</a>
+<a href="#m">M. Step 12 — The demo</a>
+<a href="#n">N. Engineering problems we solved</a>
+<a href="#o">O. Limitations & future work</a>
+<a href="#p">P. Likely questions & answers</a>
+<a href="#q">Q. Numbers cheat sheet</a>
+<a href="#r">R. Glossary</a>
+<a href="#s">S. Code map (which file does what)</a>
+</div>
+
+<!-- ================================================================ A -->
+<h2 id="a" class="first">A. The project in 60 seconds</h2>
+<p><b>Problem.</b> Large language models (LLMs) like ChatGPT sometimes make things up and don't know facts outside their training. The standard fix is <b>RAG</b> (Retrieval-Augmented Generation): before answering, search a document collection for relevant paragraphs and give them to the LLM. Normal RAG searches by <i>similarity of meaning</i> to the question. That fails for <b>multi-hop questions</b> — questions whose answer needs facts chained across several documents, where some of those documents don't look like the question at all.</p>
+<p><b>Our idea (GraphRAG).</b> Use an LLM to read every paragraph once and turn it into a <b>knowledge graph</b>: dots (entities like people, films, places) joined by labelled lines (relations like <i>directed</i>, <i>father_of</i>). At question time, find the question's entities in the graph and <b>walk along the connections</b> to collect the paragraphs the answer depends on.</p>
+<p><b>What we did.</b> Built the full pipeline ourselves in Python, on free LLM APIs: data → chunking → LLM extraction → entity resolution → graph → retrieval → answering → evaluation → demo app → slides. We compared three systems on three standard multi-hop benchmarks: the LLM alone, normal vector RAG, and our GraphRAG.</p>
+<p><b>Main result.</b> On 2WikiMultiHopQA (100 questions), Exact Match went <b>0.39 (LLM alone) → 0.64 (vector RAG) → 0.77 (GraphRAG)</b>. GraphRAG retrieved every needed paragraph for <b>99%</b> of questions vs <b>66%</b> for vector RAG. The improvement is statistically significant (p = 0.004). On the 20-question dev sets GraphRAG was slightly ahead on MuSiQue (EM 0.50 → 0.55) and <b>tied</b> on HotpotQA.</p>
+<div class="box why"><b class="t">The one-sentence conclusion</b>GraphRAG pays off when the reasoning chain passes through entities the question never names; when the question already names its evidence, plain similarity search is enough.</div>
+
+<!-- ================================================================ B -->
+<h2 id="b">B. Basic concepts you must know</h2>
+
+<h3>B1. Large Language Model (LLM)</h3>
+<p>A neural network (a <b>Transformer</b>) trained on huge amounts of text to predict the next word. Given a <i>prompt</i>, it continues the text — which lets it answer questions, summarise, or output structured data like JSON. We used <b>gpt-oss-120b</b>, an open-weight model released by OpenAI with 120 billion parameters, served for free by Groq and Cerebras.</p>
+<ul>
+<li><b>Token</b>: the unit an LLM reads/writes — roughly ¾ of an English word. “GraphRAG is great” ≈ 5 tokens. API limits and costs are counted in tokens.</li>
+<li><b>Context window</b>: how many tokens the model can read at once.</li>
+<li><b>Temperature</b>: randomness of the output. We used <b>0</b> (always pick the most likely word) so results are repeatable.</li>
+<li><b>Reasoning model</b>: gpt-oss “thinks” in hidden tokens before answering. We set <code>reasoning_effort: low</code> so it doesn't waste our token quota on long thinking.</li>
+<li><b>Hallucination</b>: when the model states something false confidently. RAG reduces this by grounding answers in retrieved text.</li>
+</ul>
+
+<h3>B2. Embeddings and cosine similarity</h3>
+<p>An <b>embedding model</b> turns a piece of text into a list of numbers (a <b>vector</b>) — ours outputs 768 numbers. It is trained so that texts with similar meaning get vectors pointing in similar directions.</p>
+<p><b>Cosine similarity</b> measures how similar two vectors' directions are: 1 = same meaning, 0 = unrelated. If vectors are normalised to length 1, cosine similarity is just the <b>dot product</b> (multiply matching numbers and add) — which is why our search is one matrix multiplication.</p>
+<div class="box simple"><b class="t">In simple words</b>An embedding is a “meaning fingerprint”. Similar meaning → similar fingerprint. Searching = comparing the question's fingerprint with every paragraph's fingerprint and taking the closest ones.</div>
+<p>We used <b>BGE-base-en-v1.5</b> (from BAAI), a popular open retrieval embedding model, run locally on the CPU. BGE expects a short instruction before <i>questions</i> (“Represent this sentence for searching relevant passages: ”) but not before passages — we follow that.</p>
+
+<h3>B3. RAG — Retrieval-Augmented Generation</h3>
+<div class="flow"><span class="s">Question</span><span class="a">→</span><span class="s">Retriever finds top-k paragraphs</span><span class="a">→</span><span class="s">LLM reads question + paragraphs</span><span class="a">→</span><span class="s">Answer (with citations)</span></div>
+<p>Introduced by Lewis et al. (2020). The <b>retriever</b> is usually a <b>vector search</b>: embed all paragraphs once, embed the question, return the k most similar. This is our <b>baseline</b> (“vector RAG”).</p>
+
+<h3>B4. Multi-hop questions — why vector RAG fails</h3>
+<p>A <b>hop</b> is one step of reasoning that needs one fact. Example (from our data):</p>
+<p><i>“Which film has the director born first, Muž, který stoupl v ceně or Valdez Is Coming?”</i></p>
+<ol>
+<li>Hop 1: Muž… was directed by <b>Zdeněk Podskalský</b>; Valdez Is Coming by <b>Edwin Sherin</b>. (in the film paragraphs)</li>
+<li>Hop 2: Podskalský was born 1923; Sherin 1930. (in the directors' paragraphs)</li>
+<li>Answer: Muž, který stoupl v ceně.</li>
+</ol>
+<p>The directors' paragraphs never mention the films' names, so they are not similar to the question — vector search doesn't find them. These intermediate entities are called <b>bridge entities</b>.</p>
+
+<h3>B5. Knowledge graph</h3>
+<p>A <b>graph</b> = <b>nodes</b> (dots) + <b>edges</b> (lines between dots). In a <b>knowledge graph</b>, nodes are entities and edges are relations. A fact is a <b>triple</b>: (head, relation, tail), e.g. <code>(Edwin Sherin, directed, Valdez Is Coming)</code>. Graphs make <i>connections</i> explicit, so you can follow them: from a film to its director to his birth date.</p>
+<ul>
+<li><b>Directed edge</b>: has a direction (A directed B).</li>
+<li><b>Neighbour</b>: a node directly connected to another. <b>k-hop neighbourhood</b>: all nodes reachable in ≤ k steps.</li>
+<li><b>Hub node</b>: a node with very many connections (e.g. “United States”).</li>
+<li><b>Connected component</b>: a group of nodes all reachable from each other.</li>
+</ul>
+
+<h3>B6. GraphRAG and related work (what to cite)</h3>
+<table>
+<tr><th>Work</th><th>Key idea</th><th>How we relate</th></tr>
+<tr><td>RAG (Lewis et al., 2020)</td><td>Retrieve passages, then generate</td><td>Our baseline</td></tr>
+<tr><td>Microsoft GraphRAG (Edge et al., 2024)</td><td>LLM builds entity graph; Leiden communities; community summaries for “global” questions</td><td>We borrowed the extraction style (label + description, gleaning test). We skipped communities (global questions) for time.</td></tr>
+<tr><td>HippoRAG (Gutiérrez et al., 2024)</td><td>Graph + Personalized PageRank from query entities; passage nodes</td><td>We implemented PPR as one retriever and passage (chunk) nodes in the graph</td></tr>
+<tr><td>LightRAG (Guo et al., 2024)</td><td>Cheaper graph RAG with dual-level retrieval</td><td>Background; motivates keeping cost low</td></tr>
+<tr><td>Think-on-Graph (Sun et al., 2024)</td><td>LLM explores the graph step by step</td><td>Background; more LLM calls per question than our approach</td></tr>
+</table>
+
+<!-- ================================================================ C -->
+<h2 id="c">C. The whole system on one example</h2>
+<p><b>Offline (once per corpus) — “indexing”:</b></p>
+<div class="flow"><span class="s">Paragraphs</span><span class="a">→</span><span class="s">Chunks (title + text)</span><span class="a">→</span><span class="s hot">LLM extracts entities & relations</span><span class="a">→</span><span class="s hot">Merge duplicate entities</span><span class="a">→</span><span class="s">Knowledge graph</span><span class="a">+</span><span class="s">BGE vectors</span></div>
+<p><b>Online (per question) — “query time”:</b></p>
+<div class="flow"><span class="s">Question</span><span class="a">→</span><span class="s">Find its entities (LLM)</span><span class="a">→</span><span class="s">Link to graph nodes</span><span class="a">→</span><span class="s hot">Walk 2 hops</span><span class="a">→</span><span class="s">Rank paragraphs</span><span class="a">→</span><span class="s">10 paragraphs + graph facts</span><span class="a">→</span><span class="s hot">LLM answer + citations</span></div>
+<p><b>On the Valdez question:</b></p>
+<ol>
+<li>Question entities found: “Muž, Který Stoupl V Ceně”, “Valdez Is Coming”.</li>
+<li>Linked to graph nodes for the two films (exact name match).</li>
+<li>Walk: film → <code>directed</code> edge → Podskalský / Sherin (1 hop) → their other connections (2 hops).</li>
+<li>Paragraphs scored by how many walked-to entities they mention → the two film paragraphs and the two director paragraphs rank top: <b>4/4 gold paragraphs</b> (vector RAG found 2/4).</li>
+<li>Graph facts added to the prompt: <code>Zdeněk Podskalský: date_of_birth=1923-02-18</code>, <code>Edwin Sherin: date_of_birth=1930-01-15</code>, plus <code>directed</code> edges.</li>
+<li>LLM answers “Muž, který stoupl v ceně” and cites the directors' paragraphs. ✔</li>
+</ol>
+
+<!-- ================================================================ D -->
+<h2 id="d">D. Step 1 — Environment and LLM setup</h2>
+<table>
+<tr><th>Decision</th><th>What we chose</th><th>Why</th></tr>
+<tr><td>Language / environment</td><td>Python 3.11 in a virtual environment (<code>venv</code>) kept <i>outside</i> OneDrive</td><td>Isolated packages; OneDrive would try to sync thousands of library files</td></tr>
+<tr><td>Framework</td><td>Plain Python + small libraries (no LangChain / LlamaIndex)</td><td>Every step visible and changeable — needed for experiments and for understanding. Frameworks hide the logic.</td></tr>
+<tr><td>Graph storage</td><td><b>NetworkX</b> (in-memory Python graph library)</td><td>Fast to iterate, has PageRank etc. built in; our graphs are small (~4k nodes). Neo4j (graph database) is only needed at much larger scale.</td></tr>
+<tr><td>LLM</td><td><b>gpt-oss-120b</b> via <b>Groq</b> and <b>Cerebras</b> free tiers; Gemini Flash-Lite for small side jobs</td><td>Free (student budget). Both Groq and Cerebras serve the <i>same</i> model, so falling back from one to the other never changes the model.</td></tr>
+</table>
+
+<h3>How we chose the model</h3>
+<p>Llama 3.3 70B (our first plan) was no longer offered. We ran a head-to-head extraction test on one passage: gpt-oss-120b produced valid JSON with 0 broken relations on both providers (1.0 s on Cerebras); Qwen 3.8 27B failed on Cerebras (empty output); Gemini 2.5 Flash was unavailable to new keys.</p>
+
+<h3>The LLM client (<code>src/graphrag/llm.py</code>) — four safety features</h3>
+<ol>
+<li><b>Cache</b>: every response is stored in a SQLite database keyed by (provider, model, prompt, settings). Re-running costs nothing; a run stopped by quota resumes exactly where it stopped. It also lets the demo replay answers with zero quota.</li>
+<li><b>Retry with exponential backoff</b>: on “too many requests” (HTTP 429) or server errors, wait 1 s, 2 s, 4 s… (or what the server's <code>Retry-After</code> header says), then retry.</li>
+<li><b>Fallback</b>: if a provider keeps failing, try the next one listed for that job (“role”) in <code>config.yaml</code>.</li>
+<li><b>Provenance</b>: every result records which provider and model actually answered.</li>
+</ol>
+<p>Roles: <b>extraction</b> (Cerebras first → Groq), <b>generation</b> (Groq first → Cerebras), <b>query_entities</b> and <b>summarization</b> (Gemini Flash-Lite first). All providers speak the same <b>OpenAI-compatible API</b>, so one client works for all — switching is just a URL and model name.</p>
+<div class="box why"><b class="t">Why the same model on fallback matters</b>If half the graph were extracted by model A and half by model B, entity names and relation labels would be written differently and the graph would be inconsistent. Likewise, if vector RAG were answered by one model and GraphRAG by another, the comparison would be unfair.</div>
+<p><b>Measured free quotas</b> (read from API response headers): Cerebras: 5 requests/min, 150/hour, 2,400/day, 1,000,000 tokens/day. Groq: 1,000 requests/day, 8,000 tokens/min (≈200k/day). Together ≈ 1.2M tokens/day — this set the size of our experiments.</p>
+
+<!-- ================================================================ E -->
+<h2 id="e">E. Step 2 — Data</h2>
+<h3>Benchmarks</h3>
+<table>
+<tr><th>Benchmark</th><th>What it is</th><th>Paragraphs per question</th><th>Question types</th></tr>
+<tr><td><b>2WikiMultiHopQA</b> (Ho et al., 2020)</td><td>Built from Wikipedia + Wikidata; entity chains; ships <b>gold triples</b></td><td>10</td><td>comparison, compositional, inference, bridge-comparison</td></tr>
+<tr><td><b>MuSiQue</b> (Trivedi et al., 2022)</td><td>2–4 hop questions composed so they can't be shortcut</td><td>20</td><td>2-hop, 3-hop, 4-hop</td></tr>
+<tr><td><b>HotpotQA</b> (Yang et al., 2018)</td><td>The classic 2-hop benchmark; many questions answerable from one paragraph</td><td>10</td><td>bridge, comparison</td></tr>
+<tr><td>arXiv abstracts</td><td>100 abstracts on RAG + knowledge graphs, for the demo</td><td>—</td><td>—</td></tr>
+</table>
+<p><b>Question types (2Wiki):</b> <i>comparison</i> — “Are X and Y in the same country?” (both entities named); <i>compositional</i> — “Where was X's father born?” (chain through an unnamed entity); <i>inference</i> — “Who is X's paternal grandfather?” (father of father); <i>bridge-comparison</i> — “Which film's director was born first?” (chain + comparison).</p>
+
+<h3>Key data terms</h3>
+<ul>
+<li><b>Gold paragraphs (supporting facts)</b>: the paragraphs that actually contain the answer chain. <b>Distractors</b>: similar-looking but irrelevant paragraphs included to make retrieval hard (“distractor setting”).</li>
+<li><b>Pooled corpus</b>: we took all paragraphs (gold + distractors) of our sampled questions and merged them into one shared collection, removing duplicates. So for each question the retriever must find 2–4 gold paragraphs among hundreds. (Same setup as HippoRAG.)</li>
+<li><b>Stratified sampling</b>: we picked an equal number of questions of each type (e.g. 25 of each of 2Wiki's 4 types) with a fixed random <b>seed (42)</b> so it's reproducible and we can report per-type results.</li>
+<li><b>Dev subset</b>: 20 of the questions, used for cheap experiments before full runs.</li>
+</ul>
+
+<h3>Scope we actually ran (because of the free quota and deadline)</h3>
+<table>
+<tr><th>Corpus</th><th>Questions</th><th>Docs / chunks</th></tr>
+<tr><td>2WikiMultiHopQA</td><td>100 (25 per type)</td><td>837 docs / 849 chunks</td></tr>
+<tr><td>MuSiQue dev</td><td>20 (7 two-hop, 7 three-hop, 6 four-hop)</td><td>381 docs / 382 chunks</td></tr>
+<tr><td>HotpotQA dev</td><td>20 (10 bridge, 10 comparison)</td><td>200 docs / 200 chunks</td></tr>
+<tr><td>arXiv</td><td>—</td><td>100 abstracts</td></tr>
+</table>
+<p>Data was downloaded through HuggingFace's JSON API (no <code>pyarrow</code> needed). Because the API rate-limits bulk downloads, we sampled from a random pool of 2,500 rows (25 random pages) per benchmark.</p>
+<div class="box ask"><b class="t">If asked “why only 20 questions on MuSiQue/HotpotQA?”</b>Building the graph costs ~1.5k LLM tokens per paragraph. MuSiQue's 100 questions bring 1,635 paragraphs (~2.4M tokens ≈ 2 days of free quota). With the deadline we ran 2Wiki fully and the other two at dev scale, and we say so openly.</div>
+
+<!-- ================================================================ F -->
+<h2 id="f">F. Step 3 — Chunking</h2>
+<p><b>Chunking</b> = cutting documents into the pieces we embed and retrieve. We measured our data first: paragraphs are short (median 60–108 tokens; arXiv abstracts 229).</p>
+<table>
+<tr><th>Decision</th><th>Choice</th><th>Why</th></tr>
+<tr><td>Chunk unit</td><td><b>Document-aware</b>: 1 paragraph / abstract = 1 chunk</td><td>Paragraphs are already self-contained units. Fixed-size windows would glue unrelated paragraphs together. Gold labels are per paragraph, so retrieval can be scored exactly.</td></tr>
+<tr><td>Max size</td><td>512 tokens; longer docs split at sentence boundaries with 1-sentence overlap</td><td>Only 14 of 3,756 docs needed splitting. 512 is BGE's input limit.</td></tr>
+<tr><td>Title</td><td><b>Prepend the title</b>: chunk text = “Title\nText”</td><td>42–63% of paragraphs say “He/She/The film…” instead of the name, and in 19–31% the subject's name appears only in the title. Without it, “He was born in 1942” is useless.</td></tr>
+</table>
+<p>Token counting used <code>tiktoken</code> (<code>o200k_base</code>, the tokenizer family of gpt-oss). Our sentence splitter avoids splitting at abbreviations like “Dr.”, “St.”, “J. R. R.” — a bug we found and fixed with unit tests.</p>
+<p><b>Overlap</b>: when a long document is split, the last sentence of one piece is repeated at the start of the next, so no fact is cut in half.</p>
+
+<!-- ================================================================ G -->
+<h2 id="g">G. Step 4 — Entity & relation extraction (building the graph's raw material)</h2>
+<p>Each chunk is sent to gpt-oss-120b with instructions to return <b>JSON</b> (a structured text format) listing entities and relations. We use the API's <b>JSON mode</b> so the output is always parseable.</p>
+<pre>{"chunks": [{"chunk": "C1",
+  "entities": [{"name": "Edwin Sherin", "type": "PERSON", "aliases": [],
+                "description": "American theatre and TV director.",
+                "attributes": {"date_of_birth": "1930-01-15", "nationality": "American"}}],
+  "relations": [{"source": "Edwin Sherin", "target": "Valdez Is Coming",
+                 "label": "directed", "description": "Sherin directed the 1971 film."}]}]}</pre>
+
+<h3>Design decisions</h3>
+<table>
+<tr><th>Decision</th><th>Choice</th><th>Why</th></tr>
+<tr><td>Entity types</td><td>10 fixed types + OTHER: PERSON, ORGANIZATION, LOCATION, CREATIVE_WORK, EVENT, AWARD, CONCEPT, METHOD, DATASET</td><td>Consistent and filterable; open types splinter (“politician”, “US politician”…)</td></tr>
+<tr><td>Relation format</td><td>Short snake_case <b>label</b> + one-sentence <b>description</b></td><td>Label is easy to match; description keeps nuance for the LLM later (Microsoft GraphRAG style)</td></tr>
+<tr><td>Dates & numbers</td><td>Stored as <b>attributes</b> on the entity, never as nodes</td><td>A node “1942” would link every person born in 1942 — a hub that lets the walk jump between strangers. Attributes still allow date comparisons.</td></tr>
+<tr><td>Aliases</td><td>Each entity lists other names used for it</td><td>Feeds entity resolution (e.g. Livilla = Claudia Livia Julia)</td></tr>
+<tr><td>Chunks per call</td><td><b>4</b></td><td>Experiment below</td></tr>
+<tr><td>Gleaning</td><td><b>No</b></td><td>Experiment below</td></tr>
+</table>
+<p><b>Batching</b>: sending several chunks per call (tagged [C1]…[C4]) saves quota because the long instructions are sent once per call instead of once per chunk. <b>Gleaning</b> (from Microsoft GraphRAG): a second call saying “you missed some entities, add them” — more recall but double the calls.</p>
+<p><b>Validation</b>: we drop relations that point to an entity not in the list (“dangling”), normalise types and labels, and if a batch fails we retry its chunks one by one.</p>
+
+<h3>The extraction experiment (a key result)</h3>
+<p>2Wiki gives <b>gold triples</b> for its questions, so we could measure extraction quality. Test: the 53 gold paragraphs of the 20 dev questions, 50 gold triples. A gold triple counts as found if we extracted an edge between the two entities (any label) or the head entity has the tail as an attribute (dates compared as dates; aliases and nationality words like French↔France allowed).</p>
+<table>
+<tr><th>Prompt · chunks per call</th><th>Gold triples found</th><th>Tokens per chunk</th></tr>
+<tr><td>v1 · 1</td><td>86%</td><td>2,191</td></tr>
+<tr><td>v1 · 4</td><td>88%</td><td>1,455</td></tr>
+<tr><td>v1 · 8</td><td>84%</td><td>1,137</td></tr>
+<tr><td>v1 · 4 + gleaning</td><td>94%</td><td>3,076</td></tr>
+<tr class="hl"><td>v2 · 4 (chosen)</td><td>94%</td><td>1,496</td></tr>
+<tr><td>v2 · 8</td><td>68% (output cut off, lazy)</td><td>1,175</td></tr>
+</table>
+<p>Prompt v2 explicitly asks for nationality and aliases and limits descriptions to 15 words. It reached gleaning's 94% in one pass, at half the tokens. With 8 chunks per call the longer v2 output overflowed and the model skimmed.</p>
+<div class="box why"><b class="t">Talking point</b>A better prompt was worth as much as a whole second LLM pass — measured, not guessed.</div>
+<p><b>Full run</b>: 2Wiki 849 chunks → 4,559 entity mentions, 3,707 relations (~0.9M tokens). MuSiQue dev 382 chunks, HotpotQA dev 200, arXiv 100.</p>
+
+<!-- ================================================================ H -->
+<h2 id="h">H. Step 5 — Entity resolution & building the graph</h2>
+<p><b>Entity resolution</b> = deciding which mentions refer to the same real thing, and merging them into one node. Without it, “Hubert Humphrey” in paragraph 1 and “Hubert Horatio Humphrey Jr.” in paragraph 7 would be separate dots, and facts from different paragraphs would never connect — which defeats multi-hop.</p>
+
+<h3>How we merge (three rules)</h3>
+<ol>
+<li><b>Exact</b>: same normalised name (lower-case, no accents/punctuation) and compatible type.</li>
+<li><b>Alias</b>: one mention's alias equals another mention's name.</li>
+<li><b>Embedding</b>: same type, BGE cosine similarity ≥ <b>0.82</b>, <i>and</i> a strict name check (the “guard”).</li>
+</ol>
+<p>Merges are tracked with <b>union-find</b> (a data structure that efficiently keeps track of which items belong to the same group as you keep joining pairs).</p>
+
+<h3>The family-tree bug (great story for the viva)</h3>
+<p>Our first version merged anything with similar embeddings. It fused the <b>1st to 11th Earls of Shaftesbury</b> into one node, the <b>de Clare sisters</b> into another, and <b>Henry II with Edward II</b> — family members share surnames and titles, so their names embed very similarly. On a benchmark full of “paternal grandfather” questions, that is fatal. We found it by <i>looking at the merged clusters</i>, not just counts.</p>
+<p><b>The guard</b> (an embedding merge happens only if all hold):</p>
+<ul>
+<li>Numbers, ordinals and Roman numerals identical (“10th Earl” ≠ “1st Earl”, “II” ≠ “III”).</li>
+<li>Shorter name has ≥ 2 words (one-word names like “Isa” only merge by exact name/alias).</li>
+<li>Every word of the shorter name appears in the longer one (a prefix counts: “Ed” ~ “Edwin”) → “Margaret de Clare” vs “Eleanor de Clare” fails.</li>
+<li>Longer name adds ≤ 2 extra words for people (middle names), ≤ 1 otherwise (blocks “X University” ~ “Alumni Association of X University”).</li>
+<li><b>Complete-link</b>: two clusters merge only if <i>every</i> pair of names across them passes — so a short name can't chain different people together (A~B, B~C ⇒ A~C).</li>
+</ul>
+<p>These rules are covered by unit tests (<code>tests/test_resolution.py</code>).</p>
+
+<h3>The graph structure</h3>
+<ul>
+<li><b>Entity nodes</b>: name, type, aliases, descriptions, attributes (e.g. birth date), and the chunk ids they came from.</li>
+<li><b>Chunk nodes</b>: one per paragraph, linked to each entity it mentions by a <code>mentioned_in</code> edge (HippoRAG-style). This lets a walk through entities end on paragraphs.</li>
+<li><b>Relation edges</b>: entity → entity with label, descriptions, source chunks and a weight (how many chunks state it).</li>
+</ul>
+<p>Stored as a NetworkX <code>MultiDiGraph</code> (directed, allows several edges between the same pair) and saved as JSON.</p>
+
+<h3>Numbers</h3>
+<table>
+<tr><th>2Wiki graph</th><th>Entities</th><th>Relation edges</th><th>Largest connected group</th><th>Gold triples in graph</th><th>Questions with full gold path</th></tr>
+<tr><td>Rules only (exact + alias)</td><td>3,911</td><td>3,673</td><td>754</td><td>228/252 (90%)</td><td>80/100</td></tr>
+<tr class="hl"><td>Rules + guarded embeddings (used)</td><td>3,820</td><td>3,651</td><td>1,259</td><td>228/252 (90%)</td><td>80/100</td></tr>
+</table>
+<p>Merges: 627 exact, 21 alias, 91 embedding. Embedding merges didn't change gold-path coverage but made the graph much more connected (+67% largest component). <b>80/100</b> is the ceiling for pure graph reasoning on 2Wiki.</p>
+
+<!-- ================================================================ I -->
+<h2 id="i">I. Step 6 — Community detection (planned, skipped)</h2>
+<p><b>Community detection</b> (e.g. the <b>Leiden</b> or Louvain algorithm) groups densely connected nodes into clusters (“communities”). Microsoft GraphRAG then asks an LLM to summarise each community, which helps <b>global</b> questions like “What are the main themes across these papers?” (as opposed to <b>local</b> questions about specific entities).</p>
+<p><b>Why we skipped it:</b> all three benchmarks ask local, entity-centric questions, so communities don't affect our results; given the deadline we spent the time on retrieval and evaluation. It's listed as future work (on the arXiv corpus).</p>
+
+<!-- ================================================================ J -->
+<h2 id="j">J. Steps 7–9 — Retrieval</h2>
+<h3>J1. Embeddings & vector index (Step 7)</h3>
+<p>All chunks embedded with BGE-base (768 numbers each, normalised). Search = multiply the question vector with the matrix of chunk vectors (NumPy) and take the largest scores — <b>exact</b> search in ~1 ms at our size. FAISS/ChromaDB (approximate nearest-neighbour libraries / vector databases) only pay off at millions of vectors.</p>
+<p>We first tried Gemini's embedding API but its free tier stopped at ~1,000 texts/day (we needed ~10,000), so we switched to local BGE (3 minutes on CPU for all chunks, unlimited). BGE also separated names better: true duplicates 0.83–0.92 cosine, look-alikes 0.62–0.72.</p>
+
+<h3>J2. Baseline: vector RAG (Step 8)</h3>
+<p>Embed the question (with BGE's query prefix), return the 10 most similar chunks.</p>
+
+<h3>J3. Graph retrievers (Step 9)</h3>
+<p><b>Finding the question's entities.</b> One short LLM call (Gemini Flash-Lite) lists the named entities in the question. Each is <b>linked</b> to graph nodes: exact name/alias match first (also ignoring “(film)” suffixes), then up to 2 nodes with BGE cosine ≥ 0.80. These linked nodes are the <b>seed nodes</b>. All 100 2Wiki questions got at least one seed.</p>
+
+<h4>(a) k-hop expansion — our chosen GraphRAG retriever</h4>
+<ol>
+<li>Seed nodes start with score = their link similarity (1.0 for exact matches).</li>
+<li>Walk along relation edges up to <b>2 hops</b>; each hop halves the score (neighbour gets 0.5 × parent's score).</li>
+<li>Each chunk's score = sum of the scores of the entities it mentions.</li>
+<li>Rank chunks by score (ties broken by vector similarity); return top 10.</li>
+</ol>
+<p>Intuition: paragraphs about the question's entities and their direct neighbours rank highest.</p>
+
+<h4>(b) Personalized PageRank (PPR) — HippoRAG's method</h4>
+<p><b>PageRank</b> (Google's original idea): imagine a random walker moving along edges; a node's score = how often the walker is there. <b>Personalized</b>: at each step, with probability (1 − α) the walker jumps back to a seed node. So nodes reachable from the seeds through many paths get high scores. We used α = 0.5 over the graph of entity + chunk nodes; a chunk's score is its PageRank value.</p>
+
+<h4>(c) Hybrid — Reciprocal Rank Fusion (RRF)</h4>
+<p>Combine two rankings: each chunk gets 1/(60 + rank in vector list) + 1/(60 + rank in PPR list). Simple, standard way to merge rankings without calibrating scores.</p>
+
+<h3>J4. How we scored retrieval (free — no LLM needed)</h3>
+<ul>
+<li><b>Recall@k</b>: fraction of a question's gold paragraphs found in the top k.</li>
+<li><b>All@k</b> (“all gold in top k”): fraction of questions where <i>every</i> gold paragraph is in the top k. This matters most for multi-hop: one missing link = can't answer.</li>
+</ul>
+
+<h3>J5. Retrieval results</h3>
+<table>
+<tr><th>All gold in top 10</th><th>Vector</th><th>k-hop</th><th>PPR</th><th>Hybrid</th></tr>
+<tr class="hl"><td>2Wiki (100 q)</td><td>0.66</td><td><b>0.99</b></td><td>0.97</td><td>0.87</td></tr>
+<tr><td>MuSiQue dev (20)</td><td>0.30</td><td>0.45</td><td>0.50</td><td><b>0.55</b></td></tr>
+<tr><td>HotpotQA dev (20)</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
+</table>
+<table>
+<tr><th>2Wiki, all gold in top 5, by type</th><th>Vector</th><th>k-hop</th><th>PPR</th></tr>
+<tr class="hl"><td>Bridge-comparison</td><td>0.04</td><td>0.72</td><td>0.80</td></tr>
+<tr><td>Compositional</td><td>0.48</td><td>0.92</td><td>0.88</td></tr>
+<tr><td>Inference</td><td>0.68</td><td>0.92</td><td>0.72</td></tr>
+<tr><td>Comparison</td><td>0.96</td><td>0.92</td><td>1.00</td></tr>
+</table>
+<p><b>Why we chose k-hop</b>: best overall on 2Wiki (0.87 all-gold@5, 0.99 @10), simplest and fastest. <b>Why hybrid was worse</b>: fusing with vector rankings re-introduced look-alike distractors the graph had filtered out. <b>Why HotpotQA shows no gain</b>: its questions usually name the paragraphs needed, so similarity already works (at top 5 vector was even better: 0.85 vs 0.55); at top 10 all methods find everything because each dev corpus is small (200 paragraphs).</p>
+
+<!-- ================================================================ K -->
+<h2 id="k">K. Step 10 — Answer generation</h2>
+<p>Three systems, same model (gpt-oss-120b), same settings, same number of paragraphs (<b>k = 10</b>):</p>
+<ul>
+<li><b>LLM alone</b>: just the question.</li>
+<li><b>Vector RAG</b>: question + top-10 vector chunks.</li>
+<li><b>GraphRAG</b>: question + top-10 k-hop chunks + up to 40 lines of <b>“knowledge graph facts”</b> — attributes and relations of the seed entities and their neighbours (e.g. <code>Edwin Sherin --directed--&gt; Valdez Is Coming</code>, <code>Edwin Sherin [PERSON]: date_of_birth=1930-01-15</code>).</li>
+</ul>
+<p>The model must return JSON: <code>{"answer": "&lt;short answer&gt;", "citations": [passage numbers]}</code>. Short answers are needed for Exact Match scoring; citations make answers verifiable (and let us measure citation precision).</p>
+<p><b>Why k = 10?</b> With 10, k-hop had all gold paragraphs for 99% of questions (vector 66%); 2Wiki chunks are ~100 tokens, so 10 cost only ~1k tokens. Same k for every system = fair comparison.</p>
+
+<!-- ================================================================ L -->
+<h2 id="l">L. Step 11 — Evaluation and results</h2>
+<h3>Metrics</h3>
+<ul>
+<li><b>Exact Match (EM)</b>: after normalisation (lower-case, remove punctuation and “a/an/the”, fold accents), is the prediction identical to the gold answer? Strict.</li>
+<li><b>F1</b>: word-overlap score between prediction and gold (precision = how many predicted words are correct; recall = how many gold words were predicted; F1 = their harmonic mean). Gives partial credit (“Egypt” vs “Ancient Egypt”).</li>
+<li><b>Accuracy (lenient)</b>: gold answer appears inside the prediction.</li>
+<li><b>Citation precision</b>: of the paragraphs the model cited, how many are gold.</li>
+</ul>
+<p>Normalisation is the standard SQuAD/HotpotQA one. After inspecting failures we added two fair rules: accents folded (Panamá = Panama) and full dates compared as dates (1810-01-12 = 12 January 1810), and re-scored saved answers (no new LLM calls). This changed 2Wiki EM slightly (vector 0.63→0.64, GraphRAG 0.75→0.77).</p>
+
+<h3>Final results</h3>
+<table>
+<tr><th>Benchmark</th><th>System</th><th>EM</th><th>F1</th><th>Acc</th><th>All gold retrieved</th><th>Citation precision</th></tr>
+<tr><td rowspan="3">2Wiki (100)</td><td>LLM alone</td><td>0.39</td><td>0.49</td><td>0.43</td><td>—</td><td>—</td></tr>
+<tr><td>Vector RAG</td><td>0.64</td><td>0.71</td><td>0.70</td><td>0.66</td><td>0.99</td></tr>
+<tr class="hl"><td>GraphRAG</td><td>0.77</td><td>0.83</td><td>0.84</td><td>0.99</td><td>0.98</td></tr>
+<tr><td rowspan="3">MuSiQue dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.33</td><td>0.30</td><td>—</td><td>—</td></tr>
+<tr><td>Vector RAG</td><td>0.50</td><td>0.55</td><td>0.50</td><td>0.30</td><td>0.91</td></tr>
+<tr><td>GraphRAG</td><td>0.55</td><td>0.62</td><td>0.55</td><td>0.45</td><td>0.84</td></tr>
+<tr><td rowspan="3">HotpotQA dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.47</td><td>0.30</td><td>—</td><td>—</td></tr>
+<tr><td>Vector RAG</td><td>0.55</td><td>0.76</td><td>0.60</td><td>1.00</td><td>0.93</td></tr>
+<tr><td>GraphRAG</td><td>0.55</td><td>0.74</td><td>0.60</td><td>1.00</td><td>0.95</td></tr>
+</table>
+<table>
+<tr><th>2Wiki accuracy by type (25 q each)</th><th>LLM alone</th><th>Vector</th><th>GraphRAG</th></tr>
+<tr class="hl"><td>Bridge-comparison</td><td>0.36</td><td>0.72</td><td>0.92</td></tr>
+<tr><td>Inference</td><td>0.36</td><td>0.64</td><td>0.88</td></tr>
+<tr><td>Compositional</td><td>0.24</td><td>0.48</td><td>0.64</td></tr>
+<tr><td>Comparison</td><td>0.76</td><td>0.96</td><td>0.92</td></tr>
+</table>
+<p>MuSiQue by hops (vector / GraphRAG accuracy): 2-hop 0.71 / 0.57, 3-hop 0.71 / 0.71, 4-hop 0.00 / 0.33 — only GraphRAG answered any 4-hop question.</p>
+
+<h3>Is the 2Wiki improvement real? (statistical significance)</h3>
+<p>We used <b>McNemar's test</b>, the standard test for comparing two systems on the <i>same</i> questions. It looks only at questions where the systems disagree: GraphRAG was right and vector wrong on <b>16</b> questions; vector right and GraphRAG wrong on <b>3</b>. If both were equally good these would split ~50/50; a 16-vs-3 split has probability <b>p = 0.004</b> (exact binomial test) — very unlikely to be luck. On the 20-question dev sets the systems disagreed on only 0–3 questions, so no conclusion is possible there (each question is worth 5 points).</p>
+
+<h3>How to interpret</h3>
+<ul>
+<li>Retrieval of any kind beats the LLM alone by 20–38 EM points: the LLM doesn't know these obscure Wikipedia facts.</li>
+<li>GraphRAG wins where reasoning passes through <b>unnamed bridge entities</b> (bridge-comparison: 0.72 → 0.92).</li>
+<li>It ties where the question already names its evidence (HotpotQA, comparison questions) and gains only a little where long chains break on one missing graph link (MuSiQue).</li>
+<li>It never scored below vector RAG on EM.</li>
+<li>Remaining errors: 5 GraphRAG “unknown” answers despite having the evidence (prompt issue), some genuine model mistakes, and some gold-label noise (gold “Irish” for “where did X's father die?”).</li>
+</ul>
+
+<!-- ================================================================ M -->
+<h2 id="m">M. Step 12 — The demo app</h2>
+<p>A <b>Streamlit</b> web app (<code>app.py</code>; Streamlit turns a Python script into a web page). Run from the GraphRAG folder:</p>
+<pre>C:\Users\rudra\.venvs\graphrag\Scripts\python.exe -m streamlit run app.py</pre>
+<p>Opens at <code>http://localhost:8501</code>. Pick a corpus and question (filter by type) or type your own; press Run. It shows LLM alone / Vector RAG / GraphRAG side by side with ✅/❌, each system's retrieved paragraphs (⭐ gold, 📌 cited), an interactive graph of the question's neighbourhood (made with <b>pyvis</b>, which uses the vis-network JavaScript library; red ring = question entity, green ring = entity from a gold paragraph, colour = type) and the exact graph facts GraphRAG received.</p>
+<p><b>Benchmark questions replay from the cache, so the demo works with zero API quota.</b> Typed-in questions need live quota. Best demo question: 2Wiki → type <code>bridge_comparison</code> → the Valdez question.</p>
+
+<!-- ================================================================ N -->
+<h2 id="n">N. Engineering problems we solved</h2>
+<table>
+<tr><th>Problem</th><th>Solution</th></tr>
+<tr><td>Free quotas run out mid-run</td><td>Cache every call (SQLite) → every script is resumable; measured limits from headers and sized experiments to fit</td></tr>
+<tr><td>Provider errors / rate limits</td><td>Retry with exponential backoff + same-model fallback (Cerebras ↔ Groq)</td></tr>
+<tr><td>Windows <b>Smart App Control</b> blocked new library DLLs (pandas, pydantic, pyarrow…)</td><td>Pinned older, widely used versions that load; launched Streamlit via <code>python -m</code> because pip's unsigned .exe launcher was blocked</td></tr>
+<tr><td>Gemini embedding free tier capped at ~1,000 texts/day</td><td>Switched to local BGE on CPU</td></tr>
+<tr><td>HuggingFace rate-limited downloads</td><td>Sampled 25 random pages per dataset, with backoff</td></tr>
+<tr><td>Groq returned malformed JSON once and crashed the run</td><td>Tolerant parsing; retry failed batches chunk by chunk; stop only after 3 whole batches fail (real quota exhaustion)</td></tr>
+<tr><td>Broken text encoding in 2Wiki (“PanamÃ¡”)</td><td>Repair function in the scorer</td></tr>
+<tr><td>Bugs in tricky logic</td><td>Unit tests for sentence splitting, triple scoring and the resolution guard</td></tr>
+</table>
+
+<!-- ================================================================ O -->
+<h2 id="o">O. Limitations & future work (say these before they ask)</h2>
+<ul>
+<li><b>Scale</b>: MuSiQue and HotpotQA only on 20-question dev sets; their corpora are small, which makes retrieval easier.</li>
+<li><b>“unknown” answers</b>: the prompt still allowed the model to give up (2Wiki: 5 GraphRAG, 10 vector) even when evidence was retrieved. A stricter prompt needs re-running all systems.</li>
+<li><b>Long chains</b>: a 3–4 hop chain breaks if one link is missing from the graph (only 0.45 of MuSiQue questions had all gold paragraphs with k-hop).</li>
+<li><b>Extraction errors</b> propagate: 90% of gold triples are in the 2Wiki graph; missing 10% caps graph reasoning.</li>
+<li><b>Indexing cost</b>: ~1.5k tokens per paragraph (one LLM pass over the whole corpus) — vector RAG needs none.</li>
+<li><b>No global search</b>: community summaries not built.</li>
+<li><b>Single run</b> at temperature 0 with one model; no human evaluation.</li>
+<li><b>Possible data contamination</b>: Wikipedia may be in the model's training data; the LLM-alone baseline (0.39) shows how much it knows on its own.</li>
+</ul>
+<p><b>Future work</b>: full-scale MuSiQue/HotpotQA; stricter answer prompt; fuse k-hop and PPR (they win on different types); question-type routing (use vector for comparison questions); community summaries for the arXiv corpus; Neo4j for larger graphs.</p>
+
+<!-- ================================================================ P -->
+<h2 id="p">P. Likely questions & answers</h2>
+
+<h3>About the idea</h3>
+<div class="qa"><p class="q">Q. What is GraphRAG in one line?</p><p>RAG where the retriever follows connections in a knowledge graph built from the documents, instead of only matching the question's wording.</p></div>
+<div class="qa"><p class="q">Q. Why does vector RAG fail on multi-hop questions?</p><p>It ranks paragraphs by similarity to the question. The second-hop paragraphs (about bridge entities like the director) don't resemble the question, so they're never retrieved. On 2Wiki bridge-comparison questions vector RAG retrieved all needed paragraphs for only 4% (top 5).</p></div>
+<div class="qa"><p class="q">Q. How is your work different from Microsoft GraphRAG?</p><p>Microsoft GraphRAG focuses on community summaries for global “sense-making” questions. We focus on local multi-hop QA: entity linking + graph traversal to fetch paragraphs, plus graph facts in the prompt, evaluated on multi-hop benchmarks against a vector baseline. We reused their extraction style and tested their gleaning idea.</p></div>
+<div class="qa"><p class="q">Q. How is it different from HippoRAG?</p><p>HippoRAG uses open information extraction and Personalized PageRank. We implemented PPR as one of four retrievers; on our 2Wiki data simple 2-hop expansion was slightly better overall (0.87 vs 0.85 all-gold@5), while PPR was better on bridge-comparison (0.80 vs 0.72).</p></div>
+
+<h3>About design choices</h3>
+<div class="qa"><p class="q">Q. Why didn't you use LangChain or LlamaIndex?</p><p>They hide the logic. We needed to change each stage (prompt, batching, resolution guard, retriever) and measure it; writing it ourselves made that possible and made us understand every step.</p></div>
+<div class="qa"><p class="q">Q. Why NetworkX and not Neo4j?</p><p>Our graphs have ~4k nodes and fit in memory; NetworkX has PageRank and traversal built in and is fast to iterate. Neo4j is for large, persistent, multi-user graphs.</p></div>
+<div class="qa"><p class="q">Q. Why gpt-oss-120b?</p><p>Free on two providers (same model on both, so fallback is consistent), strong at structured JSON output, and it won our extraction test (valid JSON, zero broken relations).</p></div>
+<div class="qa"><p class="q">Q. Why temperature 0?</p><p>Deterministic outputs → reproducible graphs and evaluations, and the cache stays valid.</p></div>
+<div class="qa"><p class="q">Q. Why one paragraph per chunk and not fixed 512-token windows?</p><p>Our documents are already short, self-contained paragraphs; windows would merge unrelated paragraphs. Paragraph chunks also match the benchmark's gold labels, so retrieval can be scored exactly.</p></div>
+<div class="qa"><p class="q">Q. Why prepend the title?</p><p>Many paragraphs refer to their subject only as “he/she/the film”; 19–31% never name it in the text. The title gives both the embedder and the extractor the subject.</p></div>
+<div class="qa"><p class="q">Q. Why are dates attributes and not nodes?</p><p>A date node like “1942” would connect everyone born that year — a hub that makes graph walks jump between unrelated people. As attributes they're still available for comparisons and appear in the graph facts.</p></div>
+<div class="qa"><p class="q">Q. What is gleaning and why didn't you use it?</p><p>A second LLM call asking for missed entities. It raised recall from 88% to 94% but doubled tokens. Our improved prompt v2 reached 94% in one pass at half the cost.</p></div>
+<div class="qa"><p class="q">Q. Why 4 chunks per LLM call?</p><p>Batching saves the repeated instructions. 4 per call gave 94% recall at 1.5k tokens/chunk; 8 per call dropped to 68% because the longer output got cut off and the model got lazy.</p></div>
+<div class="qa"><p class="q">Q. What is entity resolution and why is it important?</p><p>Merging different mentions of the same entity into one node. Without it, facts from different paragraphs don't connect and multi-hop walks break.</p></div>
+<div class="qa"><p class="q">Q. Why not just merge by embedding similarity?</p><p>Family members' names embed almost identically — it merged the 1st–11th Earls of Shaftesbury. We added a lexical guard (identical numbers/ordinals, word-subset, ≥2 words, few extra words, complete-link).</p></div>
+<div class="qa"><p class="q">Q. What is union-find? What is complete-link?</p><p>Union-find tracks groups as you merge pairs (nearly constant time per operation). Complete-link means two groups join only if every pair across them is compatible, preventing chains like A~B~C merging A with C.</p></div>
+<div class="qa"><p class="q">Q. Why BGE and not Gemini/OpenAI embeddings?</p><p>Gemini's free embedding tier stopped at ~1,000 texts/day; BGE-base is a strong open retrieval model, runs locally for free, and separated name variants well (0.83–0.92 vs 0.62–0.72).</p></div>
+<div class="qa"><p class="q">Q. Why exact NumPy search and not FAISS?</p><p>~850 chunks per corpus: exact search is ~1 ms. Approximate indexes help only at millions of vectors.</p></div>
+<div class="qa"><p class="q">Q. How do you find the entities in a question?</p><p>A short LLM call lists them; then exact name/alias match to graph nodes, else up to 2 nodes with embedding cosine ≥ 0.80. All 100 2Wiki questions got at least one linked node.</p></div>
+<div class="qa"><p class="q">Q. Explain k-hop scoring.</p><p>Seeds get their link score; each hop along a relation halves it (2 hops max); a paragraph's score is the sum of scores of entities it mentions; top 10 paragraphs are returned.</p></div>
+<div class="qa"><p class="q">Q. Explain Personalized PageRank.</p><p>A random walker moves along edges but jumps back to the question's entities with probability 0.5 each step; nodes visited often (reachable via many paths) score high; paragraphs are ranked by their score.</p></div>
+<div class="qa"><p class="q">Q. Why did hybrid do worse?</p><p>Fusing with vector rankings brought back look-alike distractor paragraphs that the graph had pushed down.</p></div>
+<div class="qa"><p class="q">Q. Why k = 10 paragraphs?</p><p>At 10, k-hop had all gold paragraphs for 99% of 2Wiki questions; paragraphs are short (~100 tokens), so it's cheap. Same k for all systems keeps it fair.</p></div>
+<div class="qa"><p class="q">Q. What are the “graph facts”?</p><p>Up to 40 lines listing relations and attributes (e.g. birth dates) of the question's entities and their neighbours, added to GraphRAG's prompt — the structured part of the context.</p></div>
+
+<h3>About evaluation</h3>
+<div class="qa"><p class="q">Q. What's the difference between EM and F1?</p><p>EM = the normalised answer must match exactly (0 or 1). F1 = word-overlap partial credit. EM is strict; F1 forgives extra/missing words.</p></div>
+<div class="qa"><p class="q">Q. What is All@k and why use it?</p><p>The share of questions with every gold paragraph in the top k. Multi-hop answers need all pieces, so partial recall can hide failures.</p></div>
+<div class="qa"><p class="q">Q. Is your improvement statistically significant?</p><p>On 2Wiki, yes: McNemar's test — GraphRAG right & vector wrong on 16 questions vs 3 the other way, p = 0.004. On the 20-question dev sets we make no claim.</p></div>
+<div class="qa"><p class="q">Q. Isn't 20 questions too few?</p><p>Yes, and we say so: each question is 5 points there. Our main claim rests on the 100-question 2Wiki evaluation. The dev sets are supporting evidence of where the method does and doesn't help.</p></div>
+<div class="qa"><p class="q">Q. You changed the metric after seeing results — isn't that cheating?</p><p>We only added standard, symmetric normalisation (accent folding, full-date equivalence) after seeing correct answers marked wrong (“Panama” vs “Panamá”). It applies equally to all systems; no new LLM calls; both versions are reported in the README (2Wiki EM before: 0.39/0.63/0.75, after: 0.39/0.64/0.77).</p></div>
+<div class="qa"><p class="q">Q. Why is GraphRAG slightly worse on comparison questions?</p><p>Both entities are named in the question, so vector search already finds both paragraphs (0.96); the graph adds neighbours that can distract. One question difference (0.96 vs 0.92 of 25).</p></div>
+<div class="qa"><p class="q">Q. Why no gain on HotpotQA?</p><p>Its questions usually name the needed paragraphs, so similarity suffices (all systems retrieved all gold paragraphs at top 10).</p></div>
+<div class="qa"><p class="q">Q. How do you know the extracted graph is accurate?</p><p>We measured it against 2Wiki's gold triples: 94% recall on the dev experiment; 90% of all 2Wiki questions' gold triples are in the final graph; 80/100 questions have their complete reasoning path.</p></div>
+<div class="qa"><p class="q">Q. Could the LLM just know the answers?</p><p>That's what the LLM-alone baseline measures: 0.39 on 2Wiki. Retrieval adds 25–38 points, so most correct answers come from the retrieved evidence.</p></div>
+
+<h3>About cost and practicality</h3>
+<div class="qa"><p class="q">Q. What does GraphRAG cost compared with vector RAG?</p><p>Indexing: one LLM pass over every paragraph (~1.5k tokens each; 2Wiki on the order of 1M tokens). Query time: one extra small LLM call to find entities. Vector RAG needs only embeddings.</p></div>
+<div class="qa"><p class="q">Q. Does it scale?</p><p>Extraction is linear in corpus size and parallelisable; the graph traversal is local (2 hops) so it's fast. For millions of documents we'd use a graph database (Neo4j) and an ANN vector index.</p></div>
+<div class="qa"><p class="q">Q. What if the extractor hallucinates a relation?</p><p>The graph would contain a wrong edge. Mitigations: every node/edge keeps its source chunk, the LLM sees the original paragraphs (not just the facts) and cites them, and dangling relations are dropped.</p></div>
+<div class="qa"><p class="q">Q. How do you handle API failures?</p><p>Cache, retry with backoff, same-model fallback between providers, chunk-by-chunk retry of failed batches; every script resumes after quota resets.</p></div>
+<div class="qa"><p class="q">Q. What would you do with more time?</p><p>Full-scale MuSiQue/HotpotQA, a stricter answer prompt, combine k-hop with PPR or route by question type, and community summaries for global questions on the arXiv corpus.</p></div>
+
+<!-- ================================================================ Q -->
+<h2 id="q">Q. Numbers cheat sheet</h2>
+<div class="grid">
+<div class="box why"><b class="t">2Wiki EM</b><span class="big">0.39 → 0.64 → 0.77</span><br>LLM alone → vector → GraphRAG</div>
+<div class="box why"><b class="t">All gold in top 10 (2Wiki)</b><span class="big">0.66 → 0.99</span><br>vector → k-hop</div>
+<div class="box why"><b class="t">Bridge-comparison</b><span class="big">0.72 → 0.92</span><br>accuracy, vector → GraphRAG<br>(retrieval@5: 0.04 → 0.72)</div>
+<div class="box why"><b class="t">Significance</b><span class="big">p = 0.004</span><br>McNemar, 16 vs 3 disagreements</div>
+<div class="box simple"><b class="t">Extraction</b><span class="big">94%</span><br>gold-triple recall, prompt v2, 4/call, 1.5k tok/chunk</div>
+<div class="box simple"><b class="t">2Wiki graph</b><span class="big">3,820 / 3,651</span><br>entities / relation edges; 80/100 full gold paths</div>
+<div class="box simple"><b class="t">Data</b><span class="big">100 + 20 + 20</span><br>2Wiki / MuSiQue dev / HotpotQA dev questions</div>
+<div class="box simple"><b class="t">Free quota</b><span class="big">~1.2M tok/day</span><br>Cerebras 1M + Groq ~200k</div>
+</div>
+<table>
+<tr><th>Setting</th><th>Value</th></tr>
+<tr><td>LLM</td><td>gpt-oss-120b, temperature 0, reasoning_effort low</td></tr>
+<tr><td>Embeddings</td><td>BAAI/bge-base-en-v1.5, 768-dim, CPU</td></tr>
+<tr><td>Chunks</td><td>1 paragraph each, max 512 tokens, title prepended, 1-sentence overlap</td></tr>
+<tr><td>Extraction</td><td>Prompt v2, 4 chunks/call, no gleaning, 10 entity types + OTHER</td></tr>
+<tr><td>Resolution</td><td>exact + alias + guarded embedding (cosine ≥ 0.82)</td></tr>
+<tr><td>Linking</td><td>exact/alias, else top-2 nodes with cosine ≥ 0.80</td></tr>
+<tr><td>Retriever</td><td>2-hop expansion, score halves per hop</td></tr>
+<tr><td>PPR</td><td>α = 0.5 &nbsp;·&nbsp; RRF constant 60</td></tr>
+<tr><td>Generation</td><td>k = 10 paragraphs + ≤ 40 graph-fact lines; JSON answer + citations</td></tr>
+<tr><td>Sampling</td><td>Stratified by type, seed 42; 20-question dev subset</td></tr>
+</table>
+
+<!-- ================================================================ R -->
+<h2 id="r">R. Glossary</h2>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Alias</td><td>Another name for the same entity (nickname, full name, other language)</td></tr>
+<tr><td>All@k</td><td>Share of questions with every gold paragraph in the top k results</td></tr>
+<tr><td>API</td><td>A way for programs to call a service over the internet (here: LLM providers)</td></tr>
+<tr><td>Attribute</td><td>A literal value stored on a node (date of birth, nationality)</td></tr>
+<tr><td>Backoff</td><td>Waiting longer after each failed attempt before retrying</td></tr>
+<tr><td>Bridge entity</td><td>An intermediate entity in the reasoning chain that the question doesn't name</td></tr>
+<tr><td>Cache</td><td>Stored results so repeating a request costs nothing</td></tr>
+<tr><td>Chunk</td><td>The unit of text we embed, extract from and retrieve (here: one paragraph)</td></tr>
+<tr><td>Citation precision</td><td>Share of cited paragraphs that are gold</td></tr>
+<tr><td>Community detection</td><td>Grouping densely connected nodes (Leiden, Louvain)</td></tr>
+<tr><td>Cosine similarity</td><td>Similarity of two vectors' directions (1 = same)</td></tr>
+<tr><td>Distractor</td><td>A similar-looking but irrelevant paragraph</td></tr>
+<tr><td>Embedding</td><td>A vector of numbers representing a text's meaning</td></tr>
+<tr><td>Entity / relation / triple</td><td>Thing / connection / (head, relation, tail) fact</td></tr>
+<tr><td>Entity linking</td><td>Matching a name in the question to a graph node</td></tr>
+<tr><td>Entity resolution</td><td>Merging mentions that refer to the same thing</td></tr>
+<tr><td>Exact Match (EM)</td><td>Normalised prediction equals gold answer</td></tr>
+<tr><td>F1</td><td>Harmonic mean of word-level precision and recall</td></tr>
+<tr><td>Gleaning</td><td>Extra LLM pass asking for missed entities</td></tr>
+<tr><td>Gold</td><td>The correct answer / paragraphs / triples given by the benchmark</td></tr>
+<tr><td>Hop</td><td>One reasoning step needing one fact</td></tr>
+<tr><td>JSON mode</td><td>API option forcing the model to output valid JSON</td></tr>
+<tr><td>k-hop expansion</td><td>Collecting all nodes within k steps of the seeds</td></tr>
+<tr><td>Knowledge graph</td><td>Entities as nodes, relations as edges</td></tr>
+<tr><td>McNemar's test</td><td>Significance test for two systems on the same items, using only disagreements</td></tr>
+<tr><td>Multi-hop QA</td><td>Questions needing facts from several documents chained together</td></tr>
+<tr><td>Personalized PageRank</td><td>Random-walk scoring that keeps restarting from chosen seed nodes</td></tr>
+<tr><td>Provenance</td><td>Recording where each fact/answer came from</td></tr>
+<tr><td>RAG</td><td>Retrieval-Augmented Generation: retrieve evidence, then let the LLM answer</td></tr>
+<tr><td>Recall@k</td><td>Share of gold paragraphs found in the top k</td></tr>
+<tr><td>RRF</td><td>Reciprocal Rank Fusion: merge rankings by summing 1/(60 + rank)</td></tr>
+<tr><td>Seed node</td><td>Graph node linked from the question, where traversal starts</td></tr>
+<tr><td>Stratified sampling</td><td>Sampling equal numbers from each category</td></tr>
+<tr><td>Temperature</td><td>Randomness of LLM output (0 = deterministic)</td></tr>
+<tr><td>Token</td><td>Unit of text for LLMs (~¾ of a word)</td></tr>
+<tr><td>Union-find</td><td>Data structure that tracks merged groups efficiently</td></tr>
+<tr><td>Vector search</td><td>Finding texts whose embeddings are closest to the query's</td></tr>
+</table>
+
+<!-- ================================================================ S -->
+<h2 id="s">S. Code map (which file does what)</h2>
+<p>Project folder: <code>C:\Users\rudra\OneDrive\Desktop\Semester 7\IE624\GraphRAG</code></p>
+<table>
+<tr><th>File</th><th>What it does</th></tr>
+<tr><td><code>config.yaml</code></td><td>All settings: providers, which model does which job, data sizes, chunking, extraction, resolution, retrieval, generation</td></tr>
+<tr><td><code>src/graphrag/llm.py</code></td><td>One <code>call(role, prompt)</code> for every LLM call: cache, retry, fallback, provenance</td></tr>
+<tr><td><code>src/graphrag/embeddings.py</code></td><td>BGE embeddings with a SQLite cache</td></tr>
+<tr><td><code>src/graphrag/chunking.py</code></td><td>Sentence splitter + document-aware chunker</td></tr>
+<tr><td><code>src/graphrag/extraction.py</code></td><td>Extraction prompt, batching, gleaning, JSON validation</td></tr>
+<tr><td><code>src/graphrag/triple_eval.py</code></td><td>Scores extracted triples against 2Wiki gold triples</td></tr>
+<tr><td><code>src/graphrag/graph.py</code></td><td>Entity resolution (union-find, guard) and graph construction</td></tr>
+<tr><td><code>src/graphrag/retrieval.py</code></td><td>Question entity linking + vector, k-hop, PPR, hybrid retrievers</td></tr>
+<tr><td><code>src/graphrag/generation.py</code></td><td>Builds the prompt (paragraphs + graph facts) and gets the answer</td></tr>
+<tr><td><code>src/graphrag/qa_metrics.py</code></td><td>EM, F1, accuracy with normalisation</td></tr>
+<tr><td><code>scripts/download_data.py</code></td><td>Downloads + samples the benchmarks and arXiv</td></tr>
+<tr><td><code>scripts/chunk_corpus.py</code></td><td>Chunks every corpus</td></tr>
+<tr><td><code>scripts/extraction_experiment.py</code></td><td>The batch-size / gleaning experiment</td></tr>
+<tr><td><code>scripts/extract_corpus.py</code></td><td>Full extraction (resumable)</td></tr>
+<tr><td><code>scripts/build_graph.py</code>, <code>graph_coverage.py</code></td><td>Builds graphs; checks gold-path coverage</td></tr>
+<tr><td><code>scripts/eval_retrieval.py</code></td><td>Recall@k / All@k for all retrievers</td></tr>
+<tr><td><code>scripts/run_qa.py</code>, <code>rescore_qa.py</code></td><td>Generates and scores answers</td></tr>
+<tr><td><code>app.py</code></td><td>Streamlit demo</td></tr>
+<tr><td><code>tests/</code></td><td>Unit tests (chunking, triple scoring, resolution guard)</td></tr>
+<tr><td><code>README.md</code></td><td>Setup, every decision and every results table</td></tr>
+<tr><td><code>presentation/</code></td><td>Slide source + offline HTML copy of the slides</td></tr>
+</table>
+<p>Pipeline order: <code>download_data → chunk_corpus → extract_corpus → build_graph → eval_retrieval → run_qa → rescore_qa</code>, then <code>streamlit run app.py</code>.</p>
+
+<p class="footer">Generated for the IE-624 GraphRAG presentation · all numbers from the project's saved outputs (outputs/ and README.md).</p>
+</div>
+</body>
+</html>

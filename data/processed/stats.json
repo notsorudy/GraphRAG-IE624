@@ -1,0 +1,310 @@
+{
+  "musique": {
+    "pool_size": 2417,
+    "questions": 100,
+    "dev": 20,
+    "types": {
+      "4hop": 33,
+      "2hop": 34,
+      "3hop": 33
+    },
+    "dev_types": {
+      "2hop": 7,
+      "3hop": 7,
+      "4hop": 6
+    },
+    "corpus_docs": 1635,
+    "avg_gold_per_q": 2.99,
+    "avg_words_per_doc": 82.6,
+    "total_words": 134978,
+    "chunking": {
+      "docs": 1635,
+      "chunks": 1636,
+      "split_docs": 1,
+      "mean_tokens": 118.1,
+      "max_tokens": 506,
+      "total_tokens": 193215
+    }
+  },
+  "hotpotqa": {
+    "pool_size": 2405,
+    "questions": 100,
+    "dev": 20,
+    "types": {
+      "bridge": 50,
+      "comparison": 50
+    },
+    "dev_types": {
+      "comparison": 10,
+      "bridge": 10
+    },
+    "corpus_docs": 984,
+    "avg_gold_per_q": 2.0,
+    "avg_words_per_doc": 87.2,
+    "total_words": 85796,
+    "chunking": {
+      "docs": 984,
+      "chunks": 985,
+      "split_docs": 1,
+      "mean_tokens": 126.4,
+      "max_tokens": 512,
+      "total_tokens": 124505
+    }
+  },
+  "twowiki": {
+    "pool_size": 2500,
+    "questions": 100,
+    "dev": 20,
+    "types": {
+      "comparison": 25,
+      "compositional": 25,
+      "bridge_comparison": 25,
+      "inference": 25
+    },
+    "dev_types": {
+      "bridge_comparison": 5,
+      "compositional": 5,
+      "comparison": 5,
+      "inference": 5
+    },
+    "corpus_docs": 837,
+    "avg_gold_per_q": 2.5,
+    "avg_words_per_doc": 65.4,
+    "total_words": 54714,
+    "chunking": {
+      "docs": 837,
+      "chunks": 849,
+      "split_docs": 12,
+      "mean_tokens": 100.5,
+      "max_tokens": 509,
+      "total_tokens": 85346
+    },
+    "extraction": {
+      "chunks": 849,
+      "entity_mentions": 4559,
+      "relations": 3707,
+      "by_provider": {
+        "cerebras": 800,
+        "groq": 49
+      },
+      "dangling_dropped": 47,
+      "bad_json": 0
+    },
+    "graph": {
+      "mentions": 4559,
+      "entities": 3820,
+      "merges": {
+        "exact": 627,
+        "alias": 21,
+        "embedding": 91
+      },
+      "relation_edges": 3651,
+      "chunk_nodes": 849,
+      "isolated_entities": 198,
+      "largest_component": 1259,
+      "components": 547,
+      "types": {
+        "PERSON": 1999,
+        "CREATIVE_WORK": 528,
+        "ORGANIZATION": 471,
+        "LOCATION": 451,
+        "OTHER": 142,
+        "EVENT": 114,
+        "AWARD": 67,
+        "CONCEPT": 43,
+        "METHOD": 5
+      },
+      "top_hubs": [
+        "Sidney Poitier (32)",
+        "Hubert Humphrey (29)",
+        "Aditya Chopra (23)",
+        "Howard Hawks (21)",
+        "Jesús Rosas Marcano (20)",
+        "Hans Barthold Andresen Butenschøn Jr. (20)",
+        "Rani Mukerji (18)",
+        "Manuel Sadosky (18)",
+        "Kenelm Foss (18)",
+        "John Candy (18)"
+      ],
+      "rules_only": {
+        "entities": 3911,
+        "relation_edges": 3673,
+        "largest_component": 754,
+        "isolated_entities": 203
+      }
+    }
+  },
+  "arxiv": {
+    "corpus_docs": 300,
+    "avg_words_per_doc": 169.2,
+    "total_words": 50751,
+    "years": {
+      "2023": 5,
+      "2024": 40,
+      "2025": 159,
+      "2026": 96
+    },
+    "chunking": {
+      "docs": 300,
+      "chunks": 300,
+      "split_docs": 0,
+      "mean_tokens": 251.8,
+      "max_tokens": 426,
+      "total_tokens": 75541
+    }
+  },
+  "_chunking_config": {
+    "unit": "document",
+    "max_tokens": 512,
+    "overlap_sentences": 1,
+    "prepend_title": true,
+    "tokenizer": "o200k_base"
+  },
+  "musique_dev": {
+    "extraction": {
+      "chunks": 382,
+      "entity_mentions": 2846,
+      "relations": 2177,
+      "by_provider": {
+        "cerebras": 280,
+        "groq": 102
+      },
+      "dangling_dropped": 112,
+      "bad_json": 0
+    },
+    "graph": {
+      "mentions": 2846,
+      "entities": 2369,
+      "merges": {
+        "exact": 439,
+        "alias": 7,
+        "embedding": 31
+      },
+      "relation_edges": 2152,
+      "chunk_nodes": 382,
+      "isolated_entities": 262,
+      "largest_component": 1075,
+      "components": 427,
+      "types": {
+        "LOCATION": 680,
+        "PERSON": 499,
+        "ORGANIZATION": 475,
+        "OTHER": 320,
+        "CREATIVE_WORK": 152,
+        "CONCEPT": 117,
+        "EVENT": 91,
+        "AWARD": 24,
+        "METHOD": 11
+      },
+      "top_hubs": [
+        "Black Death (37)",
+        "United States (20)",
+        "Manchester United (20)",
+        "Chelsea F.C. (19)",
+        "John Walfrid Nyquist (17)",
+        "FA Cup (17)",
+        "United States Navy (16)",
+        "Major League Baseball All-Star Game Most Valuable Player Award (16)",
+        "List of Oceanian countries by GDP (nominal) (16)",
+        "Carpetania (16)"
+      ]
+    }
+  },
+  "hotpotqa_dev": {
+    "extraction": {
+      "chunks": 200,
+      "entity_mentions": 1408,
+      "relations": 1160,
+      "by_provider": {
+        "cerebras": 200
+      },
+      "dangling_dropped": 20,
+      "bad_json": 0
+    },
+    "graph": {
+      "mentions": 1408,
+      "entities": 1088,
+      "merges": {
+        "exact": 293,
+        "alias": 15,
+        "embedding": 12
+      },
+      "relation_edges": 1123,
+      "chunk_nodes": 200,
+      "isolated_entities": 46,
+      "largest_component": 106,
+      "components": 124,
+      "types": {
+        "PERSON": 389,
+        "ORGANIZATION": 181,
+        "CREATIVE_WORK": 177,
+        "LOCATION": 138,
+        "OTHER": 77,
+        "EVENT": 64,
+        "CONCEPT": 36,
+        "AWARD": 24,
+        "METHOD": 2
+      },
+      "top_hubs": [
+        "Johnny Angel (17)",
+        "United States Supreme Court (16)",
+        "Weifang City (15)",
+        "Simon Pagenaud (14)",
+        "LCD Soundsystem (14)",
+        "I.O.I (14)",
+        "Escape the Fate (14)",
+        "D.Holic (14)",
+        "Bryant University (14)",
+        "Blessthefall (13)"
+      ]
+    }
+  },
+  "arxiv100": {
+    "extraction": {
+      "chunks": 100,
+      "entity_mentions": 601,
+      "relations": 446,
+      "by_provider": {
+        "cerebras": 100
+      },
+      "dangling_dropped": 14,
+      "bad_json": 0
+    },
+    "graph": {
+      "mentions": 601,
+      "entities": 435,
+      "merges": {
+        "exact": 147,
+        "alias": 9,
+        "embedding": 10
+      },
+      "relation_edges": 440,
+      "chunk_nodes": 100,
+      "isolated_entities": 33,
+      "largest_component": 260,
+      "components": 63,
+      "types": {
+        "METHOD": 174,
+        "CONCEPT": 92,
+        "OTHER": 74,
+        "DATASET": 60,
+        "ORGANIZATION": 16,
+        "CREATIVE_WORK": 13,
+        "PERSON": 4,
+        "EVENT": 2
+      },
+      "top_hubs": [
+        "Large Language Models (45)",
+        "knowledge graphs (44)",
+        "GraphRAG (23)",
+        "Retrieval-augmented generation (20)",
+        "Knowledge Graph-based Retrieval-Augmented Generation (18)",
+        "QMKGF (10)",
+        "GFM-RAG (8)",
+        "ChefMind (7)",
+        "mRAKL (6)",
+        "DO-RAG (6)"
+      ]
+    }
+  }
+}

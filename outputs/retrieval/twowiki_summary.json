@@ -1,0 +1,63 @@
+{
+ "summary": {
+  "vector": {
+   "R@2": 0.665,
+   "All@2": 0.36,
+   "R@5": 0.7875,
+   "All@5": 0.54,
+   "R@10": 0.8475,
+   "All@10": 0.66
+  },
+  "khop": {
+   "R@2": 0.69,
+   "All@2": 0.44,
+   "R@5": 0.95,
+   "All@5": 0.87,
+   "R@10": 0.995,
+   "All@10": 0.99
+  },
+  "ppr": {
+   "R@2": 0.6625,
+   "All@2": 0.38,
+   "R@5": 0.9275,
+   "All@5": 0.85,
+   "R@10": 0.985,
+   "All@10": 0.97
+  },
+  "hybrid": {
+   "R@2": 0.6825,
+   "All@2": 0.38,
+   "R@5": 0.875,
+   "All@5": 0.69,
+   "R@10": 0.9575,
+   "All@10": 0.87
+  }
+ },
+ "by_type_all5": {
+  "vector": {
+   "comparison": 0.96,
+   "compositional": 0.48,
+   "bridge_comparison": 0.04,
+   "inference": 0.68
+  },
+  "khop": {
+   "comparison": 0.92,
+   "compositional": 0.92,
+   "bridge_comparison": 0.72,
+   "inference": 0.92
+  },
+  "ppr": {
+   "comparison": 1.0,
+   "compositional": 0.88,
+   "bridge_comparison": 0.8,
+   "inference": 0.72
+  },
+  "hybrid": {
+   "comparison": 1.0,
+   "compositional": 0.76,
+   "bridge_comparison": 0.2,
+   "inference": 0.8
+  }
+ },
+ "no_seed": 0
+}

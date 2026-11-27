@@ -1,0 +1,35 @@
+<section id="pipeline" class="alt">
+<div class="head">
+<p class="eyebrow">Our approach</p>
+<h2>Build a knowledge graph once, then retrieve along its connections</h2>
+</div>
+<div class="lane">
+<p class="eyebrow">Indexing · once per corpus</p>
+<div class="flow">
+<div class="step"><p class="name">Chunking</p><p class="what">1 paragraph = 1 chunk, title prepended</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">LLM extraction</p><p class="what">entities, relations, dates, aliases</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Entity resolution</p><p class="what">merge duplicate names, guarded</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Knowledge graph</p><p class="what">entity + paragraph nodes</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Embeddings</p><p class="what">BGE vectors for chunks and names</p></div>
+</div>
+</div>
+<div class="lane">
+<p class="eyebrow">Answering · per question</p>
+<div class="flow">
+<div class="step"><p class="name">Question</p><p class="what">find its named entities</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Entity linking</p><p class="what">match them to graph nodes</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step hot"><p class="name">2-hop expansion</p><p class="what">walk relations, score paragraphs</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p class="name">Context</p><p class="what">10 paragraphs + graph facts</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step hot"><p class="name">LLM answer</p><p class="what">short answer + citations</p></div>
+</div>
+</div>
+<aside>Indexing runs once. Each paragraph goes to gpt-oss-120b, which returns entities and relations; duplicates are merged; the result is a graph whose nodes are entities and paragraphs. At question time we find the question’s entities, link them to graph nodes, walk two hops along relation edges and rank the paragraphs those entities came from. The LLM gets ten paragraphs plus a compact list of graph facts and returns a short answer with citations.</aside>
+</section>

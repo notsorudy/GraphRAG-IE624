@@ -1,0 +1,19 @@
+<section id="data">
+<div class="head">
+<p class="eyebrow">Setup</p>
+<h2>Three multi-hop benchmarks, one model</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:24%">Benchmark</th><th style="width:16%">Questions</th><th style="width:18%">Paragraphs</th><th style="width:42%">What it tests</th></tr>
+<tr><td>2WikiMultiHopQA</td><td>100</td><td>837</td><td>Entity chains and comparisons (“paternal grandfather”, “director born first”)</td></tr>
+<tr><td>MuSiQue (dev)</td><td>20</td><td>381</td><td>2–4 hop chains built to resist shortcuts</td></tr>
+<tr><td>HotpotQA (dev)</td><td>20</td><td>200</td><td>2-hop questions, often answerable by similarity alone</td></tr>
+<tr><td>arXiv (demo)</td><td>—</td><td>100</td><td>Abstracts on RAG and knowledge graphs</td></tr>
+</table>
+<div class="stats">
+<div class="stat"><p class="num">gpt-oss-120b</p><p class="cap">extraction and answers, via Groq and Cerebras free tiers (same model on both)</p></div>
+<div class="stat"><p class="num">BGE-base</p><p class="cap">local embeddings for chunks and entity names</p></div>
+<div class="stat"><p class="num">~1.2M</p><p class="cap">free tokens per day: this set the scale (2Wiki in full, dev sets elsewhere)</p></div>
+</div>
+<aside>Each benchmark question comes with its own gold paragraphs plus distractors; we pool them into one shared corpus, so the retriever has to find two to four gold paragraphs among hundreds. 2Wiki is evaluated on 100 stratified questions; MuSiQue and HotpotQA on 20-question dev sets because extraction on the free tier costs about 1.5k tokens per paragraph.</aside>
+</section>

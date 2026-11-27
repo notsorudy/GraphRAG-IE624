@@ -1,0 +1,134 @@
+# ---------------------------------------------------------------
+# LLM providers: all three expose an OpenAI-compatible API,
+# so one client works for every one of them.
+# ---------------------------------------------------------------
+providers:
+  groq:
+    base_url: https://api.groq.com/openai/v1
+    key_env: GROQ_API_KEY
+  gemini:
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    key_env: GEMINI_API_KEY
+  cerebras:
+    base_url: https://api.cerebras.ai/v1
+    key_env: CEREBRAS_API_KEY
+
+# ---------------------------------------------------------------
+# Roles: which model does which job, in fallback order.
+# Rule: within one role, fallbacks should be the SAME model on a
+# different provider wherever possible, so outputs stay consistent.
+# (Model names are confirmed by scripts/check_providers.py.)
+# ---------------------------------------------------------------
+# Model choice (tested 2026-11-20): gpt-oss-120b, served by BOTH Groq and
+# Cerebras -> fallback is the identical model. Valid JSON, 0 dangling relations
+# on the test passage. reasoning_effort: low keeps thinking-token cost down.
+roles:
+  extraction:        # entity/relation extraction, one call per chunk (bulk work)
+    # Cerebras first: fastest (~1s) and the larger daily token quota
+    - {provider: cerebras, model: gpt-oss-120b,        reasoning_effort: low}
+    - {provider: groq,     model: openai/gpt-oss-120b, reasoning_effort: low}
+  generation:        # final answers (must be fixed for a whole experiment)
+    - {provider: groq,     model: openai/gpt-oss-120b, reasoning_effort: low}
+    - {provider: cerebras, model: gpt-oss-120b,        reasoning_effort: low}
+  summarization:     # community summaries
+    - {provider: gemini,   model: gemini-3.1-flash-lite}
+    - {provider: cerebras, model: gpt-oss-120b,        reasoning_effort: low}
+  query_entities:    # list the entities named in a question (linked to nodes by embeddings)
+    - {provider: gemini,   model: gemini-3.1-flash-lite}
+    - {provider: groq,     model: openai/gpt-oss-120b, reasoning_effort: low}
+
+# ---------------------------------------------------------------
+# Step 2: data (decided 2026-11-20)
+# ---------------------------------------------------------------
+data:
+  seed: 42
+  n_questions: 100        # per benchmark, stratified by question type
+  n_dev: 20               # dev subset (taken from the 100) for cheap iteration
+  pool_pages: 25          # sample from 25 random pages (2,500 rows) per benchmark;
+                          # the HF API rate-limits full downloads of the bigger splits
+  benchmarks:
+    hotpotqa: {hf: hotpotqa/hotpot_qa,         config: distractor, split: validation}
+    twowiki:  {hf: framolfese/2WikiMultihopQA, config: default,    split: validation}
+    musique:  {hf: dgslibisey/MuSiQue,         config: default,    split: validation}
+  arxiv:
+    n_papers: 300
+    queries:              # run in order; results are merged until n_papers is reached
+      - 'abs:"retrieval augmented generation" AND abs:"knowledge graph"'
+      - 'abs:"retrieval augmented generation" AND abs:graph'
+      - 'abs:"knowledge graph" AND abs:"large language model" AND abs:"question answering"'
+
+# ---------------------------------------------------------------
+# Step 3: chunking (decided 2026-11-20)
+# ---------------------------------------------------------------
+chunking:
+  unit: document          # one paragraph/abstract = one chunk; split only if too long
+  max_tokens: 512         # incl. the title prefix; longer docs split at sentence boundaries
+  overlap_sentences: 1    # sentences repeated between consecutive pieces of a split doc
+  prepend_title: true     # chunk text = "<title>\n<text>" so pronouns have a subject
+  tokenizer: o200k_base   # tiktoken encoding in the same family as gpt-oss
+
+# ---------------------------------------------------------------
+# Step 4: entity & relation extraction (decided 2026-11-20)
+# ---------------------------------------------------------------
+extraction:
+  entity_types: [PERSON, ORGANIZATION, LOCATION, CREATIVE_WORK, EVENT, AWARD,
+                 CONCEPT, METHOD, DATASET, OTHER]
+  relations: label_plus_description   # snake_case label + one-sentence description
+  literals: attributes                # dates/numbers stored on entities, not as nodes
+  # dev experiment (2Wiki gold triples): prompt v2 + 4/call = 94% recall at 1.5k tokens/chunk;
+  # gleaning matched it only at 2x tokens; 8/call fell to 68% (truncated JSON, lazier output)
+  batch_size: 4                       # chunks per LLM call
+  glean: false                        # second "what did you miss?" pass
+  max_tokens: 8000                    # output budget per call (includes reasoning)
+
+# ---------------------------------------------------------------
+# Step 5 / 7: embeddings (decided 2026-11-20, revised same day)
+# Gemini embeddings were tried first but the free tier stopped at ~1,000 texts/day;
+# we need ~10k. Switched to local BGE-base on CPU: unlimited, ~3 min for all chunks,
+# and it separates name variants well (true duplicates 0.83-0.92, look-alikes 0.62-0.72).
+# ---------------------------------------------------------------
+embeddings:
+  provider: local
+  model: BAAI/bge-base-en-v1.5   # 768-dim, 512-token input (matches chunk max)
+  device: cpu
+  query_prefix: "Represent this sentence for searching relevant passages: "
+  batch_size: 100                # (gemini provider only)
+  cache_path: cache/embeddings.sqlite
+
+# ---------------------------------------------------------------
+# Step 5: entity resolution + graph (decided 2026-11-20)
+# ---------------------------------------------------------------
+resolution:
+  rules: [exact_name, alias]          # always merge (types must be compatible)
+  embedding_threshold: 0.82           # BGE scale; + same type + name guard (numbers/numerals must agree)
+graph:
+  chunk_nodes: true                   # entity -[mentioned_in]-> chunk links (HippoRAG style)
+
+# ---------------------------------------------------------------
+# Steps 7-9: retrieval (decided 2026-11-20)
+# ---------------------------------------------------------------
+retrieval:
+  index: numpy               # exact cosine search; ~1 ms at this corpus size
+  link_threshold: 0.80       # min cosine between a question entity and a node name
+  link_top: 2                # nodes linked per question entity
+  khop: 2                    # hops for the k-hop retriever
+  ppr_alpha: 0.5             # PageRank damping (HippoRAG uses 0.5)
+  rrf_k: 60                  # reciprocal-rank-fusion constant for hybrid
+  # 2Wiki result (All gold in top 5 / top 10): vector 0.54/0.66, khop 0.87/0.99,
+  # ppr 0.85/0.97, hybrid 0.69/0.87  ->  GraphRAG uses khop
+
+# ---------------------------------------------------------------
+# Step 10: generation (decided 2026-11-20)
+# ---------------------------------------------------------------
+generation:
+  systems: [none, vector, khop]   # LLM alone / baseline RAG / GraphRAG
+  k: 10                           # chunks in the prompt (same for every system)
+  max_graph_facts: 40             # lines of "knowledge graph facts" for GraphRAG
+  max_tokens: 2000
+
+llm:
+  temperature: 0.0       # deterministic output for reproducible graphs/evals
+  max_retries: 4         # per route, on rate-limit / server errors
+  max_backoff_s: 60
+  cache_path: cache/llm_cache.sqlite
+  replay_cache_path: cache/replay_cache.sqlite   # shipped in the repo: query entities + answers

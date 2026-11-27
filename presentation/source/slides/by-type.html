@@ -1,0 +1,34 @@
+<section id="by-type" class="alt">
+<div class="head">
+<p class="eyebrow">Where the graph helps · 2Wiki accuracy by question type</p>
+<h2>Biggest gains on bridge questions</h2>
+</div>
+<div class="legend">
+<div class="key"><div class="sw c-none"></div><p class="lab">LLM alone</p></div>
+<div class="key"><div class="sw c-vec"></div><p class="lab">Vector RAG</p></div>
+<div class="key"><div class="sw c-graph"></div><p class="lab">GraphRAG</p></div>
+</div>
+<div class="bars">
+<div class="brow"><p class="btype">Bridge-comparison</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:324px"></div><p class="bval">0.36</p></div>
+<div class="bline"><div class="bar c-vec" style="width:648px"></div><p class="bval">0.72</p></div>
+<div class="bline"><div class="bar c-graph" style="width:864px"></div><p class="bval"><b>0.96</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Inference</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:324px"></div><p class="bval">0.36</p></div>
+<div class="bline"><div class="bar c-vec" style="width:576px"></div><p class="bval">0.64</p></div>
+<div class="bline"><div class="bar c-graph" style="width:720px"></div><p class="bval"><b>0.80</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Compositional</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:216px"></div><p class="bval">0.24</p></div>
+<div class="bline"><div class="bar c-vec" style="width:432px"></div><p class="bval">0.48</p></div>
+<div class="bline"><div class="bar c-graph" style="width:540px"></div><p class="bval"><b>0.60</b></p></div>
+</div></div>
+<div class="brow"><p class="btype">Comparison</p><div class="bset">
+<div class="bline"><div class="bar c-none" style="width:684px"></div><p class="bval">0.76</p></div>
+<div class="bline"><div class="bar c-vec" style="width:864px"></div><p class="bval"><b>0.96</b></p></div>
+<div class="bline"><div class="bar c-graph" style="width:828px"></div><p class="bval">0.92</p></div>
+</div></div>
+</div>
+<aside>Bridge-comparison jumps from 0.72 to 0.96: the graph walks from each film to its director. Inference (“paternal grandfather”) and compositional (“birthplace of X’s father”) also gain. Plain comparison questions name both entities, so similarity search already works and vector RAG is slightly ahead. 25 questions per type.</aside>
+</section>

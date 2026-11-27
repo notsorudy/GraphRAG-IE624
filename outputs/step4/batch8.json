@@ -1,0 +1,5430 @@
+{
+ "twowiki-4def30195196#0": {
+  "entities": [
+   {
+    "name": "Adelqui Migliar",
+    "type": "PERSON",
+    "description": "Chilean film actor, director, writer and producer active in the silent era.",
+    "attributes": {
+     "date_of_birth": "1891-08-05",
+     "date_of_death": "1956-08-06"
+    }
+   },
+   {
+    "name": "Adelqui Millar",
+    "type": "PERSON",
+    "description": "Alternative name for Adelqui Migliar.",
+    "attributes": {}
+   },
+   {
+    "name": "Chile",
+    "type": "LOCATION",
+    "description": "Country in South America, birthplace of Adelqui Migliar.",
+    "attributes": {}
+   },
+   {
+    "name": "Concepción, Chile",
+    "type": "LOCATION",
+    "description": "City in Chile where Adelqui Migliar was born.",
+    "attributes": {}
+   },
+   {
+    "name": "Netherlands",
+    "type": "LOCATION",
+    "description": "Country where Adelqui Migliar lived and worked.",
+    "attributes": {}
+   },
+   {
+    "name": "United Kingdom",
+    "type": "LOCATION",
+    "description": "Country where Adelqui Migliar lived and worked.",
+    "attributes": {}
+   },
+   {
+    "name": "United States",
+    "type": "LOCATION",
+    "description": "Country where Adelqui Migliar lived and worked.",
+    "attributes": {}
+   },
+   {
+    "name": "Santiago, Chile",
+    "type": "LOCATION",
+    "description": "City in Chile where Adelqui Migliar died.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Adelqui Migliar",
+    "target": "Concepción, Chile",
+    "label": "born_in",
+    "description": "Adelqui Migliar was born in Concepción, Chile."
+   },
+   {
+    "source": "Adelqui Migliar",
+    "target": "Santiago, Chile",
+    "label": "died_in",
+    "description": "Adelqui Migliar died in Santiago, Chile."
+   },
+   {
+    "source": "Adelqui Migliar",
+    "target": "Netherlands",
+    "label": "lived_in",
+    "description": "Adelqui Migliar lived in the Netherlands."
+   },
+   {
+    "source": "Adelqui Migliar",
+    "target": "United Kingdom",
+    "label": "lived_in",
+    "description": "Adelqui Migliar lived in the United Kingdom."
+   },
+   {
+    "source": "Adelqui Migliar",
+    "target": "United States",
+    "label": "lived_in",
+    "description": "Adelqui Migliar lived in the United States."
+   },
+   {
+    "source": "Adelqui Migliar",
+    "target": "Adelqui Millar",
+    "label": "also_known_as",
+    "description": "Adelqui Migliar is also known as Adelqui Millar."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-3d41a24c62c3#0": {
+  "entities": [
+   {
+    "name": "Claudia Livia Julia",
+    "type": "PERSON",
+    "description": "Roman noblewoman known as Livilla, daughter of Nero Claudius Drusus and Antonia Minor.",
+    "attributes": {
+     "date_of_birth": "0013-01-01",
+     "date_of_death": "0031-01-01"
+    }
+   },
+   {
+    "name": "Livilla",
+    "type": "PERSON",
+    "description": "Family nickname of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Nero Claudius Drusus",
+    "type": "PERSON",
+    "description": "Roman general, father of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Antonia Minor",
+    "type": "PERSON",
+    "description": "Roman noblewoman, mother of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Claudius",
+    "type": "PERSON",
+    "description": "Roman Emperor, brother of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Germanicus",
+    "type": "PERSON",
+    "description": "Roman general, brother of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Caligula",
+    "type": "PERSON",
+    "description": "Roman Emperor, nephew of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Nero",
+    "type": "PERSON",
+    "description": "Roman Emperor, great‑nephew of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Tiberius",
+    "type": "PERSON",
+    "description": "Roman Emperor, uncle and father‑in‑law of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Gaius Caesar",
+    "type": "PERSON",
+    "description": "Grandson of Augustus, first husband of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Drusus the Younger",
+    "type": "PERSON",
+    "description": "Son of Tiberius, second husband of Claudia Livia Julia.",
+    "attributes": {}
+   },
+   {
+    "name": "Sejanus",
+    "type": "PERSON",
+    "description": "Roman politician alleged to have been aided by Livilla in poisoning her second husband.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Nero Claudius Drusus",
+    "label": "child_of",
+    "description": "Claudia Livia Julia was the daughter of Nero Claudius Drusus."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Antonia Minor",
+    "label": "child_of",
+    "description": "Claudia Livia Julia was the daughter of Antonia Minor."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Claudius",
+    "label": "sibling_of",
+    "description": "Claudia Livia Julia was the sister of Emperor Claudius."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Germanicus",
+    "label": "sibling_of",
+    "description": "Claudia Livia Julia was the sister of General Germanicus."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Caligula",
+    "label": "aunt_of",
+    "description": "Claudia Livia Julia was the paternal aunt of Emperor Caligula."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Nero",
+    "label": "great_aunt_of",
+    "description": "Claudia Livia Julia was the maternal great‑aunt of Emperor Nero."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Tiberius",
+    "label": "niece_of",
+    "description": "Claudia Livia Julia was the niece of Emperor Tiberius."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Tiberius",
+    "label": "daughter_in_law_of",
+    "description": "Claudia Livia Julia was the daughter‑in‑law of Emperor Tiberius."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Gaius Caesar",
+    "label": "spouse_of",
+    "description": "Claudia Livia Julia was first married to Gaius Caesar."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Drusus the Younger",
+    "label": "spouse_of",
+    "description": "Claudia Livia Julia was later married to Drusus the Younger."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Sejanus",
+    "label": "allegedly_assisted",
+    "description": "Livilla allegedly helped Sejanus poison her second husband."
+   },
+   {
+    "source": "Claudia Livia Julia",
+    "target": "Livilla",
+    "label": "also_known_as",
+    "description": "Claudia Livia Julia was commonly known by the nickname Livilla."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-79d461242999#0": {
+  "entities": [
+   {
+    "name": "Galeazzo Maria Sforza",
+    "type": "PERSON",
+    "description": "Fifth Duke of Milan from 1466 until his assassination in 1476.",
+    "attributes": {
+     "date_of_birth": "1444-01-24",
+     "date_of_death": "1476-12-26"
+    }
+   },
+   {
+    "name": "Francesco Sforza",
+    "type": "PERSON",
+    "description": "Condottiero and father of Galeazzo Maria Sforza, ally of Cosimo de' Medici.",
+    "attributes": {}
+   },
+   {
+    "name": "Bianca Maria Visconti",
+    "type": "PERSON",
+    "description": "Mother of Galeazzo Maria Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Dorotea Gonzaga",
+    "type": "PERSON",
+    "description": "First wife of Galeazzo Maria Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Bona of Savoy",
+    "type": "PERSON",
+    "description": "Second wife of Galeazzo Maria Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Cosimo de' Medici",
+    "type": "PERSON",
+    "description": "Florentine statesman allied with Francesco Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Duke of Milan",
+    "type": "OTHER",
+    "description": "Noble title held by Galeazzo Maria Sforza.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Galeazzo Maria Sforza",
+    "target": "Duke of Milan",
+    "label": "held_title",
+    "description": "Galeazzo Maria Sforza was the Duke of Milan."
+   },
+   {
+    "source": "Galeazzo Maria Sforza",
+    "target": "Francesco Sforza",
+    "label": "child_of",
+    "description": "Galeazzo Maria Sforza was the son of Francesco Sforza."
+   },
+   {
+    "source": "Galeazzo Maria Sforza",
+    "target": "Bianca Maria Visconti",
+    "label": "child_of",
+    "description": "Galeazzo Maria Sforza was the son of Bianca Maria Visconti."
+   },
+   {
+    "source": "Galeazzo Maria Sforza",
+    "target": "Dorotea Gonzaga",
+    "label": "spouse_of",
+    "description": "Galeazzo Maria Sforza was first married to Dorotea Gonzaga."
+   },
+   {
+    "source": "Galeazzo Maria Sforza",
+    "target": "Bona of Savoy",
+    "label": "spouse_of",
+    "description": "Galeazzo Maria Sforza later married Bona of Savoy."
+   },
+   {
+    "source": "Francesco Sforza",
+    "target": "Cosimo de' Medici",
+    "label": "ally_of",
+    "description": "Francesco Sforza was an ally of Cosimo de' Medici."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-9b7a1a051e3a#0": {
+  "entities": [
+   {
+    "name": "Valdez Is Coming",
+    "type": "CREATIVE_WORK",
+    "description": "1971 American western film.",
+    "attributes": {
+     "release_year": "1971",
+     "country": "United States"
+    }
+   },
+   {
+    "name": "Edwin Sherin",
+    "type": "PERSON",
+    "description": "Director of the film Valdez Is Coming.",
+    "attributes": {}
+   },
+   {
+    "name": "Burt Lancaster",
+    "type": "PERSON",
+    "description": "Actor starring in Valdez Is Coming.",
+    "attributes": {}
+   },
+   {
+    "name": "Susan Clark",
+    "type": "PERSON",
+    "description": "Actress starring in Valdez Is Coming.",
+    "attributes": {}
+   },
+   {
+    "name": "Richard Jordan",
+    "type": "PERSON",
+    "description": "Actor starring in Valdez Is Coming.",
+    "attributes": {}
+   },
+   {
+    "name": "Jon Cypher",
+    "type": "PERSON",
+    "description": "Actor starring in Valdez Is Coming.",
+    "attributes": {}
+   },
+   {
+    "name": "Elmore Leonard",
+    "type": "PERSON",
+    "description": "Author of the novel on which Valdez Is Coming is based.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Edwin Sherin",
+    "target": "Valdez Is Coming",
+    "label": "directed",
+    "description": "Edwin Sherin directed the film Valdez Is Coming."
+   },
+   {
+    "source": "Burt Lancaster",
+    "target": "Valdez Is Coming",
+    "label": "starred_in",
+    "description": "Burt Lancaster starred in Valdez Is Coming."
+   },
+   {
+    "source": "Susan Clark",
+    "target": "Valdez Is Coming",
+    "label": "starred_in",
+    "description": "Susan Clark starred in Valdez Is Coming."
+   },
+   {
+    "source": "Richard Jordan",
+    "target": "Valdez Is Coming",
+    "label": "starred_in",
+    "description": "Richard Jordan starred in Valdez Is Coming."
+   },
+   {
+    "source": "Jon Cypher",
+    "target": "Valdez Is Coming",
+    "label": "starred_in",
+    "description": "Jon Cypher starred in Valdez Is Coming."
+   },
+   {
+    "source": "Valdez Is Coming",
+    "target": "Elmore Leonard",
+    "label": "based_on_novel_by",
+    "description": "Valdez Is Coming is based on a novel by Elmore Leonard."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-ccbf2138fe22#0": {
+  "entities": [
+   {
+    "name": "Thomas Palaiologos",
+    "type": "PERSON",
+    "description": "Despot of the Morea and claimant to the Byzantine imperial title.",
+    "attributes": {
+     "date_of_birth": "1409",
+     "date_of_death": "1465-05-12"
+    }
+   },
+   {
+    "name": "Morea",
+    "type": "LOCATION",
+    "description": "Peninsula in the Peloponnese where Thomas ruled as Despot.",
+    "attributes": {}
+   },
+   {
+    "name": "Mehmed II",
+    "type": "PERSON",
+    "description": "Ottoman sultan who invaded the Morea and conquered Constantinople.",
+    "attributes": {}
+   },
+   {
+    "name": "Pope Pius II",
+    "type": "PERSON",
+    "description": "Pope who recognized Thomas Palaiologos as the rightful Emperor of Constantinople.",
+    "attributes": {}
+   },
+   {
+    "name": "Andreas Palaiologos",
+    "type": "PERSON",
+    "description": "Eldest son of Thomas Palaiologos who maintained his father's claims after death.",
+    "attributes": {}
+   },
+   {
+    "name": "John VIII Palaiologos",
+    "type": "PERSON",
+    "description": "Older brother of Thomas Palaiologos, Byzantine emperor.",
+    "attributes": {}
+   },
+   {
+    "name": "Constantine XI Palaiologos",
+    "type": "PERSON",
+    "description": "Older brother of Thomas Palaiologos, last Byzantine emperor.",
+    "attributes": {}
+   },
+   {
+    "name": "Demetrios Palaiologos",
+    "type": "PERSON",
+    "description": "Brother of Thomas Palaiologos who fought him over the Morea.",
+    "attributes": {}
+   },
+   {
+    "name": "Constantinople",
+    "type": "LOCATION",
+    "description": "Capital of the Byzantine Empire, conquered by the Ottomans in 1453.",
+    "attributes": {}
+   },
+   {
+    "name": "Rome",
+    "type": "LOCATION",
+    "description": "City where Thomas Palaiologos lived in exile.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Morea",
+    "label": "despot_of",
+    "description": "Thomas Palaiologos was Despot of the Morea."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "John VIII Palaiologos",
+    "label": "brother_of",
+    "description": "Thomas Palaiologos was the younger brother of John VIII Palaiologos."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Constantine XI Palaiologos",
+    "label": "brother_of",
+    "description": "Thomas Palaiologos was the younger brother of Constantine XI Palaiologos."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Demetrios Palaiologos",
+    "label": "warred_against",
+    "description": "Thomas Palaiologos warred against his brother Demetrios over the Morea."
+   },
+   {
+    "source": "Mehmed II",
+    "target": "Morea",
+    "label": "invaded",
+    "description": "Mehmed II invaded the Morea."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Rome",
+    "label": "fled_to",
+    "description": "Thomas Palaiologos fled to Rome after the Ottoman conquest."
+   },
+   {
+    "source": "Pope Pius II",
+    "target": "Thomas Palaiologos",
+    "label": "recognized_as",
+    "description": "Pope Pius II recognized Thomas Palaiologos as the rightful Emperor of Constantinople."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Andreas Palaiologos",
+    "label": "parent_of",
+    "description": "Andreas Palaiologos was the oldest son of Thomas Palaiologos."
+   },
+   {
+    "source": "Thomas Palaiologos",
+    "target": "Constantinople",
+    "label": "claimed_title_of",
+    "description": "Thomas Palaiologos claimed the title Emperor of Constantinople."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-230807363487#0": {
+  "entities": [
+   {
+    "name": "Horror Story",
+    "type": "CREATIVE_WORK",
+    "description": "2013 Bollywood dramatic horror film.",
+    "attributes": {
+     "release_date": "2013-09-13",
+     "country": "India"
+    }
+   },
+   {
+    "name": "Vikram Bhatt",
+    "type": "PERSON",
+    "description": "Writer of the film Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "Ayush Raina",
+    "type": "PERSON",
+    "description": "Director of the film Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "Ravish Desai",
+    "type": "PERSON",
+    "description": "Actor starring in Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "Hasan Zaidi",
+    "type": "PERSON",
+    "description": "Actor starring in Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "Karan Kundra",
+    "type": "PERSON",
+    "description": "Television actor making his Bollywood debut in Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "Stephen King",
+    "type": "PERSON",
+    "description": "Author of the short story 1408, which inspired Horror Story.",
+    "attributes": {}
+   },
+   {
+    "name": "1408",
+    "type": "CREATIVE_WORK",
+    "description": "Short story by Stephen King.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Vikram Bhatt",
+    "target": "Horror Story",
+    "label": "written_by",
+    "description": "Vikram Bhatt wrote Horror Story."
+   },
+   {
+    "source": "Ayush Raina",
+    "target": "Horror Story",
+    "label": "directed",
+    "description": "Ayush Raina directed Horror Story."
+   },
+   {
+    "source": "Ravish Desai",
+    "target": "Horror Story",
+    "label": "starred_in",
+    "description": "Ravish Desai starred in Horror Story."
+   },
+   {
+    "source": "Hasan Zaidi",
+    "target": "Horror Story",
+    "label": "starred_in",
+    "description": "Hasan Zaidi starred in Horror Story."
+   },
+   {
+    "source": "Karan Kundra",
+    "target": "Horror Story",
+    "label": "debut_of",
+    "description": "Horror Story was the Bollywood movie debut of Karan Kundra."
+   },
+   {
+    "source": "Horror Story",
+    "target": "1408",
+    "label": "based_on_short_story_by",
+    "description": "Horror Story is based on Stephen King's short story 1408."
+   },
+   {
+    "source": "Stephen King",
+    "target": "1408",
+    "label": "author_of",
+    "description": "Stephen King wrote the short story 1408."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-6ef17e601e01#0": {
+  "entities": [
+   {
+    "name": "Invasion",
+    "type": "CREATIVE_WORK",
+    "description": "2014 Panamanian documentary film about the 1989 US invasion of Panama.",
+    "attributes": {
+     "release_year": "2014",
+     "country": "Panama"
+    }
+   },
+   {
+    "name": "Abner Benaim",
+    "type": "PERSON",
+    "description": "Writer and director of the documentary Invasion.",
+    "attributes": {}
+   },
+   {
+    "name": "1989 US invasion of Panama",
+    "type": "EVENT",
+    "description": "Military operation by the United States in Panama in 1989.",
+    "attributes": {
+     "date": "1989"
+    }
+   },
+   {
+    "name": "Panama",
+    "type": "LOCATION",
+    "description": "Country that submitted Invasion for the Best Foreign Language Film Oscar.",
+    "attributes": {}
+   },
+   {
+    "name": "87th Academy Awards",
+    "type": "EVENT",
+    "description": "Academy Awards ceremony where Invasion was submitted as Panama's entry.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Abner Benaim",
+    "target": "Invasion",
+    "label": "written_by",
+    "description": "Abner Benaim wrote the documentary Invasion."
+   },
+   {
+    "source": "Abner Benaim",
+    "target": "Invasion",
+    "label": "directed",
+    "description": "Abner Benaim directed the documentary Invasion."
+   },
+   {
+    "source": "Invasion",
+    "target": "1989 US invasion of Panama",
+    "label": "about_event",
+    "description": "Invasion is about the 1989 US invasion of Panama."
+   },
+   {
+    "source": "Panama",
+    "target": "Invasion",
+    "label": "submitted_as_entry_for",
+    "description": "Panama submitted Invasion as its entry for the Best Foreign Language Film at the 87th Academy Awards."
+   },
+   {
+    "source": "Invasion",
+    "target": "87th Academy Awards",
+    "label": "not_nominated_for",
+    "description": "Invasion was not nominated for the Best Foreign Language Film at the 87th Academy Awards."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-5f21354127f8#0": {
+  "entities": [
+   {
+    "name": "Achim Stoia",
+    "type": "PERSON",
+    "description": "Romanian composer born in Mohu in 1910 and died in Iași in 1973.",
+    "attributes": {
+     "date_of_birth": "1910",
+     "date_of_death": "1973"
+    }
+   },
+   {
+    "name": "Mohu",
+    "type": "LOCATION",
+    "description": "Place of birth of Achim Stoia.",
+    "attributes": {}
+   },
+   {
+    "name": "Iași",
+    "type": "LOCATION",
+    "description": "Place of death of Achim Stoia.",
+    "attributes": {}
+   },
+   {
+    "name": "Romania",
+    "type": "LOCATION",
+    "description": "Country of nationality for Achim Stoia.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Achim Stoia",
+    "target": "Mohu",
+    "label": "born_in",
+    "description": "Achim Stoia was born in Mohu."
+   },
+   {
+    "source": "Achim Stoia",
+    "target": "Iași",
+    "label": "died_in",
+    "description": "Achim Stoia died in Iași."
+   },
+   {
+    "source": "Achim Stoia",
+    "target": "Romania",
+    "label": "nationality",
+    "description": "Achim Stoia was a Romanian composer."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-5d32faf7ccc0#0": {
+  "entities": [
+   {
+    "name": "Manuel Sadosky",
+    "type": "PERSON",
+    "description": "Argentine mathematician considered the father of computer science studies in Argentina.",
+    "attributes": {
+     "date_of_birth": "1914-04-13",
+     "date_of_death": "2005-06-18"
+    }
+   },
+   {
+    "name": "Buenos Aires",
+    "type": "LOCATION",
+    "description": "Capital city of Argentina where Manuel Sadosky was born.",
+    "attributes": {}
+   },
+   {
+    "name": "Julio Cortázar",
+    "type": "PERSON",
+    "description": "Noted novelist who was a classmate of Manuel Sadosky at the Mariano Acosta teachers school.",
+    "attributes": {}
+   },
+   {
+    "name": "San Lorenzo de Almagro",
+    "type": "ORGANIZATION",
+    "description": "Argentine football club supported by Manuel Sadosky since childhood.",
+    "attributes": {}
+   },
+   {
+    "name": "Cora Ratto de Sadosky",
+    "type": "PERSON",
+    "description": "Fellow mathematician and activist who married Manuel Sadosky in 1937.",
+    "attributes": {
+     "marriage_year": "1937"
+    }
+   },
+   {
+    "name": "Cora Sadosky",
+    "type": "PERSON",
+    "description": "Daughter of Manuel Sadosky and Cora Ratto de Sadosky.",
+    "attributes": {}
+   },
+   {
+    "name": "University of Buenos Aires",
+    "type": "ORGANIZATION",
+    "description": "University where Manuel Sadosky earned his doctorate and later served as professor and vice‑dean.",
+    "attributes": {}
+   },
+   {
+    "name": "Esteban Terradas",
+    "type": "PERSON",
+    "description": "Supervisor of Manuel Sadosky's doctoral thesis.",
+    "attributes": {}
+   },
+   {
+    "name": "Henri Poincaré Institute",
+    "type": "ORGANIZATION",
+    "description": "Paris institute where Sadosky pursued post‑doctoral studies on a French Government scholarship.",
+    "attributes": {}
+   },
+   {
+    "name": "French Government",
+    "type": "ORGANIZATION",
+    "description": "Granted the scholarship that allowed Sadosky to study at the Henri Poincaré Institute.",
+    "attributes": {}
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "type": "PERSON",
+    "description": "President of Argentina who appointed Manuel Sadosky as Secretary of State of Science and Technology in 1983.",
+    "attributes": {}
+   },
+   {
+    "name": "ESLAI",
+    "type": "ORGANIZATION",
+    "description": "Latin American School of Higher Informatics created by Manuel Sadosky.",
+    "attributes": {}
+   },
+   {
+    "name": "Argentine Anticommunist Alliance",
+    "type": "ORGANIZATION",
+    "description": "Death‑squad that threatened Manuel Sadosky, prompting his flight from Argentina in 1974.",
+    "attributes": {}
+   },
+   {
+    "name": "Uruguay",
+    "type": "LOCATION",
+    "description": "Country where Sadosky worked in Montevideo after leaving Argentina.",
+    "attributes": {}
+   },
+   {
+    "name": "Montevideo",
+    "type": "LOCATION",
+    "description": "City in Uruguay where Sadosky was employed at the Universidad de la República.",
+    "attributes": {}
+   },
+   {
+    "name": "Universidad de la República",
+    "type": "ORGANIZATION",
+    "description": "University in Montevideo where Sadosky helped start computer studies.",
+    "attributes": {}
+   },
+   {
+    "name": "Venezuela",
+    "type": "LOCATION",
+    "description": "Country where Sadosky worked after fleeing Argentina.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Manuel Sadosky",
+    "target": "Buenos Aires",
+    "label": "born_in",
+    "description": "Manuel Sadosky was born in Buenos Aires."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Julio Cortázar",
+    "label": "classmate_of",
+    "description": "Julio Cortázar was a classmate of Manuel Sadosky at the Mariano Acosta teachers school."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "San Lorenzo de Almagro",
+    "label": "supporter_of",
+    "description": "Manuel Sadosky was an ardent supporter of San Lorenzo de Almagro."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Cora Ratto de Sadosky",
+    "label": "married_to",
+    "description": "Manuel Sadosky married Cora Ratto de Sadosky in 1937."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Cora Sadosky",
+    "label": "parent_of",
+    "description": "Manuel Sadosky is the father of Cora Sadosky."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "University of Buenos Aires",
+    "label": "graduated_from",
+    "description": "Manuel Sadosky graduated as a Doctor in Physics and Mathematics from the University of Buenos Aires in 1940."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Esteban Terradas",
+    "label": "supervised_by",
+    "description": "Manuel Sadosky's doctoral work was supervised by Esteban Terradas."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Henri Poincaré Institute",
+    "label": "postdoc_at",
+    "description": "Manuel Sadosky pursued post‑doctoral studies at the Henri Poincaré Institute in Paris."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "French Government",
+    "label": "funded_by",
+    "description": "Manuel Sadosky received a scholarship from the French Government for his post‑doctoral studies."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Raúl Alfonsín",
+    "label": "appointed_by",
+    "description": "Raúl Alfonsín appointed Manuel Sadosky as Secretary of State of Science and Technology in 1983."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "ESLAI",
+    "label": "created",
+    "description": "Manuel Sadosky created the Latin American School of Higher Informatics (ESLAI)."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Argentine Anticommunist Alliance",
+    "label": "threatened_by",
+    "description": "The Argentine Anticommunist Alliance threatened Manuel Sadosky, leading him to flee Argentina in 1974."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Montevideo",
+    "label": "worked_in",
+    "description": "Manuel Sadosky worked in Montevideo, Uruguay, at the Universidad de la República."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "Venezuela",
+    "label": "worked_in",
+    "description": "After leaving Argentina, Manuel Sadosky worked in Venezuela."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-54ec50cc7608#0": {
+  "entities": [
+   {
+    "name": "The Lights of Buenos Aires",
+    "type": "CREATIVE_WORK",
+    "description": "1931 American‑Argentine tango comedy film.",
+    "attributes": {
+     "release_year": "1931",
+     "country": "Argentina"
+    }
+   },
+   {
+    "name": "Adelqui Millar",
+    "type": "PERSON",
+    "description": "Director of The Lights of Buenos Aires.",
+    "attributes": {}
+   },
+   {
+    "name": "Joinville Studios",
+    "type": "ORGANIZATION",
+    "description": "Studio in Paris where the film was made.",
+    "attributes": {}
+   },
+   {
+    "name": "Paris",
+    "type": "LOCATION",
+    "description": "City in France where Joinville Studios is located.",
+    "attributes": {}
+   },
+   {
+    "name": "Paramount Pictures",
+    "type": "ORGANIZATION",
+    "description": "Company that concentrated its foreign‑language production at Joinville Studios in the early 1930s.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Adelqui Millar",
+    "target": "The Lights of Buenos Aires",
+    "label": "directed",
+    "description": "Adelqui Millar directed The Lights of Buenos Aires."
+   },
+   {
+    "source": "The Lights of Buenos Aires",
+    "target": "Joinville Studios",
+    "label": "made_at",
+    "description": "The Lights of Buenos Aires was made at Joinville Studios."
+   },
+   {
+    "source": "Joinville Studios",
+    "target": "Paris",
+    "label": "located_in",
+    "description": "Joinville Studios is located in Paris."
+   },
+   {
+    "source": "Paramount Pictures",
+    "target": "Joinville Studios",
+    "label": "concentrated_production_at",
+    "description": "Paramount Pictures concentrated its foreign‑language production at Joinville Studios in the early 1930s."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-fc1714b453d4#0": {
+  "entities": [
+   {
+    "name": "Lambert Harwood Hillyer",
+    "type": "PERSON",
+    "description": "American film director and screenwriter.",
+    "attributes": {
+     "date_of_birth": "1893-07-08",
+     "date_of_death": "1969-07-05"
+    }
+   }
+  ],
+  "relations": [],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-93770971acb8#0": {
+  "entities": [
+   {
+    "name": "Drusus Julius Caesar",
+    "type": "PERSON",
+    "description": "Roman heir and son of Emperor Tiberius.",
+    "attributes": {
+     "date_of_birth": "14 BC",
+     "date_of_death": "23-09-14"
+    }
+   },
+   {
+    "name": "Tiberius",
+    "type": "PERSON",
+    "description": "Roman emperor and father of Drusus Julius Caesar.",
+    "attributes": {}
+   },
+   {
+    "name": "Germanicus",
+    "type": "PERSON",
+    "description": "Adoptive brother of Drusus Julius Caesar, died AD 19.",
+    "attributes": {}
+   },
+   {
+    "name": "Vipsania Agrippina",
+    "type": "PERSON",
+    "description": "First wife of Tiberius and mother of Drusus Julius Caesar.",
+    "attributes": {}
+   },
+   {
+    "name": "Augustus",
+    "type": "PERSON",
+    "description": "First Roman emperor who adopted Tiberius into the Julii family.",
+    "attributes": {}
+   },
+   {
+    "name": "Sejanus",
+    "type": "PERSON",
+    "description": "Praetorian prefect of Rome implicated in the alleged murder of Drusus Julius Caesar.",
+    "attributes": {}
+   },
+   {
+    "name": "Livilla",
+    "type": "PERSON",
+    "description": "Wife of Sejanus who allegedly helped poison Drusus Julius Caesar.",
+    "attributes": {}
+   },
+   {
+    "name": "Rome",
+    "type": "LOCATION",
+    "description": "City where Drusus Julius Caesar was born.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Tiberius",
+    "label": "son_of",
+    "description": "Drusus Julius Caesar was the son of Emperor Tiberius."
+   },
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Vipsania Agrippina",
+    "label": "son_of",
+    "description": "Drusus Julius Caesar was the son of Vipsania Agrippina."
+   },
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Germanicus",
+    "label": "adoptive_brother_of",
+    "description": "Drusus Julius Caesar was the adoptive brother of Germanicus."
+   },
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Augustus",
+    "label": "named_after_adoption_by",
+    "description": "In AD 4 Drusus assumed the name Julius Caesar after his father's adoption by Augustus."
+   },
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Rome",
+    "label": "born_in",
+    "description": "Drusus Julius Caesar was born in Rome."
+   },
+   {
+    "source": "Drusus Julius Caesar",
+    "target": "Sejanus",
+    "label": "allegedly_murdered_by",
+    "description": "Ancient historians claim Drusus Julius Caesar was murdered by Sejanus."
+   },
+   {
+    "source": "Sejanus",
+    "target": "Livilla",
+    "label": "married_to",
+    "description": "Sejanus was married to Livilla, who allegedly helped poison Drusus."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-6ecc390e9b11#0": {
+  "entities": [
+   {
+    "name": "Rani Mukerji",
+    "type": "PERSON",
+    "description": "Indian film actress and multiple Filmfare Award winner.",
+    "attributes": {
+     "date_of_birth": "1978-03-21"
+    }
+   },
+   {
+    "name": "Filmfare Awards",
+    "type": "AWARD",
+    "description": "Indian film awards; Rani Mukerji has received seven of them.",
+    "attributes": {}
+   },
+   {
+    "name": "Mukherjee-Samarth family",
+    "type": "OTHER",
+    "description": "Indian film family to which Rani Mukerji belongs.",
+    "attributes": {}
+   },
+   {
+    "name": "Yash Raj Films",
+    "type": "ORGANIZATION",
+    "description": "Indian film production company that cast Rani Mukerji in several major films.",
+    "attributes": {}
+   },
+   {
+    "name": "Biyer Phool",
+    "type": "CREATIVE_WORK",
+    "description": "1996 Bengali language film in which Rani Mukerji played a supporting role as a teenager.",
+    "attributes": {
+     "release_year": "1996"
+    }
+   },
+   {
+    "name": "Raja Ki Aayegi Baraat",
+    "type": "CREATIVE_WORK",
+    "description": "1996 social drama where Rani Mukerji had her first leading role.",
+    "attributes": {
+     "release_year": "1996"
+    }
+   },
+   {
+    "name": "Ghulam",
+    "type": "CREATIVE_WORK",
+    "description": "1998 action drama that was Rani Mukerji's first commercial success.",
+    "attributes": {
+     "release_year": "1998"
+    }
+   },
+   {
+    "name": "Kuch Kuch Hota Hai",
+    "type": "CREATIVE_WORK",
+    "description": "1998 romance film featuring Rani Mukerji in a supporting role.",
+    "attributes": {
+     "release_year": "1998"
+    }
+   },
+   {
+    "name": "Saathiya",
+    "type": "CREATIVE_WORK",
+    "description": "2002 drama starring Rani Mukerji, marking a turning point in her career.",
+    "attributes": {
+     "release_year": "2002"
+    }
+   },
+   {
+    "name": "Hum Tum",
+    "type": "CREATIVE_WORK",
+    "description": "2004 romantic comedy featuring Rani Mukerji.",
+    "attributes": {
+     "release_year": "2004"
+    }
+   },
+   {
+    "name": "Yuva",
+    "type": "CREATIVE_WORK",
+    "description": "2004 drama featuring Rani Mukerji.",
+    "attributes": {
+     "release_year": "2004"
+    }
+   },
+   {
+    "name": "Veer‑Zaara",
+    "type": "CREATIVE_WORK",
+    "description": "2004 drama starring Rani Mukerji.",
+    "attributes": {
+     "release_year": "2004"
+    }
+   },
+   {
+    "name": "Black",
+    "type": "CREATIVE_WORK",
+    "description": "2005 acclaimed drama where Rani Mukerji portrayed a deaf, blind and mute woman.",
+    "attributes": {
+     "release_year": "2005"
+    }
+   },
+   {
+    "name": "Bunty Aur Babli",
+    "type": "CREATIVE_WORK",
+    "description": "2005 film in which Rani Mukerji played a con woman.",
+    "attributes": {
+     "release_year": "2005"
+    }
+   },
+   {
+    "name": "Kabhi Alvida Naa Kehna",
+    "type": "CREATIVE_WORK",
+    "description": "2006 film where Rani Mukerji played an unhappily married woman.",
+    "attributes": {
+     "release_year": "2006"
+    }
+   },
+   {
+    "name": "No One Killed Jessica",
+    "type": "CREATIVE_WORK",
+    "description": "2011 semi‑biographical thriller starring Rani Mukerji as a journalist.",
+    "attributes": {
+     "release_year": "2011"
+    }
+   },
+   {
+    "name": "Mardaani",
+    "type": "CREATIVE_WORK",
+    "description": "2014 thriller starring Rani Mukerji.",
+    "attributes": {
+     "release_year": "2014"
+    }
+   },
+   {
+    "name": "Hichki",
+    "type": "CREATIVE_WORK",
+    "description": "2018 comedy‑drama starring Rani Mukerji, her highest‑grossing release.",
+    "attributes": {
+     "release_year": "2018"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "source": "Rani Mukerji",
+    "target": "Filmfare Awards",
+    "label": "received",
+    "description": "Rani Mukerji has received seven Filmfare Awards."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Biyer Phool",
+    "label": "acted_in",
+    "description": "Rani Mukerji played a supporting role in Biyer Phool (1996)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Raja Ki Aayegi Baraat",
+    "label": "acted_in",
+    "description": "Rani Mukerji had her first leading role in Raja Ki Aayegi Baraat (1996)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Ghulam",
+    "label": "acted_in",
+    "description": "Rani Mukerji starred in Ghulam (1998)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Kuch Kuch Hota Hai",
+    "label": "acted_in",
+    "description": "Rani Mukerji had a supporting role in Kuch Kuch Hota Hai (1998)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Saathiya",
+    "label": "acted_in",
+    "description": "Rani Mukerji starred in Saathiya (2002)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Hum Tum",
+    "label": "acted_in",
+    "description": "Rani Mukerji appeared in Hum Tum (2004)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Yuva",
+    "label": "acted_in",
+    "description": "Rani Mukerji appeared in Yuva (2004)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Veer‑Zaara",
+    "label": "acted_in",
+    "description": "Rani Mukerji appeared in Veer‑Zaara (2004)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Black",
+    "label": "acted_in",
+    "description": "Rani Mukerji portrayed a deaf, blind and mute woman in Black (2005)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Bunty Aur Babli",
+    "label": "acted_in",
+    "description": "Rani Mukerji played a con woman in Bunty Aur Babli (2005)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Kabhi Alvida Naa Kehna",
+    "label": "acted_in",
+    "description": "Rani Mukerji played an unhappily married woman in Kabhi Alvida Naa Kehna (2006)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "No One Killed Jessica",
+    "label": "acted_in",
+    "description": "Rani Mukerji starred as a journalist in No One Killed Jessica (2011)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Mardaani",
+    "label": "acted_in",
+    "description": "Rani Mukerji starred in Mardaani (2014)."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Hichki",
+    "label": "acted_in",
+    "description": "Rani Mukerji starred in Hichki (2018)."
+   },
+   {
+    "source": "Yash Raj Films",
+    "target": "Rani Mukerji",
+    "label": "cast",
+    "description": "Yash Raj Films cast Rani Mukerji in several major films such as Saathiya and Veer‑Zaara."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-085d20210e3c#0": {
+  "entities": [
+   {
+    "name": "Gheorghe Petrașcu",
+    "type": "PERSON",
+    "description": "Romanian painter elected to the Romanian Academy.",
+    "attributes": {
+     "date_of_birth": "1872-11-20",
+     "date_of_death": "1949-05-01"
+    }
+   },
+   {
+    "name": "Romanian Academy",
+    "type": "ORGANIZATION",
+    "description": "National academy of Romania; Petrașcu became a titular member in 1936.",
+    "attributes": {}
+   },
+   {
+    "name": "N. Petrașcu",
+    "type": "PERSON",
+    "description": "Literary critic and novelist; brother of Gheorghe Petrașcu.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Gheorghe Petrașcu",
+    "target": "Romanian Academy",
+    "label": "elected_member_of",
+    "description": "Gheorghe Petrașcu was elected a titular member of the Romanian Academy in 1936."
+   },
+   {
+    "source": "Gheorghe Petrașcu",
+    "target": "N. Petrașcu",
+    "label": "brother_of",
+    "description": "Gheorghe Petrașcu was the brother of literary critic N. Petrașcu."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-403fc50d7587#0": {
+  "entities": [
+   {
+    "name": "Aditya Chopra",
+    "type": "PERSON",
+    "description": "Indian filmmaker, chairman of Yash Raj Films.",
+    "attributes": {
+     "date_of_birth": "1971-05-21"
+    }
+   },
+   {
+    "name": "Yash Raj Films",
+    "type": "ORGANIZATION",
+    "description": "Indian film, media and entertainment conglomerate chaired by Aditya Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Dilwale Dulhania Le Jayenge",
+    "type": "CREATIVE_WORK",
+    "description": "1995 film directed by Aditya Chopra.",
+    "attributes": {
+     "release_year": "1995"
+    }
+   },
+   {
+    "name": "Mohabbatein",
+    "type": "CREATIVE_WORK",
+    "description": "2000 film directed by Aditya Chopra.",
+    "attributes": {
+     "release_year": "2000"
+    }
+   },
+   {
+    "name": "Rab Ne Bana Di Jodi",
+    "type": "CREATIVE_WORK",
+    "description": "2008 film directed by Aditya Chopra.",
+    "attributes": {
+     "release_year": "2008"
+    }
+   },
+   {
+    "name": "Befikre",
+    "type": "CREATIVE_WORK",
+    "description": "2016 film directed by Aditya Chopra.",
+    "attributes": {
+     "release_year": "2016"
+    }
+   },
+   {
+    "name": "Veer‑Zaara",
+    "type": "CREATIVE_WORK",
+    "description": "2004 film written and produced by Aditya Chopra.",
+    "attributes": {
+     "release_year": "2004"
+    }
+   },
+   {
+    "name": "Fanaa",
+    "type": "CREATIVE_WORK",
+    "description": "2006 film written and produced by Aditya Chopra.",
+    "attributes": {
+     "release_year": "2006"
+    }
+   },
+   {
+    "name": "Payal Khanna",
+    "type": "PERSON",
+    "description": "Ex‑wife of Aditya Chopra and co‑founder of YRF Studios.",
+    "attributes": {}
+   },
+   {
+    "name": "Walt Disney",
+    "type": "ORGANIZATION",
+    "description": "Company that made a hostile acquisition bid for Yash Raj Films in 2009.",
+    "attributes": {}
+   },
+   {
+    "name": "Tata Sons",
+    "type": "ORGANIZATION",
+    "description": "Indian conglomerate that aided Yash Raj Films to remain domestic.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Aditya Chopra",
+    "target": "Dilwale Dulhania Le Jayenge",
+    "label": "directed",
+    "description": "Aditya Chopra directed Dilwale Dulhania Le Jayenge (1995)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Mohabbatein",
+    "label": "directed",
+    "description": "Aditya Chopra directed Mohabbatein (2000)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Rab Ne Bana Di Jodi",
+    "label": "directed",
+    "description": "Aditya Chopra directed Rab Ne Bana Di Jodi (2008)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Befikre",
+    "label": "directed",
+    "description": "Aditya Chopra directed Befikre (2016)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Veer‑Zaara",
+    "label": "wrote",
+    "description": "Aditya Chopra wrote Veer‑Zaara (2004)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Fanaa",
+    "label": "wrote",
+    "description": "Aditya Chopra wrote Fanaa (2006)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Yash Raj Films",
+    "label": "chairman_of",
+    "description": "Aditya Chopra is the chairman of Yash Raj Films."
+   },
+   {
+    "source": "Payal Khanna",
+    "target": "Yash Raj Films",
+    "label": "cofounded",
+    "description": "Payal Khanna co‑founded YRF Studios under Yash Raj Films."
+   },
+   {
+    "source": "Walt Disney",
+    "target": "Yash Raj Films",
+    "label": "made_hostile_bid",
+    "description": "Walt Disney made a hostile acquisition bid for Yash Raj Films in December 2009."
+   },
+   {
+    "source": "Tata Sons",
+    "target": "Yash Raj Films",
+    "label": "supported",
+    "description": "Tata Sons aided Yash Raj Films to remain a domestic entity during the Disney bid."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-0861b3da8fb6#0": {
+  "entities": [
+   {
+    "name": "Howard Winchester Hawks",
+    "type": "PERSON",
+    "description": "American film director, producer and screenwriter of the classic Hollywood era.",
+    "attributes": {
+     "date_of_birth": "1896-05-30",
+     "date_of_death": "1977-12-26"
+    }
+   },
+   {
+    "name": "Leonard Maltin",
+    "type": "PERSON",
+    "description": "Film critic who called Howard Hawks the greatest American director unknown to the public.",
+    "attributes": {}
+   },
+   {
+    "name": "Scarface",
+    "type": "CREATIVE_WORK",
+    "description": "1932 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1932"
+    }
+   },
+   {
+    "name": "Bringing Up Baby",
+    "type": "CREATIVE_WORK",
+    "description": "1938 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1938"
+    }
+   },
+   {
+    "name": "Only Angels Have Wings",
+    "type": "CREATIVE_WORK",
+    "description": "1939 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1939"
+    }
+   },
+   {
+    "name": "His Girl Friday",
+    "type": "CREATIVE_WORK",
+    "description": "1940 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1940"
+    }
+   },
+   {
+    "name": "Sergeant York",
+    "type": "CREATIVE_WORK",
+    "description": "1942 film for which Hawks was nominated for the Academy Award for Best Director.",
+    "attributes": {
+     "release_year": "1942"
+    }
+   },
+   {
+    "name": "The Big Sleep",
+    "type": "CREATIVE_WORK",
+    "description": "1946 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1946"
+    }
+   },
+   {
+    "name": "Red River",
+    "type": "CREATIVE_WORK",
+    "description": "1948 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1948"
+    }
+   },
+   {
+    "name": "The Thing from Another World",
+    "type": "CREATIVE_WORK",
+    "description": "1951 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1951"
+    }
+   },
+   {
+    "name": "Gentlemen Prefer Blondes",
+    "type": "CREATIVE_WORK",
+    "description": "1953 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1953"
+    }
+   },
+   {
+    "name": "Rio Bravo",
+    "type": "CREATIVE_WORK",
+    "description": "1959 film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1959"
+    }
+   },
+   {
+    "name": "Academy Award for Best Director",
+    "type": "AWARD",
+    "description": "Award for which Howard Hawks was nominated for Sergeant York.",
+    "attributes": {}
+   },
+   {
+    "name": "Honorary Academy Award",
+    "type": "AWARD",
+    "description": "Award given to Howard Hawks in 1974.",
+    "attributes": {
+     "year": "1974"
+    }
+   },
+   {
+    "name": "Martin Scorsese",
+    "type": "PERSON",
+    "description": "Director influenced by Howard Hawks.",
+    "attributes": {}
+   },
+   {
+    "name": "Robert Altman",
+    "type": "PERSON",
+    "description": "Director influenced by Howard Hawks.",
+    "attributes": {}
+   },
+   {
+    "name": "Jean‑Luc Godard",
+    "type": "PERSON",
+    "description": "Director influenced by Howard Hawks.",
+    "attributes": {}
+   },
+   {
+    "name": "John Carpenter",
+    "type": "PERSON",
+    "description": "Director influenced by Howard Hawks.",
+    "attributes": {}
+   },
+   {
+    "name": "Quentin Tarantino",
+    "type": "PERSON",
+    "description": "Director influenced by Howard Hawks.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Scarface",
+    "label": "directed",
+    "description": "Howard Hawks directed Scarface (1932)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Bringing Up Baby",
+    "label": "directed",
+    "description": "Howard Hawks directed Bringing Up Baby (1938)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Only Angels Have Wings",
+    "label": "directed",
+    "description": "Howard Hawks directed Only Angels Have Wings (1939)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "His Girl Friday",
+    "label": "directed",
+    "description": "Howard Hawks directed His Girl Friday (1940)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Sergeant York",
+    "label": "directed",
+    "description": "Howard Hawks directed Sergeant York (1942)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "The Big Sleep",
+    "label": "directed",
+    "description": "Howard Hawks directed The Big Sleep (1946)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Red River",
+    "label": "directed",
+    "description": "Howard Hawks directed Red River (1948)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "The Thing from Another World",
+    "label": "directed",
+    "description": "Howard Hawks directed The Thing from Another World (1951)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Gentlemen Prefer Blondes",
+    "label": "directed",
+    "description": "Howard Hawks directed Gentlemen Prefer Blondes (1953)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Rio Bravo",
+    "label": "directed",
+    "description": "Howard Hawks directed Rio Bravo (1959)."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Academy Award for Best Director",
+    "label": "nominated_for",
+    "description": "Howard Hawks was nominated for the Academy Award for Best Director for Sergeant York."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Honorary Academy Award",
+    "label": "received",
+    "description": "Howard Hawks received an Honorary Academy Award in 1974."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Martin Scorsese",
+    "label": "influenced",
+    "description": "Howard Hawks influenced director Martin Scorsese."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Robert Altman",
+    "label": "influenced",
+    "description": "Howard Hawks influenced director Robert Altman."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Jean‑Luc Godard",
+    "label": "influenced",
+    "description": "Howard Hawks influenced director Jean‑Luc Godard."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "John Carpenter",
+    "label": "influenced",
+    "description": "Howard Hawks influenced director John Carpenter."
+   },
+   {
+    "source": "Howard Winchester Hawks",
+    "target": "Quentin Tarantino",
+    "label": "influenced",
+    "description": "Howard Hawks influenced director Quentin Tarantino."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-c7a34eb469a0#0": {
+  "entities": [
+   {
+    "name": "Igor Viktorovich Smirnov",
+    "type": "PERSON",
+    "description": "A controversial Russian scientist known for Soviet-era mind control research and psychoecology.",
+    "attributes": {
+     "date_of_birth": "1951-04-05",
+     "date_of_death": "2004-11-05"
+    }
+   },
+   {
+    "name": "Viktor Abakumov",
+    "type": "PERSON",
+    "description": "Soviet Minister of State Security and father of Igor Viktorovich Smirnov.",
+    "attributes": {}
+   },
+   {
+    "name": "Josef Stalin",
+    "type": "PERSON",
+    "description": "Leader of the Soviet Union whose political repressions involved Viktor Abakumov.",
+    "attributes": {}
+   },
+   {
+    "name": "psychoecology",
+    "type": "CONCEPT",
+    "description": "An obscure field of human behavior study coined by Igor Smirnov.",
+    "attributes": {}
+   },
+   {
+    "name": "Soviet-era mind control research",
+    "type": "CONCEPT",
+    "description": "Research area in which Igor Smirnov was involved during the Soviet era.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Igor Viktorovich Smirnov",
+    "target": "Viktor Abakumov",
+    "label": "son_of",
+    "description": "Igor Viktorovich Smirnov was the son of Viktor Abakumov."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-77b74c8b18cb#0": {
+  "entities": [
+   {
+    "name": "Thomas de Clare",
+    "type": "PERSON",
+    "description": "Hiberno-Norman peer and soldier, 1st Lord of Thomond and Inchiquin and Youghal.",
+    "attributes": {
+     "date_of_birth": "1244",
+     "date_of_death": "1287-08-29"
+    }
+   },
+   {
+    "name": "Richard de Clare, 6th Earl of Gloucester",
+    "type": "PERSON",
+    "description": "Father of Thomas de Clare.",
+    "attributes": {}
+   },
+   {
+    "name": "Maud de Lacy, Countess of Gloucester",
+    "type": "PERSON",
+    "description": "Mother of Thomas de Clare.",
+    "attributes": {}
+   },
+   {
+    "name": "Edward I of England",
+    "type": "PERSON",
+    "description": "King who granted Thomas de Clare the Lordship of Thomond.",
+    "attributes": {}
+   },
+   {
+    "name": "Duchy of Aquitaine",
+    "type": "LOCATION",
+    "description": "Territory where Thomas de Clare served as Lieutenant in 1272.",
+    "attributes": {}
+   },
+   {
+    "name": "O'Brien dynasty",
+    "type": "ORGANIZATION",
+    "description": "Dynasty that ruled Thomond, which Thomas de Clare attempted to conquer.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Thomas de Clare",
+    "target": "Richard de Clare, 6th Earl of Gloucester",
+    "label": "son_of",
+    "description": "Thomas de Clare was the son of Richard de Clare, 6th Earl of Gloucester."
+   },
+   {
+    "source": "Thomas de Clare",
+    "target": "Maud de Lacy, Countess of Gloucester",
+    "label": "son_of",
+    "description": "Thomas de Clare was the son of Maud de Lacy, Countess of Gloucester."
+   },
+   {
+    "source": "Thomas de Clare",
+    "target": "Duchy of Aquitaine",
+    "label": "served_as_lieutenant_of",
+    "description": "In 1272 Thomas de Clare served a term as Lieutenant of the Duchy of Aquitaine."
+   },
+   {
+    "source": "Edward I of England",
+    "target": "Thomas de Clare",
+    "label": "granted_lordship_to",
+    "description": "On 26 January 1276 Edward I granted the Lordship of Thomond to Thomas de Clare."
+   },
+   {
+    "source": "Thomas de Clare",
+    "target": "O'Brien dynasty",
+    "label": "attempted_conquest_of",
+    "description": "Thomas de Clare spent eight years attempting to conquer the O'Brien dynasty."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-c81a471c73aa#0": {
+  "entities": [
+   {
+    "name": "Ravi Chopra",
+    "type": "PERSON",
+    "description": "Indian film producer and director, son of Baldev Raj Chopra and nephew of Yash Chopra.",
+    "attributes": {
+     "date_of_birth": "1946-09-27",
+     "date_of_death": "2014-11-12"
+    }
+   },
+   {
+    "name": "Baldev Raj Chopra",
+    "type": "PERSON",
+    "description": "Indian film producer and director, father of Ravi Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Yash Chopra",
+    "type": "PERSON",
+    "description": "Renowned Indian film producer and director, uncle of Ravi Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Aditya Chopra",
+    "type": "PERSON",
+    "description": "Indian film producer, cousin of Ravi Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Uday Chopra",
+    "type": "PERSON",
+    "description": "Indian film producer, cousin of Ravi Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Mahabharat Vishnu Puran",
+    "type": "CREATIVE_WORK",
+    "description": "Epic Indian television series directed by Ravi Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Aap Beeti",
+    "type": "CREATIVE_WORK",
+    "description": "Indian television series directed by Ravi Chopra.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Ravi Chopra",
+    "target": "Baldev Raj Chopra",
+    "label": "son_of",
+    "description": "Ravi Chopra was the son of Baldev Raj Chopra."
+   },
+   {
+    "source": "Ravi Chopra",
+    "target": "Yash Chopra",
+    "label": "nephew_of",
+    "description": "Ravi Chopra was the nephew of Yash Chopra."
+   },
+   {
+    "source": "Ravi Chopra",
+    "target": "Aditya Chopra",
+    "label": "cousin_of",
+    "description": "Ravi Chopra is a cousin of Aditya Chopra."
+   },
+   {
+    "source": "Ravi Chopra",
+    "target": "Uday Chopra",
+    "label": "cousin_of",
+    "description": "Ravi Chopra is a cousin of Uday Chopra."
+   },
+   {
+    "source": "Ravi Chopra",
+    "target": "Mahabharat Vishnu Puran",
+    "label": "directed",
+    "description": "Ravi Chopra directed the television series Mahabharat Vishnu Puran."
+   },
+   {
+    "source": "Ravi Chopra",
+    "target": "Aap Beeti",
+    "label": "directed",
+    "description": "Ravi Chopra directed the television series Aap Beeti."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-f4f79abaca7f#0": {
+  "entities": [
+   {
+    "name": "Bianca Maria Sforza",
+    "type": "PERSON",
+    "description": "Queen of the Romans and Holy Roman Empress, third spouse of Maximilian I.",
+    "attributes": {
+     "date_of_birth": "1472-04-05",
+     "date_of_death": "1510-12-31"
+    }
+   },
+   {
+    "name": "Maximilian I, Holy Roman Emperor",
+    "type": "PERSON",
+    "description": "Holy Roman Emperor, husband of Bianca Maria Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Galeazzo Maria Sforza, Duke of Milan",
+    "type": "PERSON",
+    "description": "Father of Bianca Maria Sforza.",
+    "attributes": {}
+   },
+   {
+    "name": "Bona of Savoy",
+    "type": "PERSON",
+    "description": "Mother of Bianca Maria Sforza.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Bianca Maria Sforza",
+    "target": "Maximilian I, Holy Roman Emperor",
+    "label": "spouse_of",
+    "description": "Bianca Maria Sforza was the third spouse of Maximilian I."
+   },
+   {
+    "source": "Bianca Maria Sforza",
+    "target": "Galeazzo Maria Sforza, Duke of Milan",
+    "label": "daughter_of",
+    "description": "Bianca Maria Sforza was the eldest legitimate daughter of Galeazzo Maria Sforza."
+   },
+   {
+    "source": "Bianca Maria Sforza",
+    "target": "Bona of Savoy",
+    "label": "daughter_of",
+    "description": "Bianca Maria Sforza was the daughter of Bona of Savoy."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-3750d4cfed64#0": {
+  "entities": [
+   {
+    "name": "Marc Pajot",
+    "type": "PERSON",
+    "description": "French sailor, Olympic silver medalist, multiple world champion and yacht project manager.",
+    "attributes": {
+     "date_of_birth": "1953-09-21"
+    }
+   },
+   {
+    "name": "Éric Tabarly",
+    "type": "PERSON",
+    "description": "Renowned French sailor whose boats included Marc Pajot as crew member.",
+    "attributes": {}
+   },
+   {
+    "name": "Yves Pajot",
+    "type": "PERSON",
+    "description": "Older brother of Marc Pajot and sailing partner.",
+    "attributes": {}
+   },
+   {
+    "name": "Route du Rhum",
+    "type": "EVENT",
+    "description": "Cross-Atlantic sailing race won by Marc Pajot.",
+    "attributes": {}
+   },
+   {
+    "name": "America’s Cup",
+    "type": "EVENT",
+    "description": "Prestigious sailing competition where Marc Pajot served as project manager and skipper for France.",
+    "attributes": {}
+   },
+   {
+    "name": "French Maritime Academy",
+    "type": "ORGANIZATION",
+    "description": "Maritime school of which Marc Pajot is a member.",
+    "attributes": {}
+   },
+   {
+    "name": "French Yacht Club",
+    "type": "ORGANIZATION",
+    "description": "Yacht club of which Marc Pajot is a member.",
+    "attributes": {}
+   },
+   {
+    "name": "Monaco Yacht Club",
+    "type": "ORGANIZATION",
+    "description": "Yacht club of which Marc Pajot is a member.",
+    "attributes": {}
+   },
+   {
+    "name": "Cannes",
+    "type": "LOCATION",
+    "description": "French city where Marc Pajot resides.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Marc Pajot",
+    "target": "Éric Tabarly",
+    "label": "crew_member_of",
+    "description": "Marc Pajot has been a crew member on Éric Tabarly’s boats."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "Yves Pajot",
+    "label": "sibling_of",
+    "description": "Yves Pajot is the older brother of Marc Pajot."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "Route du Rhum",
+    "label": "winner_of",
+    "description": "Marc Pajot won the cross‑Atlantic Route du Rhum."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "America’s Cup",
+    "label": "project_manager_and_skipper_at",
+    "description": "Marc Pajot served as project manager and skipper for France at the America’s Cup."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "French Maritime Academy",
+    "label": "member_of",
+    "description": "Marc Pajot is a member of the French Maritime Academy."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "French Yacht Club",
+    "label": "member_of",
+    "description": "Marc Pajot is a member of the French Yacht Club."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "Monaco Yacht Club",
+    "label": "member_of",
+    "description": "Marc Pajot is a member of the Monaco Yacht Club."
+   },
+   {
+    "source": "Marc Pajot",
+    "target": "Cannes",
+    "label": "resides_in",
+    "description": "Marc Pajot is settled in Cannes."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-b28b482dc1f8#0": {
+  "entities": [
+   {
+    "name": "Zdeněk Podskalský",
+    "type": "PERSON",
+    "description": "Czech film director and screenwriter who directed 32 films between 1950 and 1987.",
+    "attributes": {
+     "date_of_birth": "1923-02-18",
+     "date_of_death": "1993-10-29",
+     "number_of_films_directed": "32",
+     "active_years_start": "1950",
+     "active_years_end": "1987"
+    }
+   }
+  ],
+  "relations": [],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-35a63b3a771f#0": {
+  "entities": [
+   {
+    "name": "Zofia Odrowąż",
+    "type": "PERSON",
+    "description": "Polish noblewoman, daughter of Stanisław Odrowąż and Anna of Masovia, married Jan Krzysztof Tarnowski and later Jan Kostka.",
+    "attributes": {
+     "date_of_birth": "1537",
+     "date_of_death": "1580"
+    }
+   },
+   {
+    "name": "Stanisław Odrowąż",
+    "type": "PERSON",
+    "description": "Castellan and voivode, father of Zofia Odrowąż.",
+    "attributes": {}
+   },
+   {
+    "name": "Anna of Masovia",
+    "type": "PERSON",
+    "description": "Last Masovian duchess of the Piast dynasty, mother of Zofia Odrowąż.",
+    "attributes": {}
+   },
+   {
+    "name": "Jan Krzysztof Tarnowski",
+    "type": "PERSON",
+    "description": "Hetman who was the first husband of Zofia Odrowąż.",
+    "attributes": {}
+   },
+   {
+    "name": "Jan Kostka",
+    "type": "PERSON",
+    "description": "Castellan and voivode who married Zofia Odrowąż in 1569.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Zofia Odrowąż",
+    "target": "Stanisław Odrowąż",
+    "label": "daughter_of",
+    "description": "Zofia Odrowąż was the daughter of Stanisław Odrowąż."
+   },
+   {
+    "source": "Zofia Odrowąż",
+    "target": "Anna of Masovia",
+    "label": "daughter_of",
+    "description": "Zofia Odrowąż was the daughter of Anna of Masovia."
+   },
+   {
+    "source": "Zofia Odrowąż",
+    "target": "Jan Krzysztof Tarnowski",
+    "label": "married_to",
+    "description": "Zofia Odrowąż married Jan Krzysztof Tarnowski as her first husband."
+   },
+   {
+    "source": "Zofia Odrowąż",
+    "target": "Jan Kostka",
+    "label": "married_to",
+    "description": "Zofia Odrowąż married Jan Kostka in 1569."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-4bf47aaf691b#0": {
+  "entities": [
+   {
+    "name": "Sir George Speke, 2nd Baronet",
+    "type": "PERSON",
+    "description": "English politician, MP for Bath and Chippenham, son of Sir Hugh Speke.",
+    "attributes": {
+     "date_of_birth": "1653-10-01",
+     "date_of_death": "1683-01-14"
+    }
+   },
+   {
+    "name": "Sir Hugh Speke, 1st Baronet",
+    "type": "PERSON",
+    "description": "Father of Sir George Speke, 2nd Baronet.",
+    "attributes": {}
+   },
+   {
+    "name": "Anne Croke",
+    "type": "PERSON",
+    "description": "Mother of Sir George Speke, 2nd Baronet.",
+    "attributes": {}
+   },
+   {
+    "name": "John Mayne",
+    "type": "PERSON",
+    "description": "Father of Anne Croke, grandfather of Sir George Speke.",
+    "attributes": {}
+   },
+   {
+    "name": "Sir William Wyndham, 1st Baronet",
+    "type": "PERSON",
+    "description": "Father of Rachael Wyndham, father‑in‑law of Sir George Speke.",
+    "attributes": {}
+   },
+   {
+    "name": "Frances Hungerford",
+    "type": "PERSON",
+    "description": "Mother of Rachael Wyndham.",
+    "attributes": {}
+   },
+   {
+    "name": "Rachael Wyndham",
+    "type": "PERSON",
+    "description": "Wife of Sir George Speke, later married Richard Musgrave.",
+    "attributes": {}
+   },
+   {
+    "name": "Richard Musgrave",
+    "type": "PERSON",
+    "description": "Second husband of Rachael Wyndham after Sir George Speke.",
+    "attributes": {}
+   },
+   {
+    "name": "Bath",
+    "type": "LOCATION",
+    "description": "Constituency represented by Sir George Speke in the House of Commons.",
+    "attributes": {}
+   },
+   {
+    "name": "Chippenham",
+    "type": "LOCATION",
+    "description": "Constituency represented by Sir George Speke in 1681.",
+    "attributes": {}
+   },
+   {
+    "name": "House of Commons",
+    "type": "ORGANIZATION",
+    "description": "Legislative body where Sir George Speke served as MP.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sir George Speke, 2nd Baronet",
+    "target": "Sir Hugh Speke, 1st Baronet",
+    "label": "son_of",
+    "description": "Sir George Speke was the son of Sir Hugh Speke."
+   },
+   {
+    "source": "Sir George Speke, 2nd Baronet",
+    "target": "Anne Croke",
+    "label": "son_of",
+    "description": "Sir George Speke was the son of Anne Croke."
+   },
+   {
+    "source": "Sir George Speke, 2nd Baronet",
+    "target": "Bath",
+    "label": "member_of_parliament_for",
+    "description": "He was elected MP for Bath in 1675 and re‑elected in 1679."
+   },
+   {
+    "source": "Sir George Speke, 2nd Baronet",
+    "target": "Chippenham",
+    "label": "member_of_parliament_for",
+    "description": "He was elected MP for Chippenham in 1681."
+   },
+   {
+    "source": "Sir George Speke, 2nd Baronet",
+    "target": "Rachael Wyndham",
+    "label": "married_to",
+    "description": "Sir George Speke married Rachael Wyndham."
+   },
+   {
+    "source": "Rachael Wyndham",
+    "target": "Sir William Wyndham, 1st Baronet",
+    "label": "daughter_of",
+    "description": "Rachael Wyndham was the daughter of Sir William Wyndham."
+   },
+   {
+    "source": "Rachael Wyndham",
+    "target": "Frances Hungerford",
+    "label": "daughter_of",
+    "description": "Rachael Wyndham was the daughter of Frances Hungerford."
+   },
+   {
+    "source": "Rachael Wyndham",
+    "target": "Richard Musgrave",
+    "label": "married_to",
+    "description": "Rachael Wyndham later married Richard Musgrave."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-0ed7a43de8f5#0": {
+  "entities": [
+   {
+    "name": "Stephen T. Kay",
+    "type": "PERSON",
+    "description": "New Zealand-born American actor, director and writer of film and television.",
+    "attributes": {
+     "birth_year": "1963"
+    }
+   },
+   {
+    "name": "New Zealand",
+    "type": "LOCATION",
+    "description": "Country where Stephen T. Kay was born.",
+    "attributes": {}
+   },
+   {
+    "name": "United States",
+    "type": "LOCATION",
+    "description": "Country of Stephen T. Kay's nationality.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Stephen T. Kay",
+    "target": "New Zealand",
+    "label": "born_in",
+    "description": "Stephen T. Kay was born in New Zealand."
+   },
+   {
+    "source": "Stephen T. Kay",
+    "target": "United States",
+    "label": "nationality",
+    "description": "Stephen T. Kay is an American citizen."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-0ee0c980ced8#0": {
+  "entities": [
+   {
+    "name": "Minnie Julia Riperton-Rudolph",
+    "type": "PERSON",
+    "description": "American singer‑songwriter known for the 1975 single \"Lovin' You\" and a five‑octave coloratura soprano range.",
+    "attributes": {
+     "birth_date": "1947-11-08",
+     "death_date": "1979-07-12",
+     "age_at_death": "31"
+    }
+   },
+   {
+    "name": "Chicago",
+    "type": "LOCATION",
+    "description": "City where Riperton grew up.",
+    "attributes": {}
+   },
+   {
+    "name": "Bronzeville",
+    "type": "LOCATION",
+    "description": "Neighborhood in Chicago where Riperton was raised.",
+    "attributes": {}
+   },
+   {
+    "name": "Lincoln Center",
+    "type": "ORGANIZATION",
+    "description": "Chicago institution where Riperton studied music, drama and dance as a child.",
+    "attributes": {}
+   },
+   {
+    "name": "the Gems",
+    "type": "ORGANIZATION",
+    "description": "Chicago‑based girl group for which Riperton sang lead vocals in her teen years.",
+    "attributes": {}
+   },
+   {
+    "name": "Chess Records",
+    "type": "ORGANIZATION",
+    "description": "Chicago record label that gave Riperton early studio opportunities.",
+    "attributes": {}
+   },
+   {
+    "name": "Etta James",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Fontella Bass",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Ramsey Lewis",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Bo Diddley",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Chuck Berry",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Muddy Waters",
+    "type": "PERSON",
+    "description": "Artist for whom Riperton sang backup vocals.",
+    "attributes": {}
+   },
+   {
+    "name": "Rotary Connection",
+    "type": "ORGANIZATION",
+    "description": "Experimental rock/soul group for which Riperton was lead vocalist from 1967 to 1971.",
+    "attributes": {}
+   },
+   {
+    "name": "\"Lovin' You\"",
+    "type": "CREATIVE_WORK",
+    "description": "Riperton's No. 1 single released in April 1975.",
+    "attributes": {
+     "release_year": "1975"
+    }
+   },
+   {
+    "name": "Perfect Angel",
+    "type": "CREATIVE_WORK",
+    "description": "Riperton's gold album released in 1974.",
+    "attributes": {
+     "release_year": "1974"
+    }
+   },
+   {
+    "name": "American Cancer Society",
+    "type": "ORGANIZATION",
+    "description": "Organization for which Riperton served as a spokesperson in 1977 and that awarded her the Courage Award in 1978.",
+    "attributes": {}
+   },
+   {
+    "name": "Jimmy Carter",
+    "type": "PERSON",
+    "description": "U.S. President who presented Riperton's Courage Award at the White House.",
+    "attributes": {}
+   },
+   {
+    "name": "White House",
+    "type": "LOCATION",
+    "description": "Venue where Riperton received the Courage Award.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Chicago",
+    "label": "grew_up_in",
+    "description": "Riperton grew up in Chicago."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Bronzeville",
+    "label": "raised_in",
+    "description": "Riperton was raised in the Bronzeville neighborhood of Chicago."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Lincoln Center",
+    "label": "studied_at",
+    "description": "As a child, Riperton studied music, drama and dance at Chicago's Lincoln Center."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "the Gems",
+    "label": "lead_vocals_for",
+    "description": "Riperton sang lead vocals for the girl group the Gems in her teen years."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Chess Records",
+    "label": "affiliated_with",
+    "description": "Riperton's early affiliation with Chess Records allowed her to sing backup for various artists."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Etta James",
+    "label": "backup_vocals_for",
+    "description": "Riperton sang backup vocals for Etta James."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "Rotary Connection",
+    "label": "lead_vocals_for",
+    "description": "Riperton was lead vocalist for Rotary Connection from 1967 to 1971."
+   },
+   {
+    "source": "\"Lovin' You\"",
+    "target": "Minnie Julia Riperton-Rudolph",
+    "label": "performed_by",
+    "description": "\"Lovin' You\" is a single performed by Riperton."
+   },
+   {
+    "source": "Perfect Angel",
+    "target": "Minnie Julia Riperton-Rudolph",
+    "label": "album_of",
+    "description": "Perfect Angel is the 1974 gold album by Riperton."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "American Cancer Society",
+    "label": "spokesperson_for",
+    "description": "Riperton became a spokesperson for the American Cancer Society in 1977."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "American Cancer Society",
+    "label": "received_award",
+    "description": "Riperton received the American Cancer Society's Courage Award in 1978."
+   },
+   {
+    "source": "Jimmy Carter",
+    "target": "Minnie Julia Riperton-Rudolph",
+    "label": "presented_award_to",
+    "description": "President Jimmy Carter presented Riperton's Courage Award at the White House."
+   },
+   {
+    "source": "Minnie Julia Riperton-Rudolph",
+    "target": "White House",
+    "label": "awarded_at",
+    "description": "Riperton received her Courage Award at the White House."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-d1cdd755f5b1#0": {
+  "entities": [
+   {
+    "name": "Julien Guerrier",
+    "type": "PERSON",
+    "description": "French professional golfer.",
+    "attributes": {
+     "birth_date": "1985-07-01"
+    }
+   },
+   {
+    "name": "Évreux",
+    "type": "LOCATION",
+    "description": "Town in France where Guerrier was born.",
+    "attributes": {}
+   },
+   {
+    "name": "The Amateur Championship",
+    "type": "EVENT",
+    "description": "Amateur golf tournament that Guerrier won in 2006.",
+    "attributes": {
+     "year": "2006"
+    }
+   },
+   {
+    "name": "Masters Tournament",
+    "type": "EVENT",
+    "description": "Major golf tournament in which Guerrier competed before turning professional.",
+    "attributes": {}
+   },
+   {
+    "name": "Alps Tour",
+    "type": "ORGANIZATION",
+    "description": "Golf tour where Guerrier finished third on the Order of Merit in 2008.",
+    "attributes": {}
+   },
+   {
+    "name": "Challenge Tour",
+    "type": "ORGANIZATION",
+    "description": "Second‑tier professional golf tour where Guerrier earned a card for 2009 and 2010.",
+    "attributes": {}
+   },
+   {
+    "name": "European Tour",
+    "type": "ORGANIZATION",
+    "description": "Top‑level professional golf tour for which Guerrier earned a card for 2010.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Julien Guerrier",
+    "target": "Évreux",
+    "label": "born_in",
+    "description": "Julien Guerrier was born in Évreux."
+   },
+   {
+    "source": "Julien Guerrier",
+    "target": "The Amateur Championship",
+    "label": "won",
+    "description": "Guerrier won The Amateur Championship in 2006."
+   },
+   {
+    "source": "Julien Guerrier",
+    "target": "Masters Tournament",
+    "label": "competed_in",
+    "description": "Guerrier competed in the Masters Tournament before turning professional."
+   },
+   {
+    "source": "Julien Guerrier",
+    "target": "Alps Tour",
+    "label": "finished_third_on_order_of_merit",
+    "description": "Guerrier finished third on the Alps Tour Order of Merit in 2008."
+   },
+   {
+    "source": "Julien Guerrier",
+    "target": "Challenge Tour",
+    "label": "earned_card_for",
+    "description": "Guerrier earned a Challenge Tour card for the 2009 season."
+   },
+   {
+    "source": "Julien Guerrier",
+    "target": "European Tour",
+    "label": "earned_card_for",
+    "description": "Guerrier earned a European Tour card for the 2010 season."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-c9058e89eea3#0": {
+  "entities": [
+   {
+    "name": "Kenelm Foss",
+    "type": "PERSON",
+    "description": "British actor, theatre director, author, screenwriter and film director.",
+    "attributes": {
+     "birth_date": "1885-12-13",
+     "death_date": "1963-11-28"
+    }
+   },
+   {
+    "name": "Croydon",
+    "type": "LOCATION",
+    "description": "Town in Surrey, England where Foss was born.",
+    "attributes": {}
+   },
+   {
+    "name": "Surrey",
+    "type": "LOCATION",
+    "description": "County in England containing Croydon.",
+    "attributes": {}
+   },
+   {
+    "name": "Wellesley School of Art",
+    "type": "ORGANIZATION",
+    "description": "Art school where Foss studied.",
+    "attributes": {}
+   },
+   {
+    "name": "Royal Court Theatre",
+    "type": "ORGANIZATION",
+    "description": "London theatre where Foss made his first stage appearance in 1903.",
+    "attributes": {}
+   },
+   {
+    "name": "Glasgow Repertory Theatre",
+    "type": "ORGANIZATION",
+    "description": "Theatre where Foss worked for four years acting and producing plays.",
+    "attributes": {}
+   },
+   {
+    "name": "Lyric Theatre",
+    "type": "ORGANIZATION",
+    "description": "London theatre that Foss managed in the Strand.",
+    "attributes": {}
+   },
+   {
+    "name": "G.K. Chesterton",
+    "type": "PERSON",
+    "description": "Writer who authored the play \"Magic\" for Foss.",
+    "attributes": {}
+   },
+   {
+    "name": "\"Magic\"",
+    "type": "CREATIVE_WORK",
+    "description": "Play directed by Foss, written by G.K. Chesterton in 1913.",
+    "attributes": {
+     "year": "1913"
+    }
+   },
+   {
+    "name": "Vanity Fair",
+    "type": "ORGANIZATION",
+    "description": "Magazine that featured a caricature of Foss in December 1913.",
+    "attributes": {}
+   },
+   {
+    "name": "Chekhov",
+    "type": "PERSON",
+    "description": "Playwright whose \"The Cherry Orchard\" Foss produced in England and Europe.",
+    "attributes": {}
+   },
+   {
+    "name": "\"The Cherry Orchard\"",
+    "type": "CREATIVE_WORK",
+    "description": "Play by Chekhov whose first English performance was produced by Foss.",
+    "attributes": {}
+   },
+   {
+    "name": "Astra Films",
+    "type": "ORGANIZATION",
+    "description": "Film company for which Foss made many movies after 1915.",
+    "attributes": {}
+   },
+   {
+    "name": "John Barrymore",
+    "type": "PERSON",
+    "description": "Actor who starred in a Broadway play produced by Foss in New York City.",
+    "attributes": {}
+   },
+   {
+    "name": "New York City",
+    "type": "LOCATION",
+    "description": "City where Foss produced a Broadway play starring John Barrymore.",
+    "attributes": {}
+   },
+   {
+    "name": "Mary Pickford",
+    "type": "PERSON",
+    "description": "Co‑author with Foss of a cinema acting textbook in 1920.",
+    "attributes": {}
+   },
+   {
+    "name": "Charlie Chaplin",
+    "type": "PERSON",
+    "description": "Co‑author with Foss of a cinema acting textbook in 1920.",
+    "attributes": {}
+   },
+   {
+    "name": "\"Practical Course in Cinema Acting in Ten Complete Lessons\"",
+    "type": "CREATIVE_WORK",
+    "description": "Cinema acting textbook published by Foss, Pickford and Chaplin in 1920.",
+    "attributes": {
+     "release_year": "1920"
+    }
+   },
+   {
+    "name": "Sandys",
+    "type": "OTHER",
+    "description": "Series of sandwich bars opened by Foss in London starting in 1925.",
+    "attributes": {
+     "start_year": "1925"
+    }
+   },
+   {
+    "name": "Elisabeth Gilson",
+    "type": "PERSON",
+    "description": "Actress who married Kenelm Foss.",
+    "attributes": {}
+   },
+   {
+    "name": "Fanny Burney Woolnough",
+    "type": "PERSON",
+    "description": "Daughter of Foss who published his biography in 2005 under the name Fanny Burney.",
+    "attributes": {}
+   },
+   {
+    "name": "\"Stage, Screen and Sandwiches: the Remarkable Life of Kenelm Foss\"",
+    "type": "CREATIVE_WORK",
+    "description": "Biography of Foss published in 2005 by his daughter Fanny Burney.",
+    "attributes": {
+     "release_year": "2005"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "source": "Kenelm Foss",
+    "target": "Croydon",
+    "label": "born_in",
+    "description": "Kenelm Foss was born in Croydon."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Royal Court Theatre",
+    "label": "first_appearance_at",
+    "description": "Foss made his first stage appearance at the Royal Court Theatre in 1903."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Glasgow Repertory Theatre",
+    "label": "worked_at",
+    "description": "Foss spent four years at the Glasgow Repertory Theatre producing plays and acting."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Lyric Theatre",
+    "label": "managed",
+    "description": "Foss managed the Lyric Theatre in the Strand."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "\"Magic\"",
+    "label": "directed",
+    "description": "Foss directed the play \"Magic\" written by G.K. Chesterton."
+   },
+   {
+    "source": "G.K. Chesterton",
+    "target": "\"Magic\"",
+    "label": "wrote",
+    "description": "G.K. Chesterton wrote the play \"Magic\" for Foss."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "\"The Cherry Orchard\"",
+    "label": "produced",
+    "description": "Foss produced the first English performance of Chekhov's \"The Cherry Orchard\"."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Astra Films",
+    "label": "made_films_for",
+    "description": "Foss directed many films for Astra Films after 1915."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "John Barrymore",
+    "label": "produced_play_starring",
+    "description": "Foss produced a Broadway play starring John Barrymore in New York City."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "\"Practical Course in Cinema Acting in Ten Complete Lessons\"",
+    "label": "coauthored",
+    "description": "Foss coauthored the cinema acting textbook with Mary Pickford and Charlie Chaplin."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Sandys",
+    "label": "opened",
+    "description": "Foss opened a sandwich bar called Sandys in London in 1925."
+   },
+   {
+    "source": "Kenelm Foss",
+    "target": "Elisabeth Gilson",
+    "label": "married",
+    "description": "Foss married actress Elisabeth Gilson."
+   },
+   {
+    "source": "Fanny Burney Woolnough",
+    "target": "\"Stage, Screen and Sandwiches: the Remarkable Life of Kenelm Foss\"",
+    "label": "authored",
+    "description": "Fanny Burney Woolnough authored the 2005 biography of her father."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-bc72a08f9468#0": {
+  "entities": [
+   {
+    "name": "Charles Crawford Davis",
+    "type": "PERSON",
+    "description": "American audio engineer known for innovations in the motion picture industry.",
+    "attributes": {
+     "birth_date": "1893-11-27",
+     "death_date": "1966-12-16"
+    }
+   },
+   {
+    "name": "United States",
+    "type": "LOCATION",
+    "description": "Country of Davis's nationality and professional activity.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Charles Crawford Davis",
+    "target": "United States",
+    "label": "nationality",
+    "description": "Charles Crawford Davis was an American audio engineer."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-5d32faf7ccc0#1": {
+  "entities": [
+   {
+    "name": "Manuel Sadosky",
+    "type": "PERSON",
+    "description": "Computer scientist honored for creating the Latin American School of Higher Informatics.",
+    "attributes": {}
+   },
+   {
+    "name": "ESLAI",
+    "type": "ORGANIZATION",
+    "description": "Latin American School of Higher Informatics founded by Sadosky.",
+    "attributes": {}
+   },
+   {
+    "name": "City of Buenos Aires",
+    "type": "LOCATION",
+    "description": "City that named Sadosky an Illustrious Citizen.",
+    "attributes": {}
+   },
+   {
+    "name": "University of Buenos Aires",
+    "type": "ORGANIZATION",
+    "description": "University whose Computer Science Department is named after Sadosky.",
+    "attributes": {}
+   },
+   {
+    "name": "Computer Science Department of the Faculty of Exact and Natural Sciences",
+    "type": "ORGANIZATION",
+    "description": "Department named after Sadosky at the University of Buenos Aires.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Manuel Sadosky",
+    "target": "ESLAI",
+    "label": "created",
+    "description": "Sadosky created the Latin American School of Higher Informatics (ESLAI)."
+   },
+   {
+    "source": "Manuel Sadosky",
+    "target": "City of Buenos Aires",
+    "label": "named_illustrious_citizen_of",
+    "description": "Sadosky was named an Illustrious Citizen of the City of Buenos Aires."
+   },
+   {
+    "source": "University of Buenos Aires",
+    "target": "Computer Science Department of the Faculty of Exact and Natural Sciences",
+    "label": "has_department",
+    "description": "The University of Buenos Aires has a Computer Science Department named after Sadosky."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-f018fb946719#0": {
+  "entities": [
+   {
+    "name": "Catherine Zaccaria",
+    "type": "PERSON",
+    "description": "Daughter of Centurione II Zaccaria, later consort of Thomas Palaiologos.",
+    "attributes": {
+     "death_date": "1462-08-26"
+    }
+   },
+   {
+    "name": "Catherine Palaiologina",
+    "type": "PERSON",
+    "description": "Alternative name for Catherine Zaccaria.",
+    "attributes": {}
+   },
+   {
+    "name": "Centurione II Zaccaria",
+    "type": "PERSON",
+    "description": "Last Prince of Achaea and father of Catherine Zaccaria.",
+    "attributes": {}
+   },
+   {
+    "name": "Thomas Palaiologos",
+    "type": "PERSON",
+    "description": "Byzantine Despot of the Morea who married Catherine Zaccaria.",
+    "attributes": {}
+   },
+   {
+    "name": "Mystras",
+    "type": "LOCATION",
+    "description": "Town where Catherine and Thomas were married in January 1430.",
+    "attributes": {}
+   },
+   {
+    "name": "Corfu",
+    "type": "LOCATION",
+    "description": "Venetian‑held island where Catherine fled after the Ottoman conquest.",
+    "attributes": {}
+   },
+   {
+    "name": "Monastery of Jason and Sosipatros",
+    "type": "LOCATION",
+    "description": "Place where Catherine was buried.",
+    "attributes": {}
+   },
+   {
+    "name": "Andreas",
+    "type": "PERSON",
+    "description": "Son of Catherine Zaccaria and Thomas Palaiologos.",
+    "attributes": {}
+   },
+   {
+    "name": "Manuel",
+    "type": "PERSON",
+    "description": "Son of Catherine Zaccaria and Thomas Palaiologos.",
+    "attributes": {}
+   },
+   {
+    "name": "Helena",
+    "type": "PERSON",
+    "description": "Daughter of Catherine Zaccaria; wife of Lazar Branković.",
+    "attributes": {}
+   },
+   {
+    "name": "Lazar Branković",
+    "type": "PERSON",
+    "description": "Serbian ruler married to Helena, daughter of Catherine.",
+    "attributes": {}
+   },
+   {
+    "name": "Zoe",
+    "type": "PERSON",
+    "description": "Daughter of Catherine Zaccaria; wife of Ivan III of Russia.",
+    "attributes": {}
+   },
+   {
+    "name": "Ivan III",
+    "type": "PERSON",
+    "description": "Russian ruler married to Zoe, daughter of Catherine.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Centurione II Zaccaria",
+    "label": "daughter_of",
+    "description": "Catherine Zaccaria was the daughter of Centurione II Zaccaria."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Thomas Palaiologos",
+    "label": "married",
+    "description": "Catherine married Thomas Palaiologos in January 1430."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Mystras",
+    "label": "married_in",
+    "description": "Catherine's marriage to Thomas Palaiologos took place in Mystras."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Corfu",
+    "label": "fled_to",
+    "description": "After the Ottoman conquest, Catherine fled to Corfu."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Monastery of Jason and Sosipatros",
+    "label": "buried_in",
+    "description": "Catherine was buried in the Monastery of Jason and Sosipatros."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Andreas",
+    "label": "parent_of",
+    "description": "Catherine is the mother of Andreas."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Manuel",
+    "label": "parent_of",
+    "description": "Catherine is the mother of Manuel."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Helena",
+    "label": "parent_of",
+    "description": "Catherine is the mother of Helena."
+   },
+   {
+    "source": "Catherine Zaccaria",
+    "target": "Zoe",
+    "label": "parent_of",
+    "description": "Catherine is the mother of Zoe."
+   },
+   {
+    "source": "Helena",
+    "target": "Lazar Branković",
+    "label": "married",
+    "description": "Helena married Lazar Branković of Serbia."
+   },
+   {
+    "source": "Zoe",
+    "target": "Ivan III",
+    "label": "married",
+    "description": "Zoe married Ivan III of Russia."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-a48e9775f2b1#0": {
+  "entities": [
+   {
+    "name": "Zombie Lake",
+    "type": "CREATIVE_WORK",
+    "description": "1981 Spanish‑French horror film about Nazi zombies.",
+    "attributes": {
+     "release_year": "1981"
+    }
+   },
+   {
+    "name": "Jean Rollin",
+    "type": "PERSON",
+    "description": "Director of Zombie Lake.",
+    "attributes": {}
+   },
+   {
+    "name": "Julian de Laserna",
+    "type": "PERSON",
+    "description": "Co‑director of Zombie Lake.",
+    "attributes": {}
+   },
+   {
+    "name": "Howard Vernon",
+    "type": "PERSON",
+    "description": "Actor who played the mayor in Zombie Lake.",
+    "attributes": {}
+   },
+   {
+    "name": "Eurociné",
+    "type": "ORGANIZATION",
+    "description": "Distributor of Zombie Lake.",
+    "attributes": {}
+   },
+   {
+    "name": "Ken Wiederhorn",
+    "type": "PERSON",
+    "description": "Director of the 1977 horror film Shock Waves, which Zombie Lake is compared to.",
+    "attributes": {}
+   },
+   {
+    "name": "Shock Waves",
+    "type": "CREATIVE_WORK",
+    "description": "1977 horror film directed by Ken Wiederhorn.",
+    "attributes": {
+     "release_year": "1977"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "source": "Jean Rollin",
+    "target": "Zombie Lake",
+    "label": "directed",
+    "description": "Jean Rollin directed the film Zombie Lake."
+   },
+   {
+    "source": "Julian de Laserna",
+    "target": "Zombie Lake",
+    "label": "directed",
+    "description": "Julian de Laserna co‑directed Zombie Lake."
+   },
+   {
+    "source": "Howard Vernon",
+    "target": "Zombie Lake",
+    "label": "starred_in",
+    "description": "Howard Vernon starred as the mayor in Zombie Lake."
+   },
+   {
+    "source": "Eurociné",
+    "target": "Zombie Lake",
+    "label": "distributed",
+    "description": "Eurociné distributed the film Zombie Lake."
+   },
+   {
+    "source": "Zombie Lake",
+    "target": "Shock Waves",
+    "label": "compared_to",
+    "description": "Zombie Lake has been compared to Ken Wiederhorn's Shock Waves (1977)."
+   },
+   {
+    "source": "Ken Wiederhorn",
+    "target": "Shock Waves",
+    "label": "directed",
+    "description": "Ken Wiederhorn directed the 1977 horror film Shock Waves."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-f1271ac7d70d#0": {
+  "entities": [
+   {
+    "name": "Inside My Love",
+    "type": "CREATIVE_WORK",
+    "description": "1975 single performed by Minnie Riperton.",
+    "attributes": {
+     "release_year": "1975"
+    }
+   },
+   {
+    "name": "Minnie Riperton",
+    "type": "PERSON",
+    "description": "Singer who performed the single \"Inside My Love\".",
+    "attributes": {}
+   },
+   {
+    "name": "Adventures in Paradise",
+    "type": "CREATIVE_WORK",
+    "description": "Album by Minnie Riperton that includes the single \"Inside My Love\".",
+    "attributes": {}
+   },
+   {
+    "name": "Leon Ware",
+    "type": "PERSON",
+    "description": "Co-writer of the song \"Inside My Love\".",
+    "attributes": {}
+   },
+   {
+    "name": "Richard Rudolph",
+    "type": "PERSON",
+    "description": "Co-writer of the song \"Inside My Love\".",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Minnie Riperton",
+    "target": "Inside My Love",
+    "label": "performed",
+    "description": "Minnie Riperton performed the 1975 single \"Inside My Love\"."
+   },
+   {
+    "source": "Inside My Love",
+    "target": "Adventures in Paradise",
+    "label": "included_in",
+    "description": "\"Inside My Love\" is included in Minnie Riperton's album \"Adventures in Paradise\"."
+   },
+   {
+    "source": "Leon Ware",
+    "target": "Inside My Love",
+    "label": "co_written",
+    "description": "Leon Ware co-wrote the song \"Inside My Love\"."
+   },
+   {
+    "source": "Richard Rudolph",
+    "target": "Inside My Love",
+    "label": "co_written",
+    "description": "Richard Rudolph co-wrote the song \"Inside My Love\"."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-403fc50d7587#1": {
+  "entities": [
+   {
+    "name": "Aditya Chopra",
+    "type": "PERSON",
+    "description": "Indian film executive, chief executive of Yash Raj Films, son of Yash Chopra.",
+    "attributes": {
+     "net_worth": "7640 crore",
+     "net_worth_fy": "FY17/18"
+    }
+   },
+   {
+    "name": "Yash Raj Films",
+    "type": "ORGANIZATION",
+    "description": "Indian film production company led by Aditya Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "National School of Drama",
+    "type": "ORGANIZATION",
+    "description": "Indian drama school that denied admission to Aditya Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Directorate of Film Festivals",
+    "type": "ORGANIZATION",
+    "description": "Indian organization that honored Aditya Chopra with National Awards.",
+    "attributes": {}
+   },
+   {
+    "name": "National Award",
+    "type": "AWARD",
+    "description": "Indian film award received by Aditya Chopra in multiple years.",
+    "attributes": {
+     "award_years": "1995, 2005, 2007, 2015"
+    }
+   },
+   {
+    "name": "Government of India",
+    "type": "ORGANIZATION",
+    "description": "Indian government that appealed to Aditya Chopra and Mani Ratnam under Make in India.",
+    "attributes": {}
+   },
+   {
+    "name": "Make in India",
+    "type": "CONCEPT",
+    "description": "Indian initiative encouraging local content creation.",
+    "attributes": {}
+   },
+   {
+    "name": "Daawat-e-Ishq",
+    "type": "CREATIVE_WORK",
+    "description": "2014 film produced by Aditya Chopra's company.",
+    "attributes": {
+     "release_year": "2014"
+    }
+   },
+   {
+    "name": "Meri Pyaari Bindu",
+    "type": "CREATIVE_WORK",
+    "description": "2016 film produced by Aditya Chopra's company.",
+    "attributes": {
+     "release_year": "2016"
+    }
+   },
+   {
+    "name": "Sui-Dhaaga",
+    "type": "CREATIVE_WORK",
+    "description": "2018 film produced by Aditya Chopra's company.",
+    "attributes": {
+     "release_year": "2018"
+    }
+   },
+   {
+    "name": "Jayeshbhai Jordaar",
+    "type": "CREATIVE_WORK",
+    "description": "2020 film planned by Aditya Chopra's company.",
+    "attributes": {
+     "release_year": "2020"
+    }
+   },
+   {
+    "name": "Academy",
+    "type": "ORGANIZATION",
+    "description": "Film academy that granted membership to Aditya Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Producers Guild of America",
+    "type": "ORGANIZATION",
+    "description": "Organization that awarded Aditya Chopra membership in June 2018.",
+    "attributes": {}
+   },
+   {
+    "name": "Yash Chopra",
+    "type": "PERSON",
+    "description": "Renowned Indian filmmaker, father of Aditya Chopra.",
+    "attributes": {}
+   },
+   {
+    "name": "Mani Ratnam",
+    "type": "PERSON",
+    "description": "Indian filmmaker appealed to by the Government of India alongside Aditya Chopra.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Aditya Chopra",
+    "target": "Yash Raj Films",
+    "label": "chief_executive_of",
+    "description": "Aditya Chopra is the chief executive of Yash Raj Films."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "National School of Drama",
+    "label": "denied_admission_by",
+    "description": "Aditya Chopra was denied admission to the National School of Drama."
+   },
+   {
+    "source": "Directorate of Film Festivals",
+    "target": "Aditya Chopra",
+    "label": "honored_with",
+    "description": "The Directorate of Film Festivals honored Aditya Chopra with the National Award."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "National Award",
+    "label": "received",
+    "description": "Aditya Chopra received the National Award in 1995, 2005, 2007 and 2015."
+   },
+   {
+    "source": "Government of India",
+    "target": "Aditya Chopra",
+    "label": "appealed_to",
+    "description": "The Government of India appealed to Aditya Chopra to focus on locally created content."
+   },
+   {
+    "source": "Government of India",
+    "target": "Mani Ratnam",
+    "label": "appealed_to",
+    "description": "The Government of India appealed to Mani Ratnam to focus on locally created content."
+   },
+   {
+    "source": "Make in India",
+    "target": "Aditya Chopra",
+    "label": "promoted_for",
+    "description": "Make in India initiative promoted content creation by Aditya Chopra."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Daawat-e-Ishq",
+    "label": "produced",
+    "description": "Aditya Chopra's company produced the film \"Daawat-e-Ishq\" (2014)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Meri Pyaari Bindu",
+    "label": "produced",
+    "description": "Aditya Chopra's company produced the film \"Meri Pyaari Bindu\" (2016)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Sui-Dhaaga",
+    "label": "produced",
+    "description": "Aditya Chopra's company produced the film \"Sui-Dhaaga\" (2018)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Jayeshbhai Jordaar",
+    "label": "planned",
+    "description": "Aditya Chopra's company planned the film \"Jayeshbhai Jordaar\" (2020)."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Academy",
+    "label": "member_of",
+    "description": "In June 2018, Aditya Chopra was awarded membership into the Academy."
+   },
+   {
+    "source": "Producers Guild of America",
+    "target": "Aditya Chopra",
+    "label": "awarded_membership",
+    "description": "Producers Guild of America awarded Aditya Chopra membership in June 2018."
+   },
+   {
+    "source": "Aditya Chopra",
+    "target": "Yash Chopra",
+    "label": "son_of",
+    "description": "Aditya Chopra is the son of filmmaker Yash Chopra."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-e8485034911c#0": {
+  "entities": [
+   {
+    "name": "Anna Kostka",
+    "type": "PERSON",
+    "description": "Polish–Lithuanian noblewoman (1575–1635).",
+    "attributes": {
+     "date_of_birth": "1575",
+     "date_of_death": "1635"
+    }
+   },
+   {
+    "name": "Jan Kostka",
+    "type": "PERSON",
+    "description": "Father of Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "Zofia Odrowąż",
+    "type": "PERSON",
+    "description": "Mother of Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "Saint Stanislas Kostka",
+    "type": "PERSON",
+    "description": "Relative of Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "Aleksander Ostrogski",
+    "type": "PERSON",
+    "description": "Husband of Anna Kostka, married in 1592.",
+    "attributes": {
+     "marriage_year": "1592"
+    }
+   },
+   {
+    "name": "Jarosław",
+    "type": "LOCATION",
+    "description": "City inherited by Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "University of Jarosław",
+    "type": "ORGANIZATION",
+    "description": "University benefitted by Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "Benedictine order",
+    "type": "ORGANIZATION",
+    "description": "Religious order introduced to Jarosław by Anna Kostka.",
+    "attributes": {}
+   },
+   {
+    "name": "Jesuits",
+    "type": "ORGANIZATION",
+    "description": "Religious group protected by Anna Kostka.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Anna Kostka",
+    "target": "Jan Kostka",
+    "label": "daughter_of",
+    "description": "Anna Kostka was the daughter of Jan Kostka."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Zofia Odrowąż",
+    "label": "daughter_of",
+    "description": "Anna Kostka was the daughter of Zofia Odrowąż."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Saint Stanislas Kostka",
+    "label": "related_to",
+    "description": "Anna Kostka was related to Saint Stanislas Kostka."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Aleksander Ostrogski",
+    "label": "married_to",
+    "description": "Anna Kostka married Aleksander Ostrogski in 1592."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Jarosław",
+    "label": "inherited",
+    "description": "Anna Kostka inherited the city of Jarosław."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "University of Jarosław",
+    "label": "benefited",
+    "description": "Anna Kostka benefited the University of Jarosław."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Benedictine order",
+    "label": "introduced",
+    "description": "Anna Kostka introduced the Benedictine order to Jarosław."
+   },
+   {
+    "source": "Anna Kostka",
+    "target": "Jesuits",
+    "label": "protected",
+    "description": "Anna Kostka protected the Jesuits."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-d65ff55adcd3#0": {
+  "entities": [
+   {
+    "name": "Idi Muzhakkam",
+    "type": "CREATIVE_WORK",
+    "description": "1980 Indian Malayalam film.",
+    "attributes": {
+     "release_year": "1980"
+    }
+   },
+   {
+    "name": "Sreekumaran Thampi",
+    "type": "PERSON",
+    "description": "Director and producer of the film Idi Muzhakkam.",
+    "attributes": {}
+   },
+   {
+    "name": "Jayan",
+    "type": "PERSON",
+    "description": "Actor starring in Idi Muzhakkam.",
+    "attributes": {}
+   },
+   {
+    "name": "Ratheesh",
+    "type": "PERSON",
+    "description": "Actor starring in Idi Muzhakkam.",
+    "attributes": {}
+   },
+   {
+    "name": "Shubha",
+    "type": "PERSON",
+    "description": "Actor starring in Idi Muzhakkam.",
+    "attributes": {}
+   },
+   {
+    "name": "Sukumaran",
+    "type": "PERSON",
+    "description": "Actor starring in Idi Muzhakkam.",
+    "attributes": {}
+   },
+   {
+    "name": "Shyam",
+    "type": "PERSON",
+    "description": "Composer of the musical score for Idi Muzhakkam.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sreekumaran Thampi",
+    "target": "Idi Muzhakkam",
+    "label": "directed",
+    "description": "Sreekumaran Thampi directed the film Idi Muzhakkam."
+   },
+   {
+    "source": "Sreekumaran Thampi",
+    "target": "Idi Muzhakkam",
+    "label": "produced",
+    "description": "Sreekumaran Thampi produced the film Idi Muzhakkam."
+   },
+   {
+    "source": "Jayan",
+    "target": "Idi Muzhakkam",
+    "label": "starred_in",
+    "description": "Jayan starred in Idi Muzhakkam."
+   },
+   {
+    "source": "Ratheesh",
+    "target": "Idi Muzhakkam",
+    "label": "starred_in",
+    "description": "Ratheesh starred in Idi Muzhakkam."
+   },
+   {
+    "source": "Shubha",
+    "target": "Idi Muzhakkam",
+    "label": "starred_in",
+    "description": "Shubha starred in Idi Muzhakkam."
+   },
+   {
+    "source": "Sukumaran",
+    "target": "Idi Muzhakkam",
+    "label": "starred_in",
+    "description": "Sukumaran starred in Idi Muzhakkam."
+   },
+   {
+    "source": "Shyam",
+    "target": "Idi Muzhakkam",
+    "label": "musical_score_by",
+    "description": "Shyam composed the musical score for Idi Muzhakkam."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-827ca26eaaf4#0": {
+  "entities": [
+   {
+    "name": "Boogeyman",
+    "type": "CREATIVE_WORK",
+    "description": "2005 New Zealand‑American supernatural horror film.",
+    "attributes": {
+     "release_year": "2005"
+    }
+   },
+   {
+    "name": "Stephen Kay",
+    "type": "PERSON",
+    "description": "Director of the film Boogeyman.",
+    "attributes": {}
+   },
+   {
+    "name": "Barry Watson",
+    "type": "PERSON",
+    "description": "Actor starring in Boogeyman.",
+    "attributes": {}
+   },
+   {
+    "name": "Emily Deschanel",
+    "type": "PERSON",
+    "description": "Actor starring in Boogeyman.",
+    "attributes": {}
+   },
+   {
+    "name": "Skye McCole Bartusiak",
+    "type": "PERSON",
+    "description": "Actor starring in Boogeyman.",
+    "attributes": {}
+   },
+   {
+    "name": "Lucy Lawless",
+    "type": "PERSON",
+    "description": "Actor starring in Boogeyman.",
+    "attributes": {}
+   },
+   {
+    "name": "Tim Jensen",
+    "type": "PERSON",
+    "description": "Protagonist of Boogeyman who confronts a childhood terror.",
+    "attributes": {}
+   },
+   {
+    "name": "Boogeyman 2",
+    "type": "CREATIVE_WORK",
+    "description": "2010 direct‑to‑video sequel to Boogeyman.",
+    "attributes": {
+     "release_year": "2007"
+    }
+   },
+   {
+    "name": "Boogeyman 3",
+    "type": "CREATIVE_WORK",
+    "description": "2011 direct‑to‑video sequel to Boogeyman.",
+    "attributes": {
+     "release_year": "2008"
+    }
+   },
+   {
+    "name": "Boogeyman (concept)",
+    "type": "CONCEPT",
+    "description": "Mythical monster in the closet, antagonist of the film.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Stephen Kay",
+    "target": "Boogeyman",
+    "label": "directed",
+    "description": "Stephen Kay directed the film Boogeyman."
+   },
+   {
+    "source": "Barry Watson",
+    "target": "Boogeyman",
+    "label": "starred_in",
+    "description": "Barry Watson starred in Boogeyman."
+   },
+   {
+    "source": "Emily Deschanel",
+    "target": "Boogeyman",
+    "label": "starred_in",
+    "description": "Emily Deschanel starred in Boogeyman."
+   },
+   {
+    "source": "Skye McCole Bartusiak",
+    "target": "Boogeyman",
+    "label": "starred_in",
+    "description": "Skye McCole Bartusiak starred in Boogeyman."
+   },
+   {
+    "source": "Lucy Lawless",
+    "target": "Boogeyman",
+    "label": "starred_in",
+    "description": "Lucy Lawless starred in Boogeyman."
+   },
+   {
+    "source": "Tim Jensen",
+    "target": "Boogeyman",
+    "label": "protagonist_of",
+    "description": "Tim Jensen is the protagonist of Boogeyman."
+   },
+   {
+    "source": "Boogeyman (concept)",
+    "target": "Boogeyman",
+    "label": "antagonist_of",
+    "description": "The boogeyman concept is the antagonist of the film Boogeyman."
+   },
+   {
+    "source": "Boogeyman",
+    "target": "Boogeyman 2",
+    "label": "has_sequel",
+    "description": "Boogeyman was followed by the direct‑to‑video sequel Boogeyman 2 (2007)."
+   },
+   {
+    "source": "Boogeyman",
+    "target": "Boogeyman 3",
+    "label": "has_sequel",
+    "description": "Boogeyman was followed by the direct‑to‑video sequel Boogeyman 3 (2008)."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-4599551dc85f#0": {
+  "entities": [
+   {
+    "name": "Raiders of the South",
+    "type": "CREATIVE_WORK",
+    "description": "1947 American Western film.",
+    "attributes": {
+     "release_year": "1947",
+     "release_date": "1947-01-18"
+    }
+   },
+   {
+    "name": "Lambert Hillyer",
+    "type": "PERSON",
+    "description": "Director of Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "J. Benton Cheney",
+    "type": "PERSON",
+    "description": "Writer of Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Johnny Mack Brown",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Evelyn Brent",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Raymond Hatton",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Reno Browne",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Marshall Reed",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "John Hamilton",
+    "type": "PERSON",
+    "description": "Actor starring in Raiders of the South.",
+    "attributes": {}
+   },
+   {
+    "name": "Monogram Pictures",
+    "type": "ORGANIZATION",
+    "description": "Company that released Raiders of the South.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Lambert Hillyer",
+    "target": "Raiders of the South",
+    "label": "directed",
+    "description": "Lambert Hillyer directed Raiders of the South."
+   },
+   {
+    "source": "J. Benton Cheney",
+    "target": "Raiders of the South",
+    "label": "written_by",
+    "description": "J. Benton Cheney wrote Raiders of the South."
+   },
+   {
+    "source": "Johnny Mack Brown",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "Johnny Mack Brown starred in Raiders of the South."
+   },
+   {
+    "source": "Evelyn Brent",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "Evelyn Brent starred in Raiders of the South."
+   },
+   {
+    "source": "Raymond Hatton",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "Raymond Hatton starred in Raiders of the South."
+   },
+   {
+    "source": "Reno Browne",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "Reno Browne starred in Raiders of the South."
+   },
+   {
+    "source": "Marshall Reed",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "Marshall Reed starred in Raiders of the South."
+   },
+   {
+    "source": "John Hamilton",
+    "target": "Raiders of the South",
+    "label": "starred_in",
+    "description": "John Hamilton starred in Raiders of the South."
+   },
+   {
+    "source": "Monogram Pictures",
+    "target": "Raiders of the South",
+    "label": "released",
+    "description": "Monogram Pictures released Raiders of the South on January 18, 1947."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-6021a319c700#0": {
+  "entities": [
+   {
+    "name": "Muž, který stoupl v ceně",
+    "type": "CREATIVE_WORK",
+    "description": "1967 Czechoslovak film.",
+    "attributes": {
+     "release_year": "1967"
+    }
+   },
+   {
+    "name": "Jan Moravec",
+    "type": "PERSON",
+    "description": "Co-director of Muž, který stoupl v ceně.",
+    "attributes": {}
+   },
+   {
+    "name": "Zdeněk Podskalský",
+    "type": "PERSON",
+    "description": "Co-director of Muž, který stoupl v ceně.",
+    "attributes": {}
+   },
+   {
+    "name": "Josef Kemr",
+    "type": "PERSON",
+    "description": "Actor starring in Muž, který stoupl v ceně.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Jan Moravec",
+    "target": "Muž, který stoupl v ceně",
+    "label": "directed",
+    "description": "Jan Moravec directed the film Muž, který stoupl v ceně."
+   },
+   {
+    "source": "Zdeněk Podskalský",
+    "target": "Muž, který stoupl v ceně",
+    "label": "directed",
+    "description": "Zdeněk Podskalský directed the film Muž, který stoupl v ceně."
+   },
+   {
+    "source": "Josef Kemr",
+    "target": "Muž, který stoupl v ceně",
+    "label": "starred_in",
+    "description": "Josef Kemr starred in Muž, který stoupl v ceně."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-96323f8c9256#0": {
+  "entities": [
+   {
+    "name": "Maud de Clare",
+    "type": "PERSON",
+    "description": "Baroness de Welles, eldest daughter of Thomas de Clare and Juliana FitzGerald.",
+    "attributes": {
+     "date_of_birth": "1276",
+     "date_of_death": "1327"
+    }
+   },
+   {
+    "name": "Thomas de Clare",
+    "type": "PERSON",
+    "description": "Father of Maud de Clare, Lord of Inchiquin, Youghal, Thomond and Bunratty Castle.",
+    "attributes": {
+     "date_of_death": "1287"
+    }
+   },
+   {
+    "name": "Juliana FitzGerald",
+    "type": "PERSON",
+    "description": "Mother of Maud de Clare.",
+    "attributes": {
+     "date_of_death": "1290"
+    }
+   },
+   {
+    "name": "Robert de Clifford",
+    "type": "PERSON",
+    "description": "First husband of Maud de Clare, 1st Baron de Clifford, 1st Lord of Skipton.",
+    "attributes": {
+     "date_of_death": "1314",
+     "marriage_date": "1295-11-03"
+    }
+   },
+   {
+    "name": "Sir Robert de Welles",
+    "type": "PERSON",
+    "description": "Second husband of Maud de Clare, 2nd Baron Welles, Constable of Pendragon Castle.",
+    "attributes": {
+     "date_of_death": "1326",
+     "marriage_date": "1315-11-16"
+    }
+   },
+   {
+    "name": "Margaret de Clare",
+    "type": "PERSON",
+    "description": "Sister of Maud de Clare.",
+    "attributes": {}
+   },
+   {
+    "name": "Tewkesbury",
+    "type": "LOCATION",
+    "description": "Birthplace of Maud de Clare in Gloucestershire, England.",
+    "attributes": {}
+   },
+   {
+    "name": "Badlesmere",
+    "type": "LOCATION",
+    "description": "Place where Maud de Clare lived later and died.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Maud de Clare",
+    "target": "Thomas de Clare",
+    "label": "daughter_of",
+    "description": "Maud de Clare was the daughter of Thomas de Clare."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Juliana FitzGerald",
+    "label": "daughter_of",
+    "description": "Maud de Clare was the daughter of Juliana FitzGerald."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Robert de Clifford",
+    "label": "married_to",
+    "description": "Maud de Clare married Robert de Clifford on 3 November 1295."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Sir Robert de Welles",
+    "label": "married_to",
+    "description": "Maud de Clare married Sir Robert de Welles on 16 November 1315."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Margaret de Clare",
+    "label": "sister_of",
+    "description": "Margaret de Clare was the sister of Maud de Clare."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Tewkesbury",
+    "label": "born_in",
+    "description": "Maud de Clare was born in Tewkesbury, Gloucestershire, England."
+   },
+   {
+    "source": "Maud de Clare",
+    "target": "Badlesmere",
+    "label": "died_in",
+    "description": "Maud de Clare died in Badlesmere."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-b1f931ed4ce6#0": {
+  "entities": [
+   {
+    "name": "The Heat's On",
+    "type": "CREATIVE_WORK",
+    "description": "A 1943 musical movie.",
+    "attributes": {
+     "release_year": "1943",
+     "genre": "musical"
+    }
+   },
+   {
+    "name": "Mae West",
+    "type": "PERSON",
+    "description": "Actress starring in The Heat's On.",
+    "attributes": {}
+   },
+   {
+    "name": "William Gaxton",
+    "type": "PERSON",
+    "description": "Actor starring in The Heat's On.",
+    "attributes": {}
+   },
+   {
+    "name": "Victor Moore",
+    "type": "PERSON",
+    "description": "Actor starring in The Heat's On.",
+    "attributes": {}
+   },
+   {
+    "name": "Columbia Pictures",
+    "type": "ORGANIZATION",
+    "description": "Studio that released The Heat's On.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Mae West",
+    "target": "The Heat's On",
+    "label": "starred_in",
+    "description": "Mae West starred in the 1943 musical The Heat's On."
+   },
+   {
+    "source": "William Gaxton",
+    "target": "The Heat's On",
+    "label": "starred_in",
+    "description": "William Gaxton starred in The Heat's On."
+   },
+   {
+    "source": "Victor Moore",
+    "target": "The Heat's On",
+    "label": "starred_in",
+    "description": "Victor Moore starred in The Heat's On."
+   },
+   {
+    "source": "Columbia Pictures",
+    "target": "The Heat's On",
+    "label": "released",
+    "description": "Columbia Pictures released the film The Heat's On."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-a241e1b17cfe#0": {
+  "entities": [
+   {
+    "name": "Viktor Semyonovich Abakumov",
+    "type": "PERSON",
+    "description": "High‑level Soviet security official who led SMERSH and later served as Minister of State Security.",
+    "attributes": {
+     "date_of_birth": "1908-04-24",
+     "date_of_death": "1954-12-19",
+     "positions": "head of SMERSH (1943‑1946), Minister of State Security (1946‑1951)"
+    }
+   },
+   {
+    "name": "SMERSH",
+    "type": "ORGANIZATION",
+    "description": "Soviet counter‑intelligence agency within the USSR People's Commissariat of Defense.",
+    "attributes": {}
+   },
+   {
+    "name": "USSR People's Commissariat of Defense",
+    "type": "ORGANIZATION",
+    "description": "Soviet government body overseeing defense and security agencies.",
+    "attributes": {}
+   },
+   {
+    "name": "MGB",
+    "type": "ORGANIZATION",
+    "description": "Ministry of State Security, successor to NKGB, where Abakumov served as minister.",
+    "attributes": {}
+   },
+   {
+    "name": "NKGB",
+    "type": "ORGANIZATION",
+    "description": "People's Commissariat for State Security, predecessor of the MGB.",
+    "attributes": {}
+   },
+   {
+    "name": "Joseph Stalin",
+    "type": "PERSON",
+    "description": "Soviet leader whose death preceded Abakumov's trial for the Leningrad Affair.",
+    "attributes": {}
+   },
+   {
+    "name": "Doctors' plot",
+    "type": "EVENT",
+    "description": "Fabricated Soviet anti‑Jewish conspiracy; Abakumov was charged with failing to investigate it.",
+    "attributes": {}
+   },
+   {
+    "name": "Leningrad Affair",
+    "type": "EVENT",
+    "description": "Political scandal for which Abakumov was tried after Stalin's death.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "SMERSH",
+    "label": "headed",
+    "description": "Abakumov was head of SMERSH from 1943 to 1946."
+   },
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "USSR People's Commissariat of Defense",
+    "label": "served_in",
+    "description": "SMERSH was part of the USSR People's Commissariat of Defense."
+   },
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "MGB",
+    "label": "minister_of",
+    "description": "Abakumov served as Minister of State Security (MGB) from 1946 to 1951."
+   },
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "NKGB",
+    "label": "succeeded",
+    "description": "MGB succeeded the NKGB, where Abakumov previously worked."
+   },
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "Doctors' plot",
+    "label": "charged_with_failing_to_investigate",
+    "description": "Abakumov was arrested in 1951 on fabricated charges of failing to investigate the Doctors' plot."
+   },
+   {
+    "source": "Viktor Semyonovich Abakumov",
+    "target": "Leningrad Affair",
+    "label": "tried_for_fabricating",
+    "description": "After Stalin's death, Abakumov was tried for fabricating the Leningrad Affair."
+   },
+   {
+    "source": "Joseph Stalin",
+    "target": "Viktor Semyonovich Abakumov",
+    "label": "predecessor_of_death",
+    "description": "Abakumov's trial occurred after the death of Joseph Stalin."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-6ecc390e9b11#1": {
+  "entities": [
+   {
+    "name": "Rani Mukerji",
+    "type": "PERSON",
+    "description": "Indian actress involved in humanitarian causes and a talent judge on a reality show.",
+    "attributes": {}
+   },
+   {
+    "name": "Aditya Chopra",
+    "type": "PERSON",
+    "description": "Filmmaker married to Rani Mukerji.",
+    "attributes": {}
+   },
+   {
+    "name": "humanitarian causes",
+    "type": "CONCEPT",
+    "description": "Causes supported by Rani Mukerji.",
+    "attributes": {}
+   },
+   {
+    "name": "women and children issues",
+    "type": "CONCEPT",
+    "description": "Issues vocalized by Rani Mukerji.",
+    "attributes": {}
+   },
+   {
+    "name": "Dance Premier League",
+    "type": "CREATIVE_WORK",
+    "description": "2009 reality show where Rani Mukerji served as a talent judge.",
+    "attributes": {
+     "release_year": "2009"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "source": "Rani Mukerji",
+    "target": "humanitarian causes",
+    "label": "supports",
+    "description": "Rani Mukerji is involved with several humanitarian causes."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "women and children issues",
+    "label": "advocates_for",
+    "description": "Rani Mukerji is vocal about issues faced by women and children."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Dance Premier League",
+    "label": "served_as_judge",
+    "description": "Rani Mukerji was a talent judge for the 2009 reality show Dance Premier League."
+   },
+   {
+    "source": "Rani Mukerji",
+    "target": "Aditya Chopra",
+    "label": "married_to",
+    "description": "Rani Mukerji is married to filmmaker Aditya Chopra."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-37d1f4ef7891#0": {
+  "entities": [
+   {
+    "name": "Fig Leaves",
+    "type": "CREATIVE_WORK",
+    "description": "1926 American silent comedy film directed by Howard Hawks.",
+    "attributes": {
+     "release_year": "1926",
+     "genre": "comedy",
+     "format": "silent"
+    }
+   },
+   {
+    "name": "Howard Hawks",
+    "type": "PERSON",
+    "description": "Director of the film Fig Leaves.",
+    "attributes": {}
+   },
+   {
+    "name": "Fox Film Corporation",
+    "type": "ORGANIZATION",
+    "description": "Studio that released Fig Leaves.",
+    "attributes": {}
+   },
+   {
+    "name": "George O'Brien",
+    "type": "PERSON",
+    "description": "Actor starring in Fig Leaves.",
+    "attributes": {}
+   },
+   {
+    "name": "Olive Borden",
+    "type": "PERSON",
+    "description": "Actress starring in Fig Leaves.",
+    "attributes": {}
+   },
+   {
+    "name": "Technicolor",
+    "type": "METHOD",
+    "description": "Color process used for a fashion‑show sequence in Fig Leaves.",
+    "attributes": {}
+   },
+   {
+    "name": "Museum of Modern Art",
+    "type": "ORGANIZATION",
+    "description": "Institution whose archive holds a surviving print of Fig Leaves.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Howard Hawks",
+    "target": "Fig Leaves",
+    "label": "directed",
+    "description": "Howard Hawks directed the 1926 film Fig Leaves."
+   },
+   {
+    "source": "Fox Film Corporation",
+    "target": "Fig Leaves",
+    "label": "released",
+    "description": "Fox Film Corporation released Fig Leaves."
+   },
+   {
+    "source": "George O'Brien",
+    "target": "Fig Leaves",
+    "label": "starred_in",
+    "description": "George O'Brien starred in Fig Leaves."
+   },
+   {
+    "source": "Olive Borden",
+    "target": "Fig Leaves",
+    "label": "starred_in",
+    "description": "Olive Borden starred in Fig Leaves."
+   },
+   {
+    "source": "Technicolor",
+    "target": "Fig Leaves",
+    "label": "used_in_sequence",
+    "description": "A fashion‑show sequence in Fig Leaves was filmed in Technicolor."
+   },
+   {
+    "source": "Museum of Modern Art",
+    "target": "Fig Leaves",
+    "label": "holds_print_of",
+    "description": "The Museum of Modern Art archive holds a surviving print of Fig Leaves."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-4a759b3b1187#0": {
+  "entities": [
+   {
+    "name": "Estudantes",
+    "type": "CREATIVE_WORK",
+    "description": "Brazilian musical comedy film directed by Wallace Downey, starring Carmen Miranda and others.",
+    "attributes": {
+     "release_year": "1935",
+     "genre": "musical comedy"
+    }
+   },
+   {
+    "name": "Wallace Downey",
+    "type": "PERSON",
+    "description": "Director of Estudantes.",
+    "attributes": {}
+   },
+   {
+    "name": "Carmen Miranda",
+    "type": "PERSON",
+    "description": "Actress starring in Estudantes.",
+    "attributes": {}
+   },
+   {
+    "name": "Barbosa Júnior",
+    "type": "PERSON",
+    "description": "Actor starring in Estudantes.",
+    "attributes": {}
+   },
+   {
+    "name": "Mesquitinha",
+    "type": "PERSON",
+    "description": "Actor starring in Estudantes.",
+    "attributes": {}
+   },
+   {
+    "name": "Mário Reis",
+    "type": "PERSON",
+    "description": "Actor starring in Estudantes.",
+    "attributes": {}
+   },
+   {
+    "name": "Cinédia",
+    "type": "ORGANIZATION",
+    "description": "Studio where Estudantes was shot.",
+    "attributes": {}
+   },
+   {
+    "name": "The Cine Alhambra",
+    "type": "ORGANIZATION",
+    "description": "Rio de Janeiro theater where Estudantes premiered on 8 July 1935.",
+    "attributes": {}
+   },
+   {
+    "name": "Rio de Janeiro",
+    "type": "LOCATION",
+    "description": "City where The Cine Alhambra is located.",
+    "attributes": {}
+   },
+   {
+    "name": "São Paulo",
+    "type": "LOCATION",
+    "description": "City where the film later played at Cine Odeon.",
+    "attributes": {}
+   },
+   {
+    "name": "Cine Odeon (Sala Vermelha)",
+    "type": "ORGANIZATION",
+    "description": "São Paulo theater that showed Estudantes starting 15 July 1935.",
+    "attributes": {}
+   },
+   {
+    "name": "lost film",
+    "type": "CONCEPT",
+    "description": "Status of Estudantes as no known prints exist as of 2017.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Wallace Downey",
+    "target": "Estudantes",
+    "label": "directed",
+    "description": "Wallace Downey directed the film Estudantes."
+   },
+   {
+    "source": "Carmen Miranda",
+    "target": "Estudantes",
+    "label": "starred_in",
+    "description": "Carmen Miranda starred in Estudantes."
+   },
+   {
+    "source": "Barbosa Júnior",
+    "target": "Estudantes",
+    "label": "starred_in",
+    "description": "Barbosa Júnior starred in Estudantes."
+   },
+   {
+    "source": "Mesquitinha",
+    "target": "Estudantes",
+    "label": "starred_in",
+    "description": "Mesquitinha starred in Estudantes."
+   },
+   {
+    "source": "Mário Reis",
+    "target": "Estudantes",
+    "label": "starred_in",
+    "description": "Mário Reis starred in Estudantes."
+   },
+   {
+    "source": "Cinédia",
+    "target": "Estudantes",
+    "label": "produced_at",
+    "description": "Estudantes was shot at the studios and labs of Cinédia."
+   },
+   {
+    "source": "The Cine Alhambra",
+    "target": "Estudantes",
+    "label": "premiered_at",
+    "description": "Estudantes premiered at The Cine Alhambra in Rio de Janeiro on 1935-07-08."
+   },
+   {
+    "source": "Cine Odeon (Sala Vermelha)",
+    "target": "Estudantes",
+    "label": "screened_at",
+    "description": "Estudantes was shown at Cine Odeon (Sala Vermelha) in São Paulo starting 1935-07-15."
+   },
+   {
+    "source": "Estudantes",
+    "target": "lost film",
+    "label": "has_status",
+    "description": "As of 2017, Estudantes is considered a lost film with no known prints."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-0a4c206cf696#0": {
+  "entities": [
+   {
+    "name": "Dahleez",
+    "type": "CREATIVE_WORK",
+    "description": "1986 Indian Bollywood film directed by Ravi Chopra.",
+    "attributes": {
+     "release_year": "1986",
+     "genre": "Bollywood"
+    }
+   },
+   {
+    "name": "Ravi Chopra",
+    "type": "PERSON",
+    "description": "Director of Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "B. R. Chopra",
+    "type": "PERSON",
+    "description": "Producer of Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Meenakshi Sheshadri",
+    "type": "PERSON",
+    "description": "Lead actress in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Jackie Shroff",
+    "type": "PERSON",
+    "description": "Lead actor in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Raj Babbar",
+    "type": "PERSON",
+    "description": "Lead actor in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Smita Patil",
+    "type": "PERSON",
+    "description": "Supporting actress in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Aruna Irani",
+    "type": "PERSON",
+    "description": "Supporting actress in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Zarina Wahab",
+    "type": "PERSON",
+    "description": "Supporting actress in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Shafi Inamdar",
+    "type": "PERSON",
+    "description": "Supporting actor in Dahleez.",
+    "attributes": {}
+   },
+   {
+    "name": "Hanover Street",
+    "type": "CREATIVE_WORK",
+    "description": "1979 movie that loosely inspired Dahleez.",
+    "attributes": {
+     "release_year": "1979"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "source": "Ravi Chopra",
+    "target": "Dahleez",
+    "label": "directed",
+    "description": "Ravi Chopra directed the 1986 film Dahleez."
+   },
+   {
+    "source": "B. R. Chopra",
+    "target": "Dahleez",
+    "label": "produced",
+    "description": "B. R. Chopra produced Dahleez."
+   },
+   {
+    "source": "Meenakshi Sheshadri",
+    "target": "Dahleez",
+    "label": "starred_in",
+    "description": "Meenakshi Sheshadri starred in Dahleez."
+   },
+   {
+    "source": "Jackie Shroff",
+    "target": "Dahleez",
+    "label": "starred_in",
+    "description": "Jackie Shroff starred in Dahleez."
+   },
+   {
+    "source": "Raj Babbar",
+    "target": "Dahleez",
+    "label": "starred_in",
+    "description": "Raj Babbar starred in Dahleez."
+   },
+   {
+    "source": "Smita Patil",
+    "target": "Dahleez",
+    "label": "supporting_role_in",
+    "description": "Smita Patil had a supporting role in Dahleez."
+   },
+   {
+    "source": "Aruna Irani",
+    "target": "Dahleez",
+    "label": "supporting_role_in",
+    "description": "Aruna Irani had a supporting role in Dahleez."
+   },
+   {
+    "source": "Zarina Wahab",
+    "target": "Dahleez",
+    "label": "supporting_role_in",
+    "description": "Zarina Wahab had a supporting role in Dahleez."
+   },
+   {
+    "source": "Shafi Inamdar",
+    "target": "Dahleez",
+    "label": "supporting_role_in",
+    "description": "Shafi Inamdar had a supporting role in Dahleez."
+   },
+   {
+    "source": "Dahleez",
+    "target": "Hanover Street",
+    "label": "loosely_based_on",
+    "description": "Dahleez is loosely based on the 1979 movie Hanover Street."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-a0e1cc0d950e#0": {
+  "entities": [
+   {
+    "name": "Sreekumaran Thampi",
+    "type": "PERSON",
+    "description": "Indian lyricist, director, producer and screenwriter in Malayalam cinema, also a poet and Vallathol Award recipient.",
+    "attributes": {
+     "date_of_birth": "1940-03-16"
+    }
+   },
+   {
+    "name": "Malayalam cinema",
+    "type": "CONCEPT",
+    "description": "Film industry of the Malayalam language in India.",
+    "attributes": {}
+   },
+   {
+    "name": "Vallathol Award",
+    "type": "AWARD",
+    "description": "Prestigious literary award received by Sreekumaran Thampi.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Sreekumaran Thampi",
+    "target": "Malayalam cinema",
+    "label": "works_in",
+    "description": "Sreekumaran Thampi works in Malayalam cinema."
+   },
+   {
+    "source": "Sreekumaran Thampi",
+    "target": "Vallathol Award",
+    "label": "received",
+    "description": "Sreekumaran Thampi is a recipient of the Vallathol Award."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-3523a4edcb84#0": {
+  "entities": [
+   {
+    "name": "Jean Michel Rollin Roth Le Gentil",
+    "type": "PERSON",
+    "description": "French film director, actor and novelist known for fantastique vampire movies.",
+    "attributes": {
+     "date_of_birth": "1938-11-03",
+     "date_of_death": "2010-12-15"
+    }
+   },
+   {
+    "name": "Le viol du vampire",
+    "type": "CREATIVE_WORK",
+    "description": "1968 vampire film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1968"
+    }
+   },
+   {
+    "name": "La vampire nue",
+    "type": "CREATIVE_WORK",
+    "description": "1970 vampire film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1970"
+    }
+   },
+   {
+    "name": "Le frisson des vampires",
+    "type": "CREATIVE_WORK",
+    "description": "1970 vampire film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1970"
+    }
+   },
+   {
+    "name": "Requiem pour un vampire",
+    "type": "CREATIVE_WORK",
+    "description": "1971 vampire film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1971"
+    }
+   },
+   {
+    "name": "La rose de fer",
+    "type": "CREATIVE_WORK",
+    "description": "1973 film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1973"
+    }
+   },
+   {
+    "name": "Lèvres de sang",
+    "type": "CREATIVE_WORK",
+    "description": "1975 film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1975"
+    }
+   },
+   {
+    "name": "Les raisins de la mort",
+    "type": "CREATIVE_WORK",
+    "description": "1978 film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1978"
+    }
+   },
+   {
+    "name": "Fascination",
+    "type": "CREATIVE_WORK",
+    "description": "1979 film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1979"
+    }
+   },
+   {
+    "name": "La morte vivante",
+    "type": "CREATIVE_WORK",
+    "description": "1982 film directed by Jean Rollin.",
+    "attributes": {
+     "release_year": "1982"
+    }
+   },
+   {
+    "name": "fantastique genre",
+    "type": "CONCEPT",
+    "description": "Film genre for which Jean Rollin is best known.",
+    "attributes": {}
+   },
+   {
+    "name": "pseudonyms",
+    "type": "CONCEPT",
+    "description": "Alternate names used by Jean Rollin for pornographic films.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Le viol du vampire",
+    "label": "directed",
+    "description": "Jean Rollin directed Le viol du vampire (1968)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "La vampire nue",
+    "label": "directed",
+    "description": "Jean Rollin directed La vampire nue (1970)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Le frisson des vampires",
+    "label": "directed",
+    "description": "Jean Rollin directed Le frisson des vampires (1970)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Requiem pour un vampire",
+    "label": "directed",
+    "description": "Jean Rollin directed Requiem pour un vampire (1971)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "La rose de fer",
+    "label": "directed",
+    "description": "Jean Rollin directed La rose de fer (1973)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Lèvres de sang",
+    "label": "directed",
+    "description": "Jean Rollin directed Lèvres de sang (1975)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Les raisins de la mort",
+    "label": "directed",
+    "description": "Jean Rollin directed Les raisins de la mort (1978)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "Fascination",
+    "label": "directed",
+    "description": "Jean Rollin directed Fascination (1979)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "La morte vivante",
+    "label": "directed",
+    "description": "Jean Rollin directed La morte vivante (1982)."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "fantastique genre",
+    "label": "known_for",
+    "description": "Jean Rollin is best known for his work in the fantastique genre."
+   },
+   {
+    "source": "Jean Michel Rollin Roth Le Gentil",
+    "target": "pseudonyms",
+    "label": "used",
+    "description": "Jean Rollin used various pseudonyms for pornographic films in the mid‑1970s to early‑1980s."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-1b13a0d18514#0": {
+  "entities": [
+   {
+    "name": "Abner Benaim",
+    "type": "PERSON",
+    "description": "Panamanian film director, producer, screenwriter and plastic artist.",
+    "attributes": {
+     "birth_year": "1971",
+     "birth_place": "Panamá"
+    }
+   }
+  ],
+  "relations": [],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-59d17a110446#0": {
+  "entities": [
+   {
+    "name": "The House of Peril",
+    "type": "CREATIVE_WORK",
+    "description": "1922 British silent drama film.",
+    "attributes": {
+     "release_year": "1922",
+     "country": "United Kingdom",
+     "genre": "drama",
+     "format": "silent"
+    }
+   },
+   {
+    "name": "Kenelm Foss",
+    "type": "PERSON",
+    "description": "Director of the film The House of Peril.",
+    "attributes": {}
+   },
+   {
+    "name": "Fay Compton",
+    "type": "PERSON",
+    "description": "Actor starring in The House of Peril.",
+    "attributes": {}
+   },
+   {
+    "name": "Roy Travers",
+    "type": "PERSON",
+    "description": "Actor starring in The House of Peril.",
+    "attributes": {}
+   },
+   {
+    "name": "Flora le Breton",
+    "type": "PERSON",
+    "description": "Actor starring in The House of Peril.",
+    "attributes": {}
+   },
+   {
+    "name": "A.B. Imeson",
+    "type": "PERSON",
+    "description": "Actor starring in The House of Peril.",
+    "attributes": {}
+   },
+   {
+    "name": "Chink in the Armour",
+    "type": "CREATIVE_WORK",
+    "description": "Novel by Marie Belloc Lowndes that the film adapts.",
+    "attributes": {}
+   },
+   {
+    "name": "Marie Belloc Lowndes",
+    "type": "PERSON",
+    "description": "Author of the novel Chink in the Armour.",
+    "attributes": {}
+   },
+   {
+    "name": "Horace Annesley Vachell",
+    "type": "PERSON",
+    "description": "Writer of the stage play adaptation of Chink in the Armour.",
+    "attributes": {}
+   },
+   {
+    "name": "Sylvia Bailey",
+    "type": "PERSON",
+    "description": "Wealthy widow character in The House of Peril.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Kenelm Foss",
+    "target": "The House of Peril",
+    "label": "directed",
+    "description": "Kenelm Foss directed the 1922 film The House of Peril."
+   },
+   {
+    "source": "Fay Compton",
+    "target": "The House of Peril",
+    "label": "starred_in",
+    "description": "Fay Compton starred in The House of Peril."
+   },
+   {
+    "source": "Roy Travers",
+    "target": "The House of Peril",
+    "label": "starred_in",
+    "description": "Roy Travers starred in The House of Peril."
+   },
+   {
+    "source": "Flora le Breton",
+    "target": "The House of Peril",
+    "label": "starred_in",
+    "description": "Flora le Breton starred in The House of Peril."
+   },
+   {
+    "source": "A.B. Imeson",
+    "target": "The House of Peril",
+    "label": "starred_in",
+    "description": "A.B. Imeson starred in The House of Peril."
+   },
+   {
+    "source": "The House of Peril",
+    "target": "Chink in the Armour",
+    "label": "adaptation_of",
+    "description": "The House of Peril is an adaptation of the novel Chink in the Armour."
+   },
+   {
+    "source": "The House of Peril",
+    "target": "Horace Annesley Vachell",
+    "label": "adaptation_of_stage_play_by",
+    "description": "The House of Peril adapts a stage play written by Horace Annesley Vachell."
+   },
+   {
+    "source": "The House of Peril",
+    "target": "Sylvia Bailey",
+    "label": "features",
+    "description": "The House of Peril follows the character Sylvia Bailey."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-5a25c1981851#0": {
+  "entities": [
+   {
+    "name": "Edwin Sherin",
+    "type": "PERSON",
+    "description": "American theatre and television director and producer.",
+    "attributes": {
+     "birth_date": "1930-01-15",
+     "death_date": "2017-05-04"
+    }
+   },
+   {
+    "name": "Jane Alexander",
+    "type": "PERSON",
+    "description": "Actress and wife of Edwin Sherin.",
+    "attributes": {}
+   },
+   {
+    "name": "Jace Alexander",
+    "type": "PERSON",
+    "description": "Steps son of Edwin Sherin.",
+    "attributes": {}
+   },
+   {
+    "name": "Law & Order",
+    "type": "CREATIVE_WORK",
+    "description": "Television legal drama/police procedural.",
+    "attributes": {}
+   },
+   {
+    "name": "The Great White Hope",
+    "type": "CREATIVE_WORK",
+    "description": "Broadway stage production directed by Edwin Sherin.",
+    "attributes": {}
+   },
+   {
+    "name": "Maddie Corman",
+    "type": "PERSON",
+    "description": "Actress related to Edwin Sherin's family.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Edwin Sherin",
+    "target": "Jane Alexander",
+    "label": "spouse",
+    "description": "Edwin Sherin was married to actress Jane Alexander."
+   },
+   {
+    "source": "Edwin Sherin",
+    "target": "Jace Alexander",
+    "label": "step_child",
+    "description": "Jace Alexander is the stepson of Edwin Sherin."
+   },
+   {
+    "source": "Edwin Sherin",
+    "target": "Law & Order",
+    "label": "collaborated_on",
+    "description": "Edwin Sherin collaborated with Jace Alexander on the television series Law & Order on 32 occasions."
+   },
+   {
+    "source": "Edwin Sherin",
+    "target": "Law & Order",
+    "label": "directed",
+    "description": "Edwin Sherin directed many episodes of Law & Order."
+   },
+   {
+    "source": "Edwin Sherin",
+    "target": "The Great White Hope",
+    "label": "directed",
+    "description": "Edwin Sherin directed the Broadway production The Great White Hope."
+   },
+   {
+    "source": "The Great White Hope",
+    "target": "Jane Alexander",
+    "label": "starred_in",
+    "description": "Jane Alexander starred in The Great White Hope both on stage and in the film version."
+   },
+   {
+    "source": "Maddie Corman",
+    "target": "Edwin Sherin",
+    "label": "related_to",
+    "description": "Maddie Corman is a family member of Edwin Sherin."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-f57adf05df2b#0": {
+  "entities": [
+   {
+    "name": "Wallace Downey",
+    "type": "PERSON",
+    "description": "American film producer and director active in Brazil.",
+    "attributes": {
+     "birth_date": "1902-05-14",
+     "death_date": "1978-01-29",
+     "birth_place": "Staten Island",
+     "death_place": "New York City"
+    }
+   },
+   {
+    "name": "Columbia Records",
+    "type": "ORGANIZATION",
+    "description": "Record company that employed Wallace Downey.",
+    "attributes": {}
+   },
+   {
+    "name": "Brazil",
+    "type": "LOCATION",
+    "description": "Country where Downey established a film and record market.",
+    "attributes": {}
+   },
+   {
+    "name": "Coisas Nossas",
+    "type": "CREATIVE_WORK",
+    "description": "First successful Brazilian sound film produced and directed by Wallace Downey in 1931.",
+    "attributes": {
+     "release_year": "1931"
+    }
+   },
+   {
+    "name": "Hello, Hello Brazil!",
+    "type": "CREATIVE_WORK",
+    "description": "1935 film directed by Wallace Downey that introduced Carmen Miranda to a larger audience.",
+    "attributes": {
+     "release_year": "1935"
+    }
+   },
+   {
+    "name": "Carmen Miranda",
+    "type": "PERSON",
+    "description": "Radio singer and actress whose international fame was boosted by Hello, Hello Brazil!.",
+    "attributes": {}
+   },
+   {
+    "name": "Waldow S.A.",
+    "type": "ORGANIZATION",
+    "description": "Production company founded by Wallace Downey in partnership with Cinédia.",
+    "attributes": {}
+   },
+   {
+    "name": "Cinédia",
+    "type": "ORGANIZATION",
+    "description": "Brazilian film studio that partnered with Wallace Downey to create Waldow S.A.",
+    "attributes": {}
+   },
+   {
+    "name": "Sonofilms",
+    "type": "ORGANIZATION",
+    "description": "Production company created by Wallace Downey after disbanding Waldow S.A. in 1938.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Wallace Downey",
+    "target": "Columbia Records",
+    "label": "executive_of",
+    "description": "Wallace Downey was an executive of Columbia Records."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Brazil",
+    "label": "sent_to",
+    "description": "In 1928 Wallace Downey was sent to Brazil to install a Columbia Records branch."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Coisas Nossas",
+    "label": "produced_and_directed",
+    "description": "Wallace Downey produced and directed the film Coisas Nossas in 1931."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Hello, Hello Brazil!",
+    "label": "produced_and_directed",
+    "description": "Wallace Downey produced and directed Hello, Hello Brazil! in 1935."
+   },
+   {
+    "source": "Hello, Hello Brazil!",
+    "target": "Carmen Miranda",
+    "label": "introduced",
+    "description": "Hello, Hello Brazil! introduced Carmen Miranda to a larger audience."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Waldow S.A.",
+    "label": "founded",
+    "description": "Wallace Downey founded Waldow S.A. in partnership with Cinédia."
+   },
+   {
+    "source": "Waldow S.A.",
+    "target": "Cinédia",
+    "label": "partnered_with",
+    "description": "Waldow S.A. was created in partnership with Cinédia."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Waldow S.A.",
+    "label": "disbanded",
+    "description": "In 1938 Wallace Downey disbanded Waldow S.A."
+   },
+   {
+    "source": "Wallace Downey",
+    "target": "Sonofilms",
+    "label": "created",
+    "description": "After disbanding Waldow S.A., Wallace Downey created Sonofilms."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ },
+ "twowiki-eee3ef5e202b#0": {
+  "entities": [
+   {
+    "name": "Elena Horvat",
+    "type": "PERSON",
+    "description": "Retired Romanian rower, also known as Ilona Horváth, later Oprea, later Florea.",
+    "attributes": {
+     "birth_date": "1958-07-04",
+     "nationality": "Romanian"
+    }
+   },
+   {
+    "name": "1976 Summer Olympics",
+    "type": "EVENT",
+    "description": "Olympic Games in which Elena Horvat competed.",
+    "attributes": {
+     "year": "1976"
+    }
+   },
+   {
+    "name": "1980 Summer Olympics",
+    "type": "EVENT",
+    "description": "Olympic Games in which Elena Horvat competed.",
+    "attributes": {
+     "year": "1980"
+    }
+   },
+   {
+    "name": "1984 Summer Olympics",
+    "type": "EVENT",
+    "description": "Olympic Games where Elena Horvat won a gold medal in coxless pair.",
+    "attributes": {
+     "year": "1984"
+    }
+   },
+   {
+    "name": "World Rowing Championships",
+    "type": "EVENT",
+    "description": "International rowing competition where Elena Horvat won multiple medals between 1974 and 1985.",
+    "attributes": {}
+   }
+  ],
+  "relations": [
+   {
+    "source": "Elena Horvat",
+    "target": "1976 Summer Olympics",
+    "label": "competed_in",
+    "description": "Elena Horvat competed in the 1976 Summer Olympics."
+   },
+   {
+    "source": "Elena Horvat",
+    "target": "1980 Summer Olympics",
+    "label": "competed_in",
+    "description": "Elena Horvat competed in the 1980 Summer Olympics."
+   },
+   {
+    "source": "Elena Horvat",
+    "target": "1984 Summer Olympics",
+    "label": "won_gold_medal",
+    "description": "Elena Horvat won a gold medal in the coxless pair at the 1984 Summer Olympics."
+   },
+   {
+    "source": "Elena Horvat",
+    "target": "World Rowing Championships",
+    "label": "won_medals",
+    "description": "Elena Horvat won one gold, two silver and five bronze medals at the World Rowing Championships between 1974 and 1985."
+   }
+  ],
+  "provider": "cerebras",
+  "model": "gpt-oss-120b"
+ }
+}

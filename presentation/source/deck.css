@@ -1,0 +1,94 @@
+body { font-family: 'Inter', Arial, sans-serif; color: #14213D; }
+
+section { padding: 128px; background: #F7F6F2; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box; }
+section.alt { background: #ECE8DF; }
+section.dark { background: #14213D; }
+section.accent { background: #B04812; }
+
+h1, h2, h3 { font-family: 'Space Grotesk', Arial, sans-serif; color: #14213D; }
+h1 { font-size: 112px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 64px; font-weight: 700; line-height: 1.1; }
+h3 { font-size: 40px; font-weight: 600; line-height: 1.2; }
+p { font-size: 32px; line-height: 1.4; color: #4A5568; }
+b { font-weight: 600; color: #14213D; }
+
+.dark h1, .dark h2, .dark h3, .accent h1, .accent h2, .accent h3 { color: #F7F6F2; }
+.dark p { color: #C9D3E3; }
+.accent p { color: #FBEDE3; }
+.dark b, .accent b { color: #F7F6F2; }
+
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #B04812; }
+.dark .eyebrow { color: #F0A06E; }
+.accent .eyebrow { color: #FBEDE3; }
+.head { display: flex; flex-direction: column; gap: 16px; }
+.small { font-size: 24px; }
+
+/* cover */
+.cover { justify-content: center; gap: 32px; }
+.cover .sub { font-size: 64px; font-weight: 500; line-height: 1.1; color: #F7F6F2; }
+.cover .lead { font-size: 32px; color: #C9D3E3; }
+.byline { display: flex; gap: 56px; margin-top: 48px; }
+.byline .who { font-size: 28px; color: #F7F6F2; }
+
+/* cards */
+.cards { display: flex; gap: 32px; }
+.card { flex: 1; background: #FDFCF9; border: 2px solid #D8D3C8; border-radius: 16px; padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+.alt .card { background: #F7F6F2; }
+.card .txt { font-size: 28px; line-height: 1.4; color: #4A5568; }
+.card.hot { border-color: #B04812; border-width: 3px; }
+.card.cool { border-color: #2F6690; border-width: 3px; }
+.tag { font-size: 24px; font-weight: 600; color: #B04812; }
+.tag.blue { color: #2F6690; }
+.tag.grey { color: #5F5A52; }
+
+/* numbers */
+.stats { display: flex; gap: 32px; }
+.stat { flex: 1; display: flex; flex-direction: column; gap: 8px; border-top: 4px solid #14213D; padding-top: 20px; }
+.stat .num { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; font-weight: 700; line-height: 1.1; color: #14213D; }
+.stat .cap { font-size: 24px; line-height: 1.35; color: #4A5568; }
+.stat.hot { border-top-color: #B04812; }
+.stat.hot .num { color: #B04812; }
+
+/* tables */
+.tbl { width: 100%; font-size: 28px; color: #14213D; }
+.tbl tr.hl { background: #F6DCC9; }
+.tbl tr.top { background: #E3DED3; }
+.note { font-size: 24px; line-height: 1.4; color: #4A5568; }
+
+/* pipeline */
+.lane { display: flex; flex-direction: column; gap: 20px; }
+.flow { display: flex; align-items: center; gap: 16px; }
+.step { width: 275px; box-sizing: border-box; background: #FDFCF9; border: 2px solid #D8D3C8; border-radius: 14px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+.step.hot { border-color: #B04812; border-width: 3px; }
+.step .name { font-size: 28px; font-weight: 600; line-height: 1.25; color: #14213D; }
+.step .what { font-size: 24px; line-height: 1.35; color: #4A5568; }
+.arrow { width: 40px; height: 20px; background: #A8A29A; }
+
+/* bars */
+.legend { display: flex; gap: 40px; }
+.key { display: flex; align-items: center; gap: 12px; }
+.sw { width: 28px; height: 28px; border-radius: 4px; }
+.key .lab { font-size: 24px; color: #14213D; }
+.bars { display: flex; flex-direction: column; gap: 28px; }
+.brow { display: flex; align-items: center; gap: 32px; }
+.btype { width: 340px; font-size: 28px; font-weight: 600; color: #14213D; }
+.bset { display: flex; flex-direction: column; gap: 6px; }
+.bline { display: flex; align-items: center; gap: 16px; }
+.bar { height: 26px; border-radius: 4px; }
+.bval { font-size: 24px; line-height: 1; color: #14213D; }
+.c-none { background: #A8A29A; }
+.c-vec { background: #2F6690; }
+.c-graph { background: #B04812; }
+
+/* statement */
+.figrow { display: flex; align-items: flex-end; gap: 56px; }
+.fig { display: flex; flex-direction: column; gap: 8px; }
+.fig .lab { font-size: 28px; color: #FBEDE3; }
+.fig .arr { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; color: #FBEDE3; }
+.figrow .arr { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 64px; line-height: 1; color: #FBEDE3; padding-bottom: 72px; }
+
+/* lists */
+.list { display: flex; flex-direction: column; gap: 20px; }
+.list li { font-size: 30px; line-height: 1.4; color: #4A5568; }
+.cols { display: flex; gap: 64px; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 24px; }

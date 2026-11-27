@@ -1,0 +1,21 @@
+<section id="problem">
+<div class="head">
+<p class="eyebrow">The problem</p>
+<h2>Why plain RAG struggles with multi-hop questions</h2>
+</div>
+<div class="cards">
+<div class="card">
+<p class="tag grey">A 2WikiMultiHopQA question</p>
+<h3>“Which film has the director born first, Muž, který stoupl v ceně or Valdez Is Coming?”</h3>
+<p class="txt">Answering needs four paragraphs: both films, then both directors, for their birth dates. The directors are never named in the question.</p>
+</div>
+<div class="card cool">
+<p class="tag blue">What vector RAG retrieves</p>
+<p class="txt"><b>Both film paragraphs</b>: they look like the question.</p>
+<p class="txt"><b>Neither director’s paragraph</b>: nothing in them resembles the question’s wording.</p>
+<p class="txt">2 of the 4 needed paragraphs.</p>
+</div>
+</div>
+<p><b>On 2Wiki “bridge-comparison” questions, vector RAG retrieved every needed paragraph for only 4% of questions</b> (top 5). The evidence is connected by entities, not by wording.</p>
+<aside>Plain RAG embeds the question and fetches the most similar chunks. That works when the answer sits in a paragraph that looks like the question. Multi-hop questions chain facts across paragraphs: here the film paragraphs name the directors, and only the directors’ paragraphs hold the birth dates. Similarity search never reaches them.</aside>
+</section>

@@ -1,0 +1,27 @@
+<section id="limits">
+<div class="head">
+<p class="eyebrow">Honest limits</p>
+<h2>Limitations and next steps</h2>
+</div>
+<div class="cols">
+<div class="col">
+<h3>Limitations</h3>
+<ul class="list">
+<li>MuSiQue and HotpotQA ran on 20-question dev sets (free-tier quota)</li>
+<li>The model still answers “unknown” sometimes, even with the gold paragraphs in hand (2Wiki: 5 GraphRAG, 10 vector)</li>
+<li>Long chains break on one missing graph link: only 0.45 of MuSiQue questions get all gold paragraphs</li>
+<li>Global “main themes” questions (community summaries) not built</li>
+</ul>
+</div>
+<div class="col">
+<h3>Next steps</h3>
+<ul class="list">
+<li>Full-scale MuSiQue and HotpotQA runs</li>
+<li>A stricter answer prompt that never gives up when evidence is present</li>
+<li>Fuse 2-hop and PageRank: each wins on different question types</li>
+<li>Community detection and summaries on the arXiv corpus for global questions</li>
+</ul>
+</div>
+</div>
+<aside>The biggest caveat is scale on MuSiQue and HotpotQA. The clearest quick win is the answer prompt: several wrong answers were the model refusing to commit although retrieval had found every gold paragraph.</aside>
+</section>

@@ -1,0 +1,28 @@
+# --- Step 1: core ---
+# NOTE: Windows Smart App Control on this laptop blocks the DLLs of very new
+# releases (no reputation yet). These pins are versions verified to load.
+openai>=1.60,<2       # one client for Groq, Gemini and Cerebras (all OpenAI-compatible)
+pydantic==2.10.6      # (openai dependency) pinned: newer pydantic_core DLL is blocked
+jiter==0.8.2          # (openai dependency) pinned: newer DLL is blocked
+python-dotenv>=1.0    # loads API keys from .env
+pyyaml>=6.0           # config.yaml
+networkx>=3.3         # the knowledge graph
+numpy>=1.26
+pandas==2.2.3         # pinned: newer DLLs are blocked
+tqdm>=4.66            # progress bars
+tiktoken>=0.7         # token counting for chunking and context budgets
+
+# --- Step 5/7: local embeddings (CPU) ---
+# install torch first from the CPU index:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers==3.3.1
+transformers==4.46.3
+tokenizers==0.20.3
+safetensors==0.4.5
+huggingface-hub==0.26.5
+
+# --- Step 12: demo UI ---
+streamlit==1.38.0
+pyarrow==17.0.0       # pinned: older build loads under Smart App Control
+protobuf==4.25.5
+pyvis==0.3.2          # interactive graph (vis-network, loaded from CDN)

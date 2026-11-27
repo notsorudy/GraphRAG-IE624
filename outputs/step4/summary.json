@@ -1,0 +1,223 @@
+{
+ "batch1": {
+  "chunks_per_call": 1,
+  "glean": false,
+  "triple_recall": 0.84,
+  "entity_recall": 0.892,
+  "found": "42/50",
+  "calls": 53,
+  "calls_per_chunk": 1.0,
+  "tokens_per_chunk": 2191,
+  "entities_per_chunk": 9.6,
+  "relations_per_chunk": 9.2,
+  "dangling": 9,
+  "bad_json": 0,
+  "missing_chunks": 0,
+  "cached_calls": 53,
+  "seconds": 1,
+  "missed": [
+   [
+    "Viktor Abakumov",
+    "place of death",
+    "Leningrad"
+   ],
+   [
+    "Wallace Downey",
+    "country of citizenship",
+    "America"
+   ],
+   [
+    "Thomas Palaiologos",
+    "country of citizenship",
+    "Byzantine"
+   ],
+   [
+    "Livilla",
+    "mother",
+    "Antonia Minor"
+   ],
+   [
+    "Marc Pajot",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Achim Stoia",
+    "country of citizenship",
+    "Romanian"
+   ],
+   [
+    "Howard Hawks",
+    "country of citizenship",
+    "American"
+   ],
+   [
+    "Minnie Riperton",
+    "place of birth",
+    "Chicago"
+   ]
+  ]
+ },
+ "batch4": {
+  "chunks_per_call": 4,
+  "glean": false,
+  "triple_recall": 0.86,
+  "entity_recall": 0.908,
+  "found": "43/50",
+  "calls": 14,
+  "calls_per_chunk": 0.26,
+  "tokens_per_chunk": 1455,
+  "entities_per_chunk": 8.8,
+  "relations_per_chunk": 8.0,
+  "dangling": 4,
+  "bad_json": 0,
+  "missing_chunks": 0,
+  "cached_calls": 14,
+  "seconds": 1,
+  "missed": [
+   [
+    "Viktor Abakumov",
+    "place of death",
+    "Leningrad"
+   ],
+   [
+    "Thomas Palaiologos",
+    "country of citizenship",
+    "Byzantine"
+   ],
+   [
+    "Livilla",
+    "mother",
+    "Antonia Minor"
+   ],
+   [
+    "Julien Guerrier",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Marc Pajot",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Achim Stoia",
+    "country of citizenship",
+    "Romanian"
+   ],
+   [
+    "Howard Hawks",
+    "country of citizenship",
+    "American"
+   ]
+  ]
+ },
+ "batch8": {
+  "chunks_per_call": 8,
+  "glean": false,
+  "triple_recall": 0.84,
+  "entity_recall": 0.923,
+  "found": "42/50",
+  "calls": 7,
+  "calls_per_chunk": 0.13,
+  "tokens_per_chunk": 1137,
+  "entities_per_chunk": 8.1,
+  "relations_per_chunk": 6.7,
+  "dangling": 0,
+  "bad_json": 0,
+  "missing_chunks": 0,
+  "cached_calls": 7,
+  "seconds": 2,
+  "missed": [
+   [
+    "Viktor Abakumov",
+    "place of death",
+    "Leningrad"
+   ],
+   [
+    "Wallace Downey",
+    "country of citizenship",
+    "America"
+   ],
+   [
+    "Thomas Palaiologos",
+    "country of citizenship",
+    "Byzantine"
+   ],
+   [
+    "Drusus Julius Caesar",
+    "spouse",
+    "Livilla"
+   ],
+   [
+    "Livilla",
+    "mother",
+    "Antonia Minor"
+   ],
+   [
+    "Julien Guerrier",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Marc Pajot",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Howard Hawks",
+    "country of citizenship",
+    "American"
+   ]
+  ]
+ },
+ "batch4+glean": {
+  "chunks_per_call": 4,
+  "glean": true,
+  "triple_recall": 0.88,
+  "entity_recall": 0.923,
+  "found": "44/50",
+  "calls": 28,
+  "calls_per_chunk": 0.53,
+  "tokens_per_chunk": 3076,
+  "entities_per_chunk": 10.6,
+  "relations_per_chunk": 9.8,
+  "dangling": 5,
+  "bad_json": 0,
+  "missing_chunks": 0,
+  "cached_calls": 28,
+  "seconds": 7,
+  "missed": [
+   [
+    "Viktor Abakumov",
+    "place of death",
+    "Leningrad"
+   ],
+   [
+    "Thomas Palaiologos",
+    "country of citizenship",
+    "Byzantine"
+   ],
+   [
+    "Livilla",
+    "mother",
+    "Antonia Minor"
+   ],
+   [
+    "Julien Guerrier",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Marc Pajot",
+    "country of citizenship",
+    "French"
+   ],
+   [
+    "Howard Hawks",
+    "country of citizenship",
+    "American"
+   ]
+  ]
+ }
+}

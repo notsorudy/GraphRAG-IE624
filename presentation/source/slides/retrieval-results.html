@@ -1,0 +1,18 @@
+<section id="retrieval-results">
+<div class="head">
+<p class="eyebrow">Retrieval results</p>
+<h2>Graph retrieval finds the whole evidence chain on 2Wiki</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:28%">All gold paragraphs in top 10</th><th style="width:18%">Vector</th><th style="width:18%">2-hop</th><th style="width:18%">PageRank</th><th style="width:18%">Hybrid</th></tr>
+<tr class="hl"><td>2WikiMultiHopQA</td><td>0.66</td><td><b>0.99</b></td><td>0.97</td><td>0.87</td></tr>
+<tr><td>MuSiQue (dev)</td><td>0.30</td><td>0.45</td><td>0.50</td><td><b>0.55</b></td></tr>
+<tr><td>HotpotQA (dev)</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
+</table>
+<div class="stats">
+<div class="stat"><p class="num">4% → 72%</p><p class="cap">2Wiki bridge-comparison, all gold in top 5: vector vs 2-hop (PageRank: 80%)</p></div>
+<div class="stat"><p class="num">0.30 → 0.55</p><p class="cap">MuSiQue: graph methods help, but long chains break on one missing link</p></div>
+<div class="stat"><p class="num">0.85 vs 0.55</p><p class="cap">HotpotQA top 5, vector vs 2-hop: its questions name the evidence directly</p></div>
+</div>
+<aside>On 2Wiki, two-hop expansion retrieves every gold paragraph for 99 of 100 questions in the top 10, against 66 for vector search. The biggest jump is bridge-comparison: from 4 to 72 percent in the top 5. MuSiQue improves less, and on HotpotQA vector search is already enough. Hybrid fusion was worse than the graph alone because it pulls back look-alike distractors. We picked two-hop expansion for answering: best overall and the simplest.</aside>
+</section>

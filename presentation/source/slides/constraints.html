@@ -1,0 +1,17 @@
+<section id="constraints" class="alt">
+<div class="head">
+<p class="eyebrow">Engineering</p>
+<h2>Building on free tiers</h2>
+</div>
+<div class="cards">
+<div class="card"><h3>Measured quotas</h3><p class="txt">Read real limits from API headers (Cerebras: 5 requests/min, 1M tokens/day) and sized the data to fit.</p></div>
+<div class="card"><h3>Cache and resume</h3><p class="txt">Every LLM call and embedding is cached, so a run stopped by the quota resumes next day at no cost.</p></div>
+<div class="card"><h3>Same-model fallback</h3><p class="txt">Groq ↔ Cerebras both serve gpt-oss-120b, so a fallback never changes the graph or the answers.</p></div>
+</div>
+<div class="cards">
+<div class="card"><h3>Embedding cap</h3><p class="txt">Gemini embeddings stopped at ~1,000 texts/day; switched to local BGE on CPU (3 minutes for all chunks).</p></div>
+<div class="card"><h3>Smart App Control</h3><p class="txt">Windows blocked new library builds; pinned older, widely used versions that load.</p></div>
+<div class="card"><h3>Unit tests</h3><p class="txt">Sentence splitting, triple scoring and the name guard each have unit tests.</p></div>
+</div>
+<aside>Most of the time went into making the pipeline survive free-tier limits. Caching made every stop resumable, and using the same model on two providers meant fallbacks never mixed models into the results.</aside>
+</section>

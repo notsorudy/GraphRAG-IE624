@@ -1,0 +1,20 @@
+<section id="qa-results">
+<div class="head">
+<p class="eyebrow">Answer quality</p>
+<h2>Answer quality on all three benchmarks</h2>
+</div>
+<table class="tbl" style="font-size:26px;">
+<tr><th style="width:28%">Benchmark</th><th style="width:24%">System</th><th style="width:14%">EM</th><th style="width:14%">F1</th><th style="width:20%">All gold retrieved</th></tr>
+<tr><td>2Wiki (100)</td><td>LLM alone</td><td>0.39</td><td>0.49</td><td>—</td></tr>
+<tr><td></td><td>Vector RAG</td><td>0.64</td><td>0.71</td><td>0.66</td></tr>
+<tr class="hl"><td></td><td>GraphRAG</td><td>0.77</td><td>0.83</td><td>0.99</td></tr>
+<tr class="top"><td>MuSiQue dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.33</td><td>—</td></tr>
+<tr class="top"><td></td><td>Vector RAG</td><td>0.50</td><td>0.55</td><td>0.30</td></tr>
+<tr class="top"><td></td><td>GraphRAG</td><td>0.50</td><td>0.56</td><td>0.45</td></tr>
+<tr><td>HotpotQA dev (20)</td><td>LLM alone</td><td>0.30</td><td>0.47</td><td>—</td></tr>
+<tr><td></td><td>Vector RAG</td><td>0.55</td><td>0.76</td><td>1.00</td></tr>
+<tr><td></td><td>GraphRAG</td><td>0.55</td><td>0.74</td><td>1.00</td></tr>
+</table>
+<p class="note">Same generator and 10 paragraphs of context for every system. On the 20-question dev sets one question is 5 points, so small gaps there are noise.</p>
+<aside>GraphRAG wins clearly on 2Wiki and ties on MuSiQue and HotpotQA; it never scores below vector RAG on Exact Match. Retrieval of either kind beats the LLM alone everywhere, by 20 to 38 points.</aside>
+</section>

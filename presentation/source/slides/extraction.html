@@ -1,0 +1,28 @@
+<section id="extraction" class="alt">
+<div class="head">
+<p class="eyebrow">Building the graph · extraction</p>
+<h2>Extraction tuned against 2Wiki’s gold facts</h2>
+</div>
+<div class="cols">
+<div class="col">
+<ul class="list">
+<li><b>10 fixed entity types</b> + OTHER, so the graph stays consistent</li>
+<li><b>Relations</b> = short label + one-line description</li>
+<li><b>Dates and nationality as attributes</b>, never as nodes: no “1942” hub linking strangers</li>
+<li><b>Aliases</b> per entity, e.g. Livilla = Claudia Livia Julia</li>
+</ul>
+</div>
+<div class="col">
+<table class="tbl">
+<tr><th style="width:46%">Prompt · chunks per call</th><th style="width:27%">Gold facts found</th><th style="width:27%">Tokens / chunk</th></tr>
+<tr><td>v1 · 1</td><td>86%</td><td>2,191</td></tr>
+<tr><td>v1 · 4</td><td>88%</td><td>1,455</td></tr>
+<tr><td>v1 · 4 + gleaning</td><td>94%</td><td>3,076</td></tr>
+<tr class="hl"><td>v2 · 4 (chosen)</td><td>94%</td><td>1,496</td></tr>
+<tr><td>v2 · 8</td><td>68%</td><td>1,175</td></tr>
+</table>
+<p class="note">2Wiki dev: 53 gold paragraphs, 50 gold triples. v2 asks for nationality and aliases explicitly.</p>
+</div>
+</div>
+<aside>2Wiki ships gold triples, so we could measure extraction instead of guessing. A better prompt (v2) matched the second “gleaning” pass of Microsoft GraphRAG at half the tokens, and packing eight paragraphs per call broke the output. Final choice: prompt v2, four paragraphs per call, no gleaning.</aside>
+</section>

@@ -1,0 +1,41 @@
+{
+ "none": {
+  "n": 20,
+  "em": 0.3,
+  "f1": 0.475,
+  "acc": 0.3,
+  "all_gold_retrieved": null,
+  "citation_precision": null,
+  "unknown": 0,
+  "acc_by_type": {
+   "bridge": 0.2,
+   "comparison": 0.4
+  }
+ },
+ "vector": {
+  "n": 20,
+  "em": 0.55,
+  "f1": 0.762,
+  "acc": 0.6,
+  "all_gold_retrieved": 1.0,
+  "citation_precision": 0.925,
+  "unknown": 0,
+  "acc_by_type": {
+   "bridge": 0.6,
+   "comparison": 0.6
+  }
+ },
+ "khop": {
+  "n": 20,
+  "em": 0.55,
+  "f1": 0.737,
+  "acc": 0.6,
+  "all_gold_retrieved": 1.0,
+  "citation_precision": 0.947,
+  "unknown": 0,
+  "acc_by_type": {
+   "bridge": 0.6,
+   "comparison": 0.6
+  }
+ }
+}

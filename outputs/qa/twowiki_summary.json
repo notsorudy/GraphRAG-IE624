@@ -1,0 +1,47 @@
+{
+ "none": {
+  "n": 100,
+  "em": 0.39,
+  "f1": 0.491,
+  "acc": 0.43,
+  "all_gold_retrieved": null,
+  "citation_precision": null,
+  "unknown": 1,
+  "acc_by_type": {
+   "bridge_comparison": 0.36,
+   "comparison": 0.76,
+   "compositional": 0.24,
+   "inference": 0.36
+  }
+ },
+ "vector": {
+  "n": 100,
+  "em": 0.64,
+  "f1": 0.712,
+  "acc": 0.7,
+  "all_gold_retrieved": 0.66,
+  "citation_precision": 0.993,
+  "unknown": 10,
+  "acc_by_type": {
+   "bridge_comparison": 0.72,
+   "comparison": 0.96,
+   "compositional": 0.48,
+   "inference": 0.64
+  }
+ },
+ "khop": {
+  "n": 100,
+  "em": 0.77,
+  "f1": 0.831,
+  "acc": 0.84,
+  "all_gold_retrieved": 0.99,
+  "citation_precision": 0.981,
+  "unknown": 5,
+  "acc_by_type": {
+   "bridge_comparison": 0.92,
+   "comparison": 0.92,
+   "compositional": 0.64,
+   "inference": 0.88
+  }
+ }
+}
