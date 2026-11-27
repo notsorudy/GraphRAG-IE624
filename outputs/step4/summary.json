@@ -2,9 +2,9 @@
  "batch1": {
   "chunks_per_call": 1,
   "glean": false,
-  "triple_recall": 0.84,
+  "triple_recall": 0.86,
   "entity_recall": 0.892,
-  "found": "42/50",
+  "found": "43/50",
   "calls": 53,
   "calls_per_chunk": 1.0,
   "tokens_per_chunk": 2191,
@@ -25,11 +25,6 @@
     "Wallace Downey",
     "country of citizenship",
     "America"
-   ],
-   [
-    "Thomas Palaiologos",
-    "country of citizenship",
-    "Byzantine"
    ],
    [
     "Livilla",
@@ -61,9 +56,9 @@
  "batch4": {
   "chunks_per_call": 4,
   "glean": false,
-  "triple_recall": 0.86,
+  "triple_recall": 0.88,
   "entity_recall": 0.908,
-  "found": "43/50",
+  "found": "44/50",
   "calls": 14,
   "calls_per_chunk": 0.26,
   "tokens_per_chunk": 1455,
@@ -89,11 +84,6 @@
     "Livilla",
     "mother",
     "Antonia Minor"
-   ],
-   [
-    "Julien Guerrier",
-    "country of citizenship",
-    "French"
    ],
    [
     "Marc Pajot",
@@ -174,9 +164,9 @@
  "batch4+glean": {
   "chunks_per_call": 4,
   "glean": true,
-  "triple_recall": 0.88,
+  "triple_recall": 0.94,
   "entity_recall": 0.923,
-  "found": "44/50",
+  "found": "47/50",
   "calls": 28,
   "calls_per_chunk": 0.53,
   "tokens_per_chunk": 3076,
@@ -194,24 +184,9 @@
     "Leningrad"
    ],
    [
-    "Thomas Palaiologos",
-    "country of citizenship",
-    "Byzantine"
-   ],
-   [
     "Livilla",
     "mother",
     "Antonia Minor"
-   ],
-   [
-    "Julien Guerrier",
-    "country of citizenship",
-    "French"
-   ],
-   [
-    "Marc Pajot",
-    "country of citizenship",
-    "French"
    ],
    [
     "Howard Hawks",
